@@ -28,28 +28,6 @@ def fetch_intraday(ticker, period="5d", interval="1m"):
     return df.dropna()
 
 
-def fetch_intraday_batch(tickers, period="1d", interval="1m"):
-    """One batched download for the whole watchlist -> {ticker: 1m-bar DataFrame}.
-
-    The per-minute loop calls this once per tick instead of one request per
-    ticker, which keeps us far under yfinance's throttle limits."""
-    df = yf.download(tickers, period=period, interval=interval,
-                     auto_adjust=True, progress=False)
-    out = {}
-    if df.empty:
-        return out
-    if isinstance(df.columns, pd.MultiIndex):
-        in_lvl1 = set(df.columns.get_level_values(1))
-        for t in tickers:
-            if t in in_lvl1:
-                sub = df.xs(t, level=1, axis=1).dropna(how="all")
-                if not sub.empty:
-                    out[t] = sub
-    elif len(tickers) == 1:
-        out[tickers[0]] = df.dropna()
-    return out
-
-
 def session_vwap(bars):
     """Session-anchored VWAP from bars[0..i]."""
     tp = (bars["High"] + bars["Low"] + bars["Close"]) / 3.0
@@ -156,18 +134,17 @@ def scan_live(watchlist_path=None):
         return {"error": f"no watchlist at {wl_path} — run watchlist_builder.py after the daily screen"}
     wl = json.loads(wl_path.read_text())
     tickers = [e["ticker"] for e in wl["tickers"]]
-    frames = fetch_intraday_batch(tickers)
     alerts = []
     last_date = None
     for t in tickers:
-        df = frames.get(t)
-        if df is None or df.empty:
+        df = fetch_intraday(t, period="1d", interval="1m")
+        if df.empty:
             continue
         last_date = df.index[-1].date()
         day_df = df[df.index.date == last_date]
         alerts.extend(replay_day(t, day_df))
-    return {"date": str(last_date) if last_date else None,
-            "tickers_scanned": len(frames), "alerts": alerts}
+    return {"date": str(last_date) if tickers else None,
+            "tickers_scanned": len(tickers), "alerts": alerts}
 
 
 if __name__ == "__main__":

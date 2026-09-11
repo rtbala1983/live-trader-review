@@ -38,7 +38,7 @@ bought). Built iteratively; every iteration is validated before the next begins.
 - [x] 2.1 Broker: Tradier **sandbox** connected 2026-09-10 (account VA33445750, margin). Skill: `~/workspace/skills/tradier/` (CLI `bin/tradier_api.py`).
 - [x] 2.2 Executor: `executor.py` — emulated bracket (market entry, wait-fill, stop-loss + take-profit placed on fill) + `reconcile()` watchdog (exit filled -> cancel other; orphan -> re-place exits or flatten). Entry place/poll/cancel proven after-hours; stop+limit placement + cancel proven on sandbox. Full fill-path self-test (`bracket_selftest.py`, 1 share F) scheduled Fri 2026-09-11 06:40 MST.
 - [x] 2.3 Position manager: `positions.py` — JSON state, no duplicate entries, no same-day re-entry after a close, max 5 open positions.
-- [x] 2.4 Wire screener -> executor: `run_loop.py` built (dry-run default, `--paper` trades the sandbox). Continuous loop: `paper_loop.sh` ticks every 60s as a background process (zero AI usage; `run_loop.py` enforces Mon-Fri 06:30-13:00 MST itself); `scan_live()` uses one batched yfinance download per tick. Ops crons (weekdays): 7:00am supervisor, 10:00am + 12:30pm check-ins (silent unless fills/errors), 12:50pm EOD flatten (day orders expire at close — never hold unprotected overnight), 1:15pm EOD summary. Paper-trading period (2-4 weeks) starts when the Fri 06:40 self-test passes.
+- [ ] 2.4 Wire screener -> executor: `run_loop.py` built (dry-run default, `--paper` trades the sandbox). Paper-trading period (2-4 weeks) starts after the self-test passes.
 
 ### Iteration 3 — Risk & operations
 - [ ] 3.1 Risk engine: position sizing (fixed fractional), daily loss halt, kill switch
