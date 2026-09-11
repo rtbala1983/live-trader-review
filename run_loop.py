@@ -30,6 +30,24 @@ def log(msg):
         f.write(line + "\n")
 
 
+def load_sentiment():
+    """Yesterday/today's StockTwits scores from the morning watchlist build.
+    Returns {} on any problem — sentiment is annotation-only, never a gate."""
+    try:
+        d = json.loads((HERE / "sentiment.json").read_text())
+        return d.get("sentiment", {}) or {}
+    except Exception:
+        return {}
+
+
+def sentiment_tag(sym, senti):
+    s = senti.get(sym, {})
+    if not s or "score" not in s:
+        return ""
+    return (f" sentiment {s['score']:+.2f} "
+            f"({s['bullish']}B/{s['bearish']}b/{s['messages']}msg)")
+
+
 def market_open_now():
     """True on Mon-Fri 06:30-13:00 America/Phoenix (9:30-16:00 ET)."""
     import datetime
@@ -62,6 +80,7 @@ def main():
         return
     alerts = r.get("alerts", [])
     log(f"scanned {r.get('tickers_scanned')} tickers, {len(alerts)} signals")
+    senti = load_sentiment()
 
     for al in alerts:
         sym = al["ticker"]
@@ -80,13 +99,15 @@ def main():
             if rec:
                 P.mark_traded(sym)
                 log(f"BUY {sym} x{qty} @ {rec['entry_price']} [{al['signal']}] "
-                    f"stop {rec['stop_price']} target {rec['target_price']}")
+                    f"stop {rec['stop_price']} target {rec['target_price']}"
+                    f"{sentiment_tag(sym, senti)}")
             else:
                 log(f"FAIL {sym}: entry did not fill")
         else:
             log(f"WOULD BUY {sym} x{qty} @ ~{px} "
                 f"stop ~{round(px*(1-CFG['stop_pct']),2)} "
-                f"target ~{round(px*(1+CFG['target_pct']),2)} [{al['signal']}]")
+                f"target ~{round(px*(1+CFG['target_pct']),2)} [{al['signal']}]"
+                f"{sentiment_tag(sym, senti)}")
 
     if a.paper:
         for act in X.reconcile():
@@ -95,4 +116,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:
+        # Never let one bad tick kill the loop: log it, exit 0, next tick retries.
+        log(f"TICK ERROR: {type(e).__name__}: {e}")
