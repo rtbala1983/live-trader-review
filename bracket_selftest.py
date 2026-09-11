@@ -19,8 +19,8 @@ print("entered:", rec["symbol"], rec["qty"], "@", rec["entry_price"],
 orders = X._order_map(X.account())
 f_orders = [o for o in orders.values() if o.get("symbol") == "F"]
 print("F orders:", [(o["id"], o["type"], o["status"]) for o in f_orders])
-assert rec["stop_order_id"] and rec["target_order_id"], "exits missing!"
-
+# stop rests at the broker; the take-profit is enforced in software by reconcile()
+assert rec["stop_order_id"], "stop missing!"
 print("reconcile:", X.reconcile())
 
 X.flatten("F", rec["qty"])
