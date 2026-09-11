@@ -30,12 +30,25 @@ def log(msg):
         f.write(line + "\n")
 
 
+def market_open_now():
+    """True on Mon-Fri 06:30-13:00 America/Phoenix (9:30-16:00 ET)."""
+    import datetime
+    from zoneinfo import ZoneInfo
+    now = datetime.datetime.now(ZoneInfo("America/Phoenix"))
+    if now.weekday() >= 5:
+        return False
+    return datetime.time(6, 30) <= now.time() < datetime.time(13, 0)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--paper", action="store_true",
                     help="place real orders on Tradier sandbox (default is dry-run)")
     a = ap.parse_args()
     mode = "PAPER" if a.paper else "DRY-RUN"
+    if a.paper and not market_open_now():
+        log("market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick")
+        return
     log(f"--- loop start [{mode}] ---")
 
     # watchdog first: repair yesterday's state before opening anything new
