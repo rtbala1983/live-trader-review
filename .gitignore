@@ -1,0 +1,5 @@
+positions.json
+trades.log
+watchlist.json
+__pycache__/
+*.pyc

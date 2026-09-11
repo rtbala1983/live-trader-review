@@ -1,0 +1,1 @@
+{"broker":"tradier","entry_timeout_s":60,"env":"sandbox","max_positions":5,"position_notional":500,"stop_pct":0.02,"tag_prefix":"livetrader","target_pct":0.04}

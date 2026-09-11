@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""run_loop.py — one pass of the live-trader loop.
+
+  python run_loop.py --dry-run   # default: scan signals, print what WOULD trade
+  python run_loop.py --paper      # place real orders on the Tradier SANDBOX
+
+Flow: scan_live() -> for each new signal (no open position, under max) ->
+enter emulated bracket -> reconcile() watchdog -> log.
+"""
+import sys
+import json
+import argparse
+import time
+from pathlib import Path
+
+HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE))
+from minute_screener import scan_live
+import executor as X
+import positions as P
+
+CFG = json.loads((HERE / "config.json").read_text())
+LOG = HERE / "trades.log"
+
+
+def log(msg):
+    line = f"{time.strftime('%Y-%m-%d %H:%M:%S')} {msg}"
+    print(line)
+    with open(LOG, "a") as f:
+        f.write(line + "\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--paper", action="store_true",
+                    help="place real orders on Tradier sandbox (default is dry-run)")
+    a = ap.parse_args()
+    mode = "PAPER" if a.paper else "DRY-RUN"
+    log(f"--- loop start [{mode}] ---")
+
+    # watchdog first: repair yesterday's state before opening anything new
+    if a.paper:
+        for act in X.reconcile():
+            log(f"watchdog: {act}")
+
+    r = scan_live()
+    if r.get("error"):
+        log(f"scan error: {r['error']}")
+        return
+    alerts = r.get("alerts", [])
+    log(f"scanned {r.get('tickers_scanned')} tickers, {len(alerts)} signals")
+
+    for al in alerts:
+        sym = al["ticker"]
+        if P.get_position(sym) or P.traded_today(sym):
+            continue
+        if len(P.open_positions()) >= CFG["max_positions"]:
+            log(f"SKIP {sym}: max positions reached")
+            continue
+        px = X.last_price(sym)
+        if not px:
+            log(f"SKIP {sym}: no quote")
+            continue
+        qty = max(1, int(CFG["position_notional"] // px))
+        if a.paper:
+            rec = X.enter_bracket(sym, qty, signal=al["signal"])
+            if rec:
+                P.mark_traded(sym)
+                log(f"BUY {sym} x{qty} @ {rec['entry_price']} [{al['signal']}] "
+                    f"stop {rec['stop_price']} target {rec['target_price']}")
+            else:
+                log(f"FAIL {sym}: entry did not fill")
+        else:
+            log(f"WOULD BUY {sym} x{qty} @ ~{px} "
+                f"stop ~{round(px*(1-CFG['stop_pct']),2)} "
+                f"target ~{round(px*(1+CFG['target_pct']),2)} [{al['signal']}]")
+
+    if a.paper:
+        for act in X.reconcile():
+            log(f"watchdog: {act}")
+    log("--- loop end ---")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,61 @@
+# Live Auto-Trader — architecture & ordered task list
+
+**End goal:** screener runs every minute on live market data → auto-buys on signal → bracket
+orders attach stop-loss + profit target at entry (sell prices submitted the moment shares are
+bought). Built iteratively; every iteration is validated before the next begins.
+
+## Task list (in order)
+
+### Task 0 — Security hygiene (prereq, before any broker key exists)
+- [ ] Rotate leaked secrets found in `trading_code.zip` (Discord/Tradier tokens, Alpaca keys, Sol `.env`)
+- [ ] All future keys go through the Secure Vault / env vars, never in code
+
+### Iteration 1 — Solid screener (DONE 2026-09-10)
+- [x] 1.1 Lock v1 signal set: OR_BREAKOUT, VWAP_BREAKOUT, BULL_FLAG (from kiro/app_google/gap-and-go)
+- [x] 1.2 Data spike: 1-min bars via yfinance proven for a watchlist
+- [x] 1.3 Build `minute_screener.py` — watchlist in, signals out, no look-ahead
+- [x] 1.4 Validate on historical 1-min replay — 30 signals over 5 sessions × 5 tickers, no crashes
+- [x] 1.5 Feed decision (recorded below)
+- [x] 1.6 Daily pre-screen → watchlist handoff: `watchlist_builder.py` reads the frozen v1
+      `latest_screen.json` (top-10 per screener, deduped → 20 tickers on 2026-09-10) and writes
+      `watchlist.json`; `scan_live()` scans the current session. Daily 6am cron now builds it
+      automatically. End-to-end test 2026-09-10: 20 tickers scanned, 23 alerts.
+
+#### Feed decision
+- Prototype/research: **yfinance** — free, ~1-min delayed 1m bars, throttled on bulk; fine at
+  watchlist scale (~20-30 names). Proven working.
+- Paper trading: **Alpaca Basic (free)** — real-time IEX data, 30 WebSocket symbols (covers a
+  ~30-name watchlist), 200 API calls/min, and bracket orders + paper trading in one account.
+  One home for data + execution, zero cost.
+- Live real money: **SIP feed required** (Alpaca Algo Trader Plus ~$99/mo). IEX-only quotes are
+  unreliable for live fills; do not go live without it.
+
+### Iteration 2 — Paper trading loop (no real money)
+- [x] 2.0 Broker decision (2026-09-10): **Tradier**. Alpaca's key pair can't be stored in the
+      Secure Vault (one secret per connector); Tradier's single bearer token can, which the
+      unattended loop requires. Bracket orders emulated in code (entry fill -> stop + target
+      placed immediately, plus a per-minute watchdog reconciling positions missing exits).
+- [x] 2.1 Broker: Tradier **sandbox** connected 2026-09-10 (account VA33445750, margin). Skill: `~/workspace/skills/tradier/` (CLI `bin/tradier_api.py`).
+- [x] 2.2 Executor: `executor.py` — emulated bracket (market entry, wait-fill, stop-loss + take-profit placed on fill) + `reconcile()` watchdog (exit filled -> cancel other; orphan -> re-place exits or flatten). Entry place/poll/cancel proven after-hours; stop+limit placement + cancel proven on sandbox. Full fill-path self-test (`bracket_selftest.py`, 1 share F) scheduled Fri 2026-09-11 06:40 MST.
+- [x] 2.3 Position manager: `positions.py` — JSON state, no duplicate entries, no same-day re-entry after a close, max 5 open positions.
+- [ ] 2.4 Wire screener -> executor: `run_loop.py` built (dry-run default, `--paper` trades the sandbox). Paper-trading period (2-4 weeks) starts after the self-test passes.
+
+### Iteration 3 — Risk & operations
+- [ ] 3.1 Risk engine: position sizing (fixed fractional), daily loss halt, kill switch
+- [ ] 3.2 Monitoring: WhatsApp alerts on fills/errors; daily P&L summary
+- [ ] 3.3 Validation gate: Sol's walk-forward + overfitting detection on the live signal set
+      before any sizing increase
+
+### Iteration 4 — Live, small
+- [ ] 4.1 Small real-money test (single share / minimum size), then scale deliberately
+
+## Module map (as built)
+- `minute_screener.py` — signal engine. Pure functions on 1-min bars; `replay_day()` for
+  validation, `scan_live()` for the 1-min production loop.
+- `watchlist_builder.py` — daily v1 screen -> watchlist.json handoff (built by 6am cron).
+- `config.json` — env=sandbox, max_positions=5, position_notional=$500, stop 2%, target 4%.
+- `positions.py` — JSON position state; no-dupes, no same-day re-entry.
+- `executor.py` — Tradier paper executor: emulated brackets + `reconcile()` watchdog.
+- `run_loop.py` — one loop pass: scan -> bracket entries -> watchdog. Dry-run default,
+  `--paper` trades the sandbox.
+- `bracket_selftest.py` — 1-share end-to-end bracket test (market-hours only).
