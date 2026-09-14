@@ -86,6 +86,7 @@ def entry_levels(symbol, ref_px):
 
 def enter_bracket(symbol, qty, tag=None, signal=None):
     """Place entry + adaptive bracket. Returns position record, or None if entry failed."""
+    tag = tag or f"{CFG['tag_prefix']}-{int(time.time())}"
     acct = account()
 
     entry = T.place_order(acct, symbol, "buy", qty, "market",
