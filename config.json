@@ -1,1 +1,13 @@
-{"broker":"tradier","entry_timeout_s":60,"env":"sandbox","max_positions":5,"position_notional":500,"stop_pct":0.02,"tag_prefix":"livetrader","target_pct":0.04}
+{
+  "broker": "tradier",
+  "entry_timeout_s": 60,
+  "env": "sandbox",
+  "max_positions": 5,
+  "position_notional": 500,
+  "tag_prefix": "livetrader",
+  "atr_stop_mult": 1.5,
+  "t1_r_mult": 1.6,
+  "t2_r_mult": 3.0,
+  "min_r_pct": 0.005,
+  "earnings_exit": true
+}

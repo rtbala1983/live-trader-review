@@ -1,0 +1,54 @@
+SELFTEST PASS {'entry_is_next_bar': True, 'no_signal_bar0': True, 'synthetic_setup': True, 'synthetic_trigger': True, 'truncate_stable': True}
+Downloading 1h data for 40 tickers ...
+Downloading daily data for 40 tickers ...
+  AAPL: 2 signals (538/14/2 phase funnel), 2 trades/variant
+  MSFT: 1 signals (319/8/1 phase funnel), 1 trades/variant
+  NVDA: 2 signals (567/6/2 phase funnel), 2 trades/variant
+  AMZN: 2 signals (491/17/2 phase funnel), 2 trades/variant
+  META: 0 signals (199/3/0 phase funnel), 0 trades/variant
+  GOOGL: 1 signals (585/13/1 phase funnel), 1 trades/variant
+  TSLA: 1 signals (355/2/1 phase funnel), 1 trades/variant
+  JPM: 2 signals (519/16/2 phase funnel), 2 trades/variant
+  XOM: 0 signals (557/17/0 phase funnel), 0 trades/variant
+  NFLX: 1 signals (171/12/1 phase funnel), 1 trades/variant
+  AMD: 2 signals (593/7/2 phase funnel), 2 trades/variant
+  CRM: 0 signals (75/0/0 phase funnel), 0 trades/variant
+  AVGO: 0 signals (537/5/0 phase funnel), 0 trades/variant
+  COST: 0 signals (268/4/0 phase funnel), 0 trades/variant
+  WMT: 1 signals (481/17/1 phase funnel), 1 trades/variant
+  LLY: 0 signals (456/14/0 phase funnel), 0 trades/variant
+  V: 0 signals (304/6/0 phase funnel), 0 trades/variant
+  MA: 0 signals (300/8/0 phase funnel), 0 trades/variant
+  UNH: 0 signals (230/3/0 phase funnel), 0 trades/variant
+  HD: 0 signals (210/12/0 phase funnel), 0 trades/variant
+  PG: 0 signals (138/0/0 phase funnel), 0 trades/variant
+  JNJ: 1 signals (593/17/1 phase funnel), 1 trades/variant
+  BAC: 0 signals (521/24/0 phase funnel), 0 trades/variant
+  ORCL: 1 signals (225/6/1 phase funnel), 1 trades/variant
+  ADBE: 0 signals (24/0/0 phase funnel), 0 trades/variant
+  ABBV: 1 signals (493/9/1 phase funnel), 1 trades/variant
+  KO: 0 signals (529/18/0 phase funnel), 0 trades/variant
+  PEP: 2 signals (370/36/2 phase funnel), 2 trades/variant
+  TMUS: 0 signals (69/0/0 phase funnel), 0 trades/variant
+  CSCO: 1 signals (593/11/1 phase funnel), 1 trades/variant
+  ACN: 0 signals (30/0/0 phase funnel), 0 trades/variant
+  LIN: 0 signals (449/3/0 phase funnel), 0 trades/variant
+  TXN: 0 signals (419/18/0 phase funnel), 0 trades/variant
+  INTU: 0 signals (133/7/0 phase funnel), 0 trades/variant
+  QCOM: 0 signals (377/4/0 phase funnel), 0 trades/variant
+  AMGN: 2 signals (555/26/2 phase funnel), 2 trades/variant
+  HON: 1 signals (365/27/1 phase funnel), 1 trades/variant
+  IBM: 1 signals (315/5/1 phase funnel), 1 trades/variant
+  GE: 1 signals (537/27/1 phase funnel), 1 trades/variant
+  CAT: 1 signals (593/6/1 phase funnel), 1 trades/variant
+
+================ BACKTEST SUMMARY ================
+config: mid_timeframe=4h sma=200 rsi=[30,40] macd=12/26/9 ema=20
+variant     trades   win%  avgWin%  avgLoss%    exp%     PF  maxDD%  avgHold
+----------------------------------------------------------------------------
+scalper         27   51.9      2.0      -2.0   0.074  1.077     8.0     2.5d
+swing           27   48.1    8.373     -4.07   1.921   1.91  20.966    15.4d
+swing_trail     27   37.0    6.336    -1.611   1.333  2.314   7.048     5.4d
+
+results written to results_4h_2y_rsi-daily.json
+EXIT:0

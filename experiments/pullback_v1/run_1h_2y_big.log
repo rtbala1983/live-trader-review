@@ -1,0 +1,43 @@
+SELFTEST PASS {'entry_is_next_bar': True, 'no_signal_bar0': True, 'synthetic_setup': True, 'synthetic_trigger': True, 'truncate_stable': True}
+Downloading 1h data for 503 tickers (batched) ...
+  batch 1/9 (60 tickers, 1h) ...
+  batch 2/9 (60 tickers, 1h) ...
+  batch 3/9 (60 tickers, 1h) ...
+  batch 4/9 (60 tickers, 1h) ...
+  batch 5/9 (60 tickers, 1h) ...
+  batch 6/9 (60 tickers, 1h) ...
+  batch 7/9 (60 tickers, 1h) ...
+$RCL: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$SRE: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$QCOM: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PLD: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$REG: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PYPL: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PSA: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PG: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$RJF: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$HOOD: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PPG: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$ROP: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PTC: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$SNDK: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$ROL: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$SPGI: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$RDDT: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PSX: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$STX: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$SWK: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$RF: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$DGX: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PEP: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PRU: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$RMD: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$RSG: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PCG: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PFE: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$PM: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$SHW: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+$ROST: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)
+
+31 Failed downloads:
+['RCL', 'SRE', 'QCOM', 'PLD', 'REG', 'PYPL', 'PSA', 'PG', 'RJF', 'HOOD', 'PPG', 'ROP', 'PTC', 'SNDK', 'ROL', 'SPGI', 'RDDT', 'PSX', 'STX', 'SWK', 'RF', 'DGX', 'PEP', 'PRU', 'RMD', 'RSG', 'PCG', 'PFE', 'PM', 'SHW', 'ROST']: possibly delisted; no price data found  (1h 2024-09-19 -> 2026-09-12)

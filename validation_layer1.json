@@ -1,0 +1,183 @@
+[
+ {
+  "symbol": "DVN",
+  "qty": 10,
+  "entry": 49.89,
+  "signal": "OR_BREAKOUT",
+  "exit": 50.03,
+  "pnl": 1.4,
+  "close_9_10": 50.02,
+  "sma200": 43.41,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 1.088,
+  "macd_signal": 1.05,
+  "macd_bullish": true,
+  "confluence": 1,
+  "setups": [
+   "breakout"
+  ],
+  "passed_common_filters": true
+ },
+ {
+  "symbol": "OXY",
+  "qty": 8,
+  "entry": 61.15,
+  "signal": "OR_BREAKOUT",
+  "exit": 61.19,
+  "pnl": 0.32,
+  "close_9_10": 61.16,
+  "sma200": 52.2,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 1.106,
+  "macd_signal": 1.123,
+  "macd_bullish": false,
+  "confluence": 1,
+  "setups": [
+   "breakout"
+  ],
+  "passed_common_filters": true
+ },
+ {
+  "symbol": "HPQ",
+  "qty": 14,
+  "entry": 34.88,
+  "signal": "VWAP_BREAKOUT",
+  "exit": 35.4,
+  "pnl": 7.21,
+  "close_9_10": 32.73,
+  "sma200": 22.48,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 1.253,
+  "macd_signal": 1.144,
+  "macd_bullish": true,
+  "confluence": 1,
+  "setups": [
+   "breakout"
+  ],
+  "passed_common_filters": true
+ },
+ {
+  "symbol": "VZ",
+  "qty": 9,
+  "entry": 50.65,
+  "signal": "OR_BREAKOUT",
+  "exit": 50.48,
+  "pnl": -1.53,
+  "close_9_10": 49.97,
+  "sma200": 44.84,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 0.886,
+  "macd_signal": 1.036,
+  "macd_bullish": false,
+  "confluence": 2,
+  "setups": [
+   "breakout",
+   "pullback"
+  ],
+  "passed_common_filters": true
+ },
+ {
+  "symbol": "COP",
+  "qty": 3,
+  "entry": 136.66,
+  "signal": "OR_BREAKOUT",
+  "exit": 136.65,
+  "pnl": -0.03,
+  "close_9_10": 137.04,
+  "sma200": 112.11,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 4.124,
+  "macd_signal": 4.257,
+  "macd_bullish": false,
+  "confluence": 1,
+  "setups": [
+   "breakout"
+  ],
+  "passed_common_filters": true
+ },
+ {
+  "symbol": "TECH",
+  "qty": 6,
+  "entry": 72.34,
+  "signal": "VWAP_BREAKOUT",
+  "exit": 72.32,
+  "pnl": -0.15,
+  "close_9_10": 72.08,
+  "sma200": 61.06,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 0.371,
+  "macd_signal": 0.546,
+  "macd_bullish": false,
+  "confluence": 1,
+  "setups": [
+   "pullback"
+  ],
+  "passed_common_filters": true
+ },
+ {
+  "symbol": "NEM",
+  "qty": 3,
+  "entry": 126.48,
+  "signal": "VWAP_BREAKOUT",
+  "exit": 126.73,
+  "pnl": 0.75,
+  "close_9_10": 126.14,
+  "sma200": 108.67,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 5.085,
+  "macd_signal": 6.231,
+  "macd_bullish": false,
+  "confluence": 1,
+  "setups": [
+   "pullback"
+  ],
+  "passed_common_filters": true
+ },
+ {
+  "symbol": "EOG",
+  "qty": 3,
+  "entry": 147.11,
+  "signal": "OR_BREAKOUT",
+  "exit": 146.95,
+  "pnl": -0.48,
+  "close_9_10": 147.46,
+  "sma200": 127.9,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 1.135,
+  "macd_signal": 1.446,
+  "macd_bullish": false,
+  "confluence": 1,
+  "setups": [
+   "pullback"
+  ],
+  "passed_common_filters": true
+ },
+ {
+  "symbol": "LYB",
+  "qty": 7,
+  "entry": 63.72,
+  "signal": "OR_BREAKOUT",
+  "exit": 63.62,
+  "pnl": -0.7,
+  "close_9_10": 64.3,
+  "sma200": 59.61,
+  "above_sma200_close": true,
+  "above_sma200_entry": true,
+  "macd": 0.856,
+  "macd_signal": 1.064,
+  "macd_bullish": false,
+  "confluence": 1,
+  "setups": [
+   "pullback"
+  ],
+  "passed_common_filters": true
+ }
+]

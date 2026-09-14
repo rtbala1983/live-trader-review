@@ -4,18 +4,25 @@
 Tradier has no native bracket/OCO order, so the bracket is emulated:
   1. place entry (market, day)
   2. wait for fill -> record fill price
-  3. immediately place the stop-loss as a resting broker order
+  3. compute risk R from 1-min ATR(14): R = max(atr_stop_mult * ATR, min_r_pct * entry)
+  4. immediately place the stop-loss (entry - R) as a resting GTC broker order
+     (GTC so it survives overnight/weekends — positions are held until the
+     stop or the targets exit them; there is no EOD flatten)
 
-The take-profit is enforced in software by the per-minute watchdog
-(reconcile): the sandbox rejects a resting limit-sell target while the stop
-order is already open for the same shares ("more shares than your long
-position"), so only the stop rests at the broker. Downside protection is
-always broker-side; the target is executed as a market exit by the loop.
+Exits are adaptive (InvexGlobal-style R-multiples), enforced in software by
+the per-minute watchdog (reconcile): the sandbox rejects a resting limit-sell
+target while the stop order is already open for the same shares ("more shares
+than your long position"), so only the stop rests at the broker.
+  - T1 = entry + 1.6*R: sell half (qty>=2) and move the stop to breakeven;
+    with 1 share, just move the stop to breakeven.
+  - T2 = entry + 3.0*R: exit the rest at market.
+Downside protection is always broker-side; targets are executed as market
+exits by the loop.
 
 The watchdog `reconcile()` runs every minute and repairs anything the
-emulation left inconsistent: stop filled -> close record; target level hit ->
-market exit + cancel stop; missing stop -> re-place; anything unrepairable
-gets flattened.
+emulation left inconsistent: stop filled -> close record; T1/T2 levels hit ->
+scale / exit at market; missing stop -> re-place; anything unrepairable gets
+flattened.
 """
 import sys
 import time
@@ -46,11 +53,39 @@ def last_price(symbol):
     return float(q[0].get("last") or q[0].get("close") or 0)
 
 
-def enter_bracket(symbol, qty, stop_pct=None, target_pct=None, tag=None, signal=None):
-    """Place entry + stop + target. Returns position record, or None if entry failed."""
-    stop_pct = CFG["stop_pct"] if stop_pct is None else stop_pct
-    target_pct = CFG["target_pct"] if target_pct is None else target_pct
-    tag = tag or f"{CFG['tag_prefix']}-{int(time.time())}"
+def atr_1m(symbol, n=14):
+    """ATR(n) from today's 1-minute bars. Returns None if unavailable."""
+    import yfinance as yf
+    import pandas as pd
+    try:
+        df = yf.download(symbol, period="1d", interval="1m", progress=False,
+                         auto_adjust=True, timeout=20)
+    except Exception:
+        return None
+    if df is None or len(df) < n + 2:
+        return None
+    hi = df["High"]; lo = df["Low"]; cl = df["Close"]
+    if isinstance(hi, pd.DataFrame):
+        hi, lo, cl = hi.iloc[:, 0], lo.iloc[:, 0], cl.iloc[:, 0]
+    prev_cl = cl.shift(1)
+    tr = pd.concat([hi - lo, (hi - prev_cl).abs(), (lo - prev_cl).abs()], axis=1).max(axis=1)
+    return float(tr.ewm(alpha=1 / n, adjust=False).mean().iloc[-1])
+
+
+def entry_levels(symbol, ref_px):
+    """Adaptive exit levels from 1-min ATR: R = max(atr_stop_mult*ATR, min_r_pct*ref).
+    Returns (R, stop_px, t1_px, t2_px). Falls back to min_r_pct if ATR unavailable."""
+    atr = atr_1m(symbol)
+    r = CFG["atr_stop_mult"] * atr if atr else 0
+    r = max(r, CFG["min_r_pct"] * ref_px)
+    stop_px = round(ref_px - r, 2)
+    t1_px = round(ref_px + CFG["t1_r_mult"] * r, 2)
+    t2_px = round(ref_px + CFG["t2_r_mult"] * r, 2)
+    return round(r, 2), stop_px, t1_px, t2_px
+
+
+def enter_bracket(symbol, qty, tag=None, signal=None):
+    """Place entry + adaptive bracket. Returns position record, or None if entry failed."""
     acct = account()
 
     entry = T.place_order(acct, symbol, "buy", qty, "market",
@@ -64,11 +99,12 @@ def enter_bracket(symbol, qty, stop_pct=None, target_pct=None, tag=None, signal=
         return None
     fill_px = float(filled.get("avg_fill_price") or filled.get("price") or 0)
     fill_qty = float(filled.get("exec_quantity") or qty)
-    stop_px = round(fill_px * (1 - stop_pct), 2)
-    tgt_px = round(fill_px * (1 + target_pct), 2)
+    risk, stop_px, t1_px, t2_px = entry_levels(symbol, fill_px)
 
+    # GTC so the stop survives overnight/weekends at the broker — positions
+    # are held until the stop or target exits them (no EOD flatten).
     stop_o = T.place_order(acct, symbol, "sell", fill_qty, "stop",
-                           stop=stop_px, duration="day",
+                           stop=stop_px, duration="gtc",
                            tag=tag + "-stop", prod=PROD)
     # NOTE: the take-profit is NOT placed as a resting order. The sandbox
     # rejects a limit-sell target while the stop is open for the same shares
@@ -81,7 +117,11 @@ def enter_bracket(symbol, qty, stop_pct=None, target_pct=None, tag=None, signal=
         "stop_order_id": (stop_o.get("order") or {}).get("id"),
         "stop_price": stop_px,
         "target_order_id": None,
-        "target_price": tgt_px,
+        "target_price": t2_px,   # compat alias; real levels are t1_price/t2_price
+        "risk": risk,
+        "t1_price": t1_px,
+        "t2_price": t2_px,
+        "scaled": False,
         "status": "open",
     }
     P.add_position(rec)
@@ -108,10 +148,30 @@ def flatten(symbol, qty=None):
                       tag=f"{CFG['tag_prefix']}-flatten", prod=PROD)
 
 
+def _move_stop(acct, pos, new_stop_px, new_qty, reason):
+    """Cancel the working stop and re-place it at new_stop_px for new_qty (GTC).
+    Returns (ok, action_msg)."""
+    sym = pos["symbol"]
+    if pos.get("stop_order_id"):
+        T.cancel_order(acct, pos["stop_order_id"], prod=PROD)
+    r = T.place_order(acct, sym, "sell", new_qty, "stop", stop=new_stop_px,
+                      duration="gtc",
+                      tag=f"{CFG['tag_prefix']}-{reason}-{int(time.time())}-stop",
+                      prod=PROD)
+    new_id = (r.get("order") or {}).get("id")
+    if new_id:
+        P.update_position(sym, stop_order_id=new_id, stop_price=new_stop_px,
+                          qty=new_qty)
+        return True, (f"{sym} [{pos.get('signal')}]: stop moved to {new_stop_px} "
+                      f"for {new_qty} sh ({reason})")
+    return False, f"{sym} [{pos.get('signal')}]: FAILED to move stop ({reason})"
+
+
 def reconcile():
     """Watchdog: repair any inconsistency between tracked state and the broker.
-    Stop-loss rests at the broker; the take-profit is enforced in software:
-    when the quote reaches the target level, exit at market and cancel the stop.
+    Stop-loss rests at the broker; T1/T2 targets are enforced in software:
+    T1 (entry+1.6R) -> sell half (qty>=2) and move stop to breakeven;
+    T2 (entry+3.0R) -> exit the rest at market.
     Returns a list of human-readable actions taken."""
     acct = account()
     actions = []
@@ -160,22 +220,49 @@ def reconcile():
             actions.append(f"{sym} [{pos.get('signal')}]: no broker position, stale stop canceled")
             continue
 
-        # take-profit level hit -> market exit, cancel the stop
+        # T2 (entry + 3.0R) hit -> exit everything at market, cancel the stop
         px = last_price(sym)
-        if px and px >= pos["target_price"]:
-            P.update_position(sym, status="closing", close_reason="take-profit",
+        t2 = pos.get("t2_price") or pos.get("target_price")
+        t1 = pos.get("t1_price")
+        if px and t2 and px >= t2:
+            P.update_position(sym, status="closing", close_reason="take-profit-T2",
                               close_price=px,
                               close_time=time.strftime("%Y-%m-%dT%H:%M:%S"))
             flatten(sym)
-            P.close_position(sym, "take-profit", px)
-            actions.append(f"{sym} [{pos.get('signal')}]: take-profit hit @ {px}, stop canceled")
+            P.close_position(sym, "take-profit-T2", px)
+            actions.append(f"{sym} [{pos.get('signal')}]: T2 hit @ {px}, exited")
+            continue
+
+        # T1 (entry + 1.6R) hit -> scale: sell half (qty>=2), move stop to breakeven
+        if px and t1 and not pos.get("scaled") and px >= t1:
+            qty = abs(broker_pos[sym])
+            entry_px = pos["entry_price"]
+            if qty >= 2:
+                sell_qty = int(qty // 2)
+                T.place_order(acct, sym, "sell", sell_qty, "market",
+                              duration="day",
+                              tag=f"{CFG['tag_prefix']}-t1-scale", prod=PROD)
+                remain = qty - sell_qty
+                ok, msg = _move_stop(acct, pos, round(entry_px, 2), remain, "t1-breakeven")
+                P.update_position(sym, scaled=True)
+                actions.append(f"{sym} [{pos.get('signal')}]: T1 hit @ {px}, "
+                               f"sold {sell_qty}, riding {remain} | {msg}")
+            else:
+                ok, msg = _move_stop(acct, pos, round(entry_px, 2), qty, "t1-breakeven")
+                P.update_position(sym, scaled=True)
+                actions.append(f"{sym} [{pos.get('signal')}]: T1 hit @ {px}, "
+                               f"1 share -> stop to breakeven | {msg}")
+            if not ok:
+                flatten(sym, qty)
+                P.close_position(sym, "t1-breakeven-failed-flattened")
+                actions.append(f"{sym} [{pos.get('signal')}]: breakeven stop failed, flattened")
             continue
 
         # stop missing/rejected -> re-place it; give up and flatten if it won't stick
         if stop_st not in ("open", "partially_filled"):
             qty = abs(broker_pos[sym])
             r = T.place_order(acct, sym, "sell", qty, "stop", stop=pos["stop_price"],
-                              duration="day",
+                              duration="gtc",
                               tag=f"{CFG['tag_prefix']}-repair-{int(now)}-stop",
                               prod=PROD)
             new_id = (r.get("order") or {}).get("id")

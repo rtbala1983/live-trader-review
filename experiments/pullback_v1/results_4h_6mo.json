@@ -1,0 +1,537 @@
+{
+  "config": {
+    "sma_period": 200,
+    "mid_timeframe": "4h",
+    "rsi_period": 14,
+    "rsi_low": 30,
+    "rsi_high": 40,
+    "swing_lookback": 50,
+    "support_proximity_pct": 0.015,
+    "use_daily_ma_support": true,
+    "daily_ma_period": 50,
+    "trigger_window": 20,
+    "macd_fast": 12,
+    "macd_slow": 26,
+    "macd_signal": 9,
+    "ema_period": 20,
+    "stop_buffer_pct": 0.005,
+    "exits_scalper": {
+      "target_pct": 0.02,
+      "stop_pct": 0.02
+    },
+    "exits_swing": {
+      "risk_reward": 2.0,
+      "use_trail": false,
+      "trail_pct": 0.03,
+      "max_hold_days": 20
+    },
+    "exits_swing_trail": {
+      "risk_reward": 2.0,
+      "use_trail": true,
+      "trail_pct": 0.03,
+      "max_hold_days": 20
+    },
+    "start": "2026-03-13",
+    "end": "2026-09-11"
+  },
+  "universe": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "META",
+    "GOOGL",
+    "TSLA",
+    "JPM",
+    "XOM",
+    "NFLX",
+    "AMD",
+    "CRM"
+  ],
+  "per_ticker": {
+    "AAPL": {
+      "signals": 2,
+      "bars": 378,
+      "phase1_bars": 375,
+      "setup_bars": 26,
+      "trigger_bars": 2
+    },
+    "MSFT": {
+      "signals": 0,
+      "bars": 378,
+      "phase1_bars": 93,
+      "setup_bars": 0,
+      "trigger_bars": 0
+    },
+    "NVDA": {
+      "signals": 1,
+      "bars": 378,
+      "phase1_bars": 339,
+      "setup_bars": 18,
+      "trigger_bars": 1
+    },
+    "AMZN": {
+      "signals": 2,
+      "bars": 378,
+      "phase1_bars": 297,
+      "setup_bars": 21,
+      "trigger_bars": 2
+    },
+    "META": {
+      "signals": 0,
+      "bars": 378,
+      "phase1_bars": 33,
+      "setup_bars": 0,
+      "trigger_bars": 0
+    },
+    "GOOGL": {
+      "signals": 3,
+      "bars": 378,
+      "phase1_bars": 366,
+      "setup_bars": 25,
+      "trigger_bars": 3
+    },
+    "TSLA": {
+      "signals": 0,
+      "bars": 378,
+      "phase1_bars": 78,
+      "setup_bars": 0,
+      "trigger_bars": 0
+    },
+    "JPM": {
+      "signals": 0,
+      "bars": 378,
+      "phase1_bars": 279,
+      "setup_bars": 7,
+      "trigger_bars": 0
+    },
+    "XOM": {
+      "signals": 1,
+      "bars": 378,
+      "phase1_bars": 378,
+      "setup_bars": 29,
+      "trigger_bars": 1
+    },
+    "NFLX": {
+      "signals": 0,
+      "bars": 378,
+      "phase1_bars": 6,
+      "setup_bars": 0,
+      "trigger_bars": 0
+    },
+    "AMD": {
+      "signals": 3,
+      "bars": 378,
+      "phase1_bars": 378,
+      "setup_bars": 9,
+      "trigger_bars": 3
+    },
+    "CRM": {
+      "signals": 0,
+      "bars": 378,
+      "phase1_bars": 48,
+      "setup_bars": 0,
+      "trigger_bars": 0
+    }
+  },
+  "summary": {
+    "scalper": {
+      "trades": 11,
+      "win_rate_pct": 63.6,
+      "avg_win_pct": 2.0,
+      "avg_loss_pct": -2.0,
+      "expectancy_pct": 0.545,
+      "profit_factor": 1.75,
+      "max_drawdown_pct": 6.0,
+      "avg_hold_hours": 46.2,
+      "total_pnl_pct": 6.0
+    },
+    "swing": {
+      "trades": 11,
+      "win_rate_pct": 45.5,
+      "avg_win_pct": 5.513,
+      "avg_loss_pct": -5.636,
+      "expectancy_pct": -0.568,
+      "profit_factor": 0.815,
+      "max_drawdown_pct": 22.466,
+      "avg_hold_hours": 246.5,
+      "total_pnl_pct": -6.25
+    },
+    "swing_trail": {
+      "trades": 11,
+      "win_rate_pct": 54.5,
+      "avg_win_pct": 3.849,
+      "avg_loss_pct": -2.094,
+      "expectancy_pct": 1.148,
+      "profit_factor": 2.206,
+      "max_drawdown_pct": 6.379,
+      "avg_hold_hours": 117.5,
+      "total_pnl_pct": 12.62
+    }
+  },
+  "trades": [
+    {
+      "ticker": "AAPL",
+      "variant": "scalper",
+      "entry_time": "2026-04-08T10:30:00-04:00",
+      "exit_time": "2026-04-15T10:30:00-04:00",
+      "entry_px": 258.14,
+      "exit_px": 263.3028,
+      "pnl_pct": 2.0,
+      "hold_hours": 168.0,
+      "exit_reason": "target"
+    },
+    {
+      "ticker": "AAPL",
+      "variant": "swing",
+      "entry_time": "2026-04-08T10:30:00-04:00",
+      "exit_time": "2026-04-28T10:30:00-04:00",
+      "entry_px": 258.14,
+      "exit_px": 270.5,
+      "pnl_pct": 4.7881,
+      "hold_hours": 480.0,
+      "exit_reason": "max_hold"
+    },
+    {
+      "ticker": "AAPL",
+      "variant": "swing_trail",
+      "entry_time": "2026-04-08T10:30:00-04:00",
+      "exit_time": "2026-04-21T10:30:00-04:00",
+      "entry_px": 258.14,
+      "exit_px": 266.0467,
+      "pnl_pct": 3.063,
+      "hold_hours": 312.0,
+      "exit_reason": "trail"
+    },
+    {
+      "ticker": "AAPL",
+      "variant": "scalper",
+      "entry_time": "2026-09-11T06:30:00-04:00",
+      "exit_time": "2026-09-11T10:30:00-04:00",
+      "entry_px": 327.63,
+      "exit_px": 334.1826,
+      "pnl_pct": 2.0,
+      "hold_hours": 4.0,
+      "exit_reason": "target"
+    },
+    {
+      "ticker": "AAPL",
+      "variant": "swing",
+      "entry_time": "2026-09-11T06:30:00-04:00",
+      "exit_time": "2026-09-11T14:30:00-04:00",
+      "entry_px": 327.63,
+      "exit_px": 332.23,
+      "pnl_pct": 1.404,
+      "hold_hours": 8.0,
+      "exit_reason": "expired"
+    },
+    {
+      "ticker": "AAPL",
+      "variant": "swing_trail",
+      "entry_time": "2026-09-11T06:30:00-04:00",
+      "exit_time": "2026-09-11T14:30:00-04:00",
+      "entry_px": 327.63,
+      "exit_px": 332.23,
+      "pnl_pct": 1.404,
+      "hold_hours": 8.0,
+      "exit_reason": "expired"
+    },
+    {
+      "ticker": "NVDA",
+      "variant": "scalper",
+      "entry_time": "2026-08-27T10:30:00-04:00",
+      "exit_time": "2026-08-28T10:30:00-04:00",
+      "entry_px": 225.72,
+      "exit_px": 221.2056,
+      "pnl_pct": -2.0,
+      "hold_hours": 24.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "NVDA",
+      "variant": "swing",
+      "entry_time": "2026-08-27T10:30:00-04:00",
+      "exit_time": "2026-09-11T14:30:00-04:00",
+      "entry_px": 225.72,
+      "exit_px": 218.2,
+      "pnl_pct": -3.3316,
+      "hold_hours": 364.0,
+      "exit_reason": "expired"
+    },
+    {
+      "ticker": "NVDA",
+      "variant": "swing_trail",
+      "entry_time": "2026-08-27T10:30:00-04:00",
+      "exit_time": "2026-08-28T10:30:00-04:00",
+      "entry_px": 225.72,
+      "exit_px": 222.3822,
+      "pnl_pct": -1.4787,
+      "hold_hours": 24.0,
+      "exit_reason": "trail"
+    },
+    {
+      "ticker": "AMZN",
+      "variant": "scalper",
+      "entry_time": "2026-08-28T14:30:00-04:00",
+      "exit_time": "2026-08-31T06:30:00-04:00",
+      "entry_px": 265.36,
+      "exit_px": 260.0528,
+      "pnl_pct": -2.0,
+      "hold_hours": 64.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "AMZN",
+      "variant": "swing",
+      "entry_time": "2026-08-28T14:30:00-04:00",
+      "exit_time": "2026-09-01T06:30:00-04:00",
+      "entry_px": 265.36,
+      "exit_px": 253.7449,
+      "pnl_pct": -4.3771,
+      "hold_hours": 88.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "AMZN",
+      "variant": "swing_trail",
+      "entry_time": "2026-08-28T14:30:00-04:00",
+      "exit_time": "2026-08-31T10:30:00-04:00",
+      "entry_px": 265.36,
+      "exit_px": 257.3992,
+      "pnl_pct": -3.0,
+      "hold_hours": 68.0,
+      "exit_reason": "trail"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "scalper",
+      "entry_time": "2026-06-29T10:30:00-04:00",
+      "exit_time": "2026-06-30T10:30:00-04:00",
+      "entry_px": 349.48,
+      "exit_px": 356.4696,
+      "pnl_pct": 2.0,
+      "hold_hours": 24.0,
+      "exit_reason": "target"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "swing",
+      "entry_time": "2026-06-29T10:30:00-04:00",
+      "exit_time": "2026-07-20T06:30:00-04:00",
+      "entry_px": 349.48,
+      "exit_px": 358.58,
+      "pnl_pct": 2.6039,
+      "hold_hours": 500.0,
+      "exit_reason": "max_hold"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "swing_trail",
+      "entry_time": "2026-06-29T10:30:00-04:00",
+      "exit_time": "2026-07-08T06:30:00-04:00",
+      "entry_px": 349.48,
+      "exit_px": 361.9652,
+      "pnl_pct": 3.5725,
+      "hold_hours": 212.0,
+      "exit_reason": "trail"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "scalper",
+      "entry_time": "2026-08-28T14:30:00-04:00",
+      "exit_time": "2026-08-31T06:30:00-04:00",
+      "entry_px": 346.1812,
+      "exit_px": 339.2576,
+      "pnl_pct": -2.0,
+      "hold_hours": 64.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "swing",
+      "entry_time": "2026-08-28T14:30:00-04:00",
+      "exit_time": "2026-09-01T06:30:00-04:00",
+      "entry_px": 346.1812,
+      "exit_px": 336.8274,
+      "pnl_pct": -2.702,
+      "hold_hours": 88.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "swing_trail",
+      "entry_time": "2026-08-28T14:30:00-04:00",
+      "exit_time": "2026-09-01T06:30:00-04:00",
+      "entry_px": 346.1812,
+      "exit_px": 336.8274,
+      "pnl_pct": -2.702,
+      "hold_hours": 88.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "scalper",
+      "entry_time": "2026-09-03T10:30:00-04:00",
+      "exit_time": "2026-09-08T06:30:00-04:00",
+      "entry_px": 342.85,
+      "exit_px": 335.993,
+      "pnl_pct": -2.0,
+      "hold_hours": 116.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "swing",
+      "entry_time": "2026-09-03T10:30:00-04:00",
+      "exit_time": "2026-09-09T06:30:00-04:00",
+      "entry_px": 342.85,
+      "exit_px": 331.1559,
+      "pnl_pct": -3.4108,
+      "hold_hours": 140.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "GOOGL",
+      "variant": "swing_trail",
+      "entry_time": "2026-09-03T10:30:00-04:00",
+      "exit_time": "2026-09-08T06:30:00-04:00",
+      "entry_px": 342.85,
+      "exit_px": 333.3502,
+      "pnl_pct": -2.7708,
+      "hold_hours": 116.0,
+      "exit_reason": "trail"
+    },
+    {
+      "ticker": "XOM",
+      "variant": "scalper",
+      "entry_time": "2026-07-13T10:30:00-04:00",
+      "exit_time": "2026-07-14T06:30:00-04:00",
+      "entry_px": 142.56,
+      "exit_px": 145.4112,
+      "pnl_pct": 2.0,
+      "hold_hours": 20.0,
+      "exit_reason": "target"
+    },
+    {
+      "ticker": "XOM",
+      "variant": "swing",
+      "entry_time": "2026-07-13T10:30:00-04:00",
+      "exit_time": "2026-08-03T06:30:00-04:00",
+      "entry_px": 142.56,
+      "exit_px": 155.025,
+      "pnl_pct": 8.7437,
+      "hold_hours": 500.0,
+      "exit_reason": "max_hold"
+    },
+    {
+      "ticker": "XOM",
+      "variant": "swing_trail",
+      "entry_time": "2026-07-13T10:30:00-04:00",
+      "exit_time": "2026-07-27T06:30:00-04:00",
+      "entry_px": 142.56,
+      "exit_px": 153.9487,
+      "pnl_pct": 7.9887,
+      "hold_hours": 332.0,
+      "exit_reason": "trail"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "scalper",
+      "entry_time": "2026-07-21T10:30:00-04:00",
+      "exit_time": "2026-07-21T14:30:00-04:00",
+      "entry_px": 530.84,
+      "exit_px": 541.4568,
+      "pnl_pct": 2.0,
+      "hold_hours": 4.0,
+      "exit_reason": "target"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "swing",
+      "entry_time": "2026-07-21T10:30:00-04:00",
+      "exit_time": "2026-07-28T06:30:00-04:00",
+      "entry_px": 530.84,
+      "exit_px": 457.9089,
+      "pnl_pct": -13.7388,
+      "hold_hours": 164.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "swing_trail",
+      "entry_time": "2026-07-21T10:30:00-04:00",
+      "exit_time": "2026-07-22T06:30:00-04:00",
+      "entry_px": 530.84,
+      "exit_px": 536.9531,
+      "pnl_pct": 1.1516,
+      "hold_hours": 20.0,
+      "exit_reason": "trail"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "scalper",
+      "entry_time": "2026-08-25T14:30:00-04:00",
+      "exit_time": "2026-08-26T06:30:00-04:00",
+      "entry_px": 478.87,
+      "exit_px": 488.4474,
+      "pnl_pct": 2.0,
+      "hold_hours": 16.0,
+      "exit_reason": "target"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "swing",
+      "entry_time": "2026-08-25T14:30:00-04:00",
+      "exit_time": "2026-09-03T06:30:00-04:00",
+      "entry_px": 478.87,
+      "exit_px": 448.9241,
+      "pnl_pct": -6.2535,
+      "hold_hours": 208.0,
+      "exit_reason": "stop"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "swing_trail",
+      "entry_time": "2026-08-25T14:30:00-04:00",
+      "exit_time": "2026-08-26T06:30:00-04:00",
+      "entry_px": 478.87,
+      "exit_px": 476.3864,
+      "pnl_pct": -0.5186,
+      "hold_hours": 16.0,
+      "exit_reason": "trail"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "scalper",
+      "entry_time": "2026-09-04T10:30:00-04:00",
+      "exit_time": "2026-09-04T14:30:00-04:00",
+      "entry_px": 469.24,
+      "exit_px": 478.6248,
+      "pnl_pct": 2.0,
+      "hold_hours": 4.0,
+      "exit_reason": "target"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "swing",
+      "entry_time": "2026-09-04T10:30:00-04:00",
+      "exit_time": "2026-09-11T14:30:00-04:00",
+      "entry_px": 469.24,
+      "exit_px": 516.28,
+      "pnl_pct": 10.0247,
+      "hold_hours": 172.0,
+      "exit_reason": "expired"
+    },
+    {
+      "ticker": "AMD",
+      "variant": "swing_trail",
+      "entry_time": "2026-09-04T10:30:00-04:00",
+      "exit_time": "2026-09-08T10:30:00-04:00",
+      "entry_px": 469.24,
+      "exit_px": 496.9862,
+      "pnl_pct": 5.913,
+      "hold_hours": 96.0,
+      "exit_reason": "trail"
+    }
+  ]
+}

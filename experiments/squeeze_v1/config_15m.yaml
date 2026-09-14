@@ -1,0 +1,53 @@
+# Squeeze-breakout experiment config (isolated; does not affect live trading).
+# Everything tunable. Run: ~/workspace/venv/bin/python backtest.py --config config.yaml
+
+# --- Signal bars ---
+timeframe: "15m"            # signal-bar timeframe: "1m" | "5m" | "15m" | "1h"
+trend_timeframe: "1h"      # higher-timeframe trend filter ("1d" uses daily download)
+
+# --- Bollinger squeeze ---
+bb_window: 20
+bb_std: 2.0
+bandwidth_lookback: 50     # N-period window for the squeeze reference
+squeeze_mode: "lowest"     # "lowest" (bandwidth at N-period low) | "percentile"
+squeeze_percentile: 10     # used only when squeeze_mode == "percentile"
+squeeze_recency: 5         # squeeze may be on signal bar or within previous N bars
+                           # (0 = squeeze must be true on the breakout bar itself)
+breakout_mode: "close_cross"  # "close_cross" | "close_above" | "high_cross"
+
+# --- Confirmations ---
+volume_mult: 1.5           # signal-bar volume > mult * rolling mean
+volume_lookback: 20        # rolling window (in signal bars) for mean volume
+use_trend_filter: true
+trend_ema_period: 50       # EMA period on trend_timeframe; require close > EMA
+
+# --- Session guard (regular session 09:30-16:00 America/New_York) ---
+skip_open_min: 15          # ignore signals in first N minutes after open
+skip_close_min: 10         # ignore signals in last N minutes before close
+
+# --- Exit variants (both simulated per trade; no compounding) ---
+exits_scalper:
+  target_pct: 0.02         # +2% profit target
+  stop_pct: 0.02           # -2% stop
+
+exits_swing:
+  trail_pct: 0.03          # trailing stop: exit if price falls trail_pct below peak
+  stop_pct: 0.04           # initial hard stop -4%
+  max_hold_days: 10        # force-exit at close after N days
+
+# --- Backtest universe & dates ---
+universe:
+  - AAPL
+  - MSFT
+  - NVDA
+  - AMZN
+  - META
+  - GOOGL
+  - TSLA
+  - JPM
+  - XOM
+  - NFLX
+  - AMD
+  - CRM
+start: "2026-08-13"        # yfinance 1m actually maxes at ~30d; clipped to [start, end]
+end: "2026-09-11"

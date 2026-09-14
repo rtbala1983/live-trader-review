@@ -1,0 +1,26 @@
+SELFTEST PASS {'entry_is_next_bar': True, 'no_signal_bar0': True, 'synthetic_setup': True, 'synthetic_trigger': True, 'truncate_stable': True}
+Downloading 1h data for 12 tickers ...
+Downloading daily data for 12 tickers ...
+  AAPL: 1 signals (42/4/1 phase funnel), 0 trades/variant
+  MSFT: 0 signals (42/0/0 phase funnel), 0 trades/variant
+  NVDA: 0 signals (42/2/0 phase funnel), 0 trades/variant
+  AMZN: 1 signals (42/8/1 phase funnel), 0 trades/variant
+  META: 0 signals (4/0/0 phase funnel), 0 trades/variant
+  GOOGL: 0 signals (38/1/0 phase funnel), 0 trades/variant
+  TSLA: 0 signals (0/0/0 phase funnel), 0 trades/variant
+  JPM: 0 signals (42/0/0 phase funnel), 0 trades/variant
+  XOM: 0 signals (42/0/0 phase funnel), 0 trades/variant
+  NFLX: 0 signals (0/0/0 phase funnel), 0 trades/variant
+  AMD: 0 signals (42/0/0 phase funnel), 0 trades/variant
+  CRM: 0 signals (32/0/0 phase funnel), 0 trades/variant
+
+================ BACKTEST SUMMARY ================
+config: mid_timeframe=4h sma=200 rsi=[30,40] macd=12/26/9 ema=20
+variant     trades   win%  avgWin%  avgLoss%    exp%     PF  maxDD%  avgHold
+----------------------------------------------------------------------------
+scalper          0  (no trades)
+swing            0  (no trades)
+swing_trail      0  (no trades)
+
+results written to results_4h.json
+EXIT:0

@@ -1,5 +1,8 @@
 positions.json
 trades.log
 watchlist.json
+sentiment.json
+*_cache.json
+*.pkl
 __pycache__/
 *.pyc

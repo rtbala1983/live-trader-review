@@ -18,6 +18,7 @@ sys.path.insert(0, str(HERE))
 from minute_screener import scan_live
 import executor as X
 import positions as P
+import earnings as E
 
 CFG = json.loads((HERE / "config.json").read_text())
 LOG = HERE / "trades.log"
@@ -74,6 +75,18 @@ def main():
         for act in X.reconcile():
             log(f"watchdog: {act}")
 
+    # earnings guard: never hold through an announcement — flatten open
+    # positions that report today or next session (paper only)
+    if a.paper and CFG.get("earnings_exit", True):
+        for pos in P.open_positions():
+            sym = pos["symbol"]
+            is_blocked, edate = E.blocked(sym)
+            if is_blocked:
+                px = X.last_price(sym)
+                X.flatten(sym)
+                P.close_position(sym, "earnings-exit", px)
+                log(f"EARNINGS EXIT {sym}: reports {edate}, flattened @ ~{px}")
+
     r = scan_live()
     if r.get("error"):
         log(f"scan error: {r['error']}")
@@ -89,6 +102,11 @@ def main():
         if len(P.open_positions()) >= CFG["max_positions"]:
             log(f"SKIP {sym}: max positions reached")
             continue
+        if CFG.get("earnings_exit", True):
+            is_blocked, edate = E.blocked(sym)
+            if is_blocked:
+                log(f"SKIP {sym}: earnings {edate} — no entries into earnings")
+                continue
         px = X.last_price(sym)
         if not px:
             log(f"SKIP {sym}: no quote")
@@ -99,14 +117,15 @@ def main():
             if rec:
                 P.mark_traded(sym)
                 log(f"BUY {sym} x{qty} @ {rec['entry_price']} [{al['signal']}] "
-                    f"stop {rec['stop_price']} target {rec['target_price']}"
+                    f"R={rec['risk']} stop {rec['stop_price']} "
+                    f"T1 {rec['t1_price']} T2 {rec['t2_price']}"
                     f"{sentiment_tag(sym, senti)}")
             else:
                 log(f"FAIL {sym}: entry did not fill")
         else:
+            r_, s_, t1_, t2_ = X.entry_levels(sym, px)
             log(f"WOULD BUY {sym} x{qty} @ ~{px} "
-                f"stop ~{round(px*(1-CFG['stop_pct']),2)} "
-                f"target ~{round(px*(1+CFG['target_pct']),2)} [{al['signal']}]"
+                f"R~{r_} stop ~{s_} T1 ~{t1_} T2 ~{t2_} [{al['signal']}]"
                 f"{sentiment_tag(sym, senti)}")
 
     if a.paper:

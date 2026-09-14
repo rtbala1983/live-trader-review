@@ -58,3 +58,440 @@
 2026-09-11 17:04:10 watchdog: VZ [OR_BREAKOUT]: re-placed missing exit(s) ['target']
 2026-09-11 17:04:10 watchdog: COP [OR_BREAKOUT]: re-placed missing exit(s) ['target']
 2026-09-11 17:04:10 --- loop end ---
+2026-09-11 17:05:11 --- loop start [PAPER] ---
+2026-09-11 17:05:26 scanned 20 tickers, 17 signals
+2026-09-11 17:05:26 SKIP TECH: max positions reached
+2026-09-11 17:05:26 SKIP TECH: max positions reached
+2026-09-11 17:05:26 SKIP NEM: max positions reached
+2026-09-11 17:05:26 SKIP EOG: max positions reached
+2026-09-11 17:05:26 SKIP EOG: max positions reached
+2026-09-11 17:05:26 SKIP LYB: max positions reached
+2026-09-11 17:05:26 SKIP LYB: max positions reached
+2026-09-11 17:05:30 --- loop end ---
+2026-09-11 17:06:31 --- loop start [PAPER] ---
+2026-09-11 17:06:47 scanned 20 tickers, 17 signals
+2026-09-11 17:06:47 SKIP TECH: max positions reached
+2026-09-11 17:06:47 SKIP TECH: max positions reached
+2026-09-11 17:06:47 SKIP NEM: max positions reached
+2026-09-11 17:06:47 SKIP EOG: max positions reached
+2026-09-11 17:06:47 SKIP EOG: max positions reached
+2026-09-11 17:06:47 SKIP LYB: max positions reached
+2026-09-11 17:06:47 SKIP LYB: max positions reached
+2026-09-11 17:06:51 --- loop end ---
+2026-09-11 17:07:52 --- loop start [PAPER] ---
+2026-09-11 17:08:07 scanned 20 tickers, 17 signals
+2026-09-11 17:08:07 SKIP TECH: max positions reached
+2026-09-11 17:08:07 SKIP TECH: max positions reached
+2026-09-11 17:08:07 SKIP NEM: max positions reached
+2026-09-11 17:08:07 SKIP EOG: max positions reached
+2026-09-11 17:08:07 SKIP EOG: max positions reached
+2026-09-11 17:08:07 SKIP LYB: max positions reached
+2026-09-11 17:08:07 SKIP LYB: max positions reached
+2026-09-11 17:08:11 --- loop end ---
+2026-09-11 17:09:11 --- loop start [PAPER] ---
+2026-09-11 17:09:26 scanned 20 tickers, 17 signals
+2026-09-11 17:09:26 SKIP TECH: max positions reached
+2026-09-11 17:09:26 SKIP TECH: max positions reached
+2026-09-11 17:09:26 SKIP NEM: max positions reached
+2026-09-11 17:09:26 SKIP EOG: max positions reached
+2026-09-11 17:09:26 SKIP EOG: max positions reached
+2026-09-11 17:09:26 SKIP LYB: max positions reached
+2026-09-11 17:09:26 SKIP LYB: max positions reached
+2026-09-11 17:09:30 --- loop end ---
+2026-09-11 17:10:30 --- loop start [PAPER] ---
+2026-09-11 17:10:46 scanned 20 tickers, 17 signals
+2026-09-11 17:10:46 SKIP TECH: max positions reached
+2026-09-11 17:10:46 SKIP TECH: max positions reached
+2026-09-11 17:10:46 SKIP NEM: max positions reached
+2026-09-11 17:10:46 SKIP EOG: max positions reached
+2026-09-11 17:10:46 SKIP EOG: max positions reached
+2026-09-11 17:10:46 SKIP LYB: max positions reached
+2026-09-11 17:10:46 SKIP LYB: max positions reached
+2026-09-11 17:10:49 --- loop end ---
+2026-09-11 17:11:50 --- loop start [PAPER] ---
+2026-09-11 17:12:06 scanned 20 tickers, 17 signals
+2026-09-11 17:12:06 SKIP TECH: max positions reached
+2026-09-11 17:12:06 SKIP TECH: max positions reached
+2026-09-11 17:12:06 SKIP NEM: max positions reached
+2026-09-11 17:12:06 SKIP EOG: max positions reached
+2026-09-11 17:12:06 SKIP EOG: max positions reached
+2026-09-11 17:12:06 SKIP LYB: max positions reached
+2026-09-11 17:12:06 SKIP LYB: max positions reached
+2026-09-11 17:12:10 --- loop end ---
+2026-09-11 17:13:10 --- loop start [PAPER] ---
+2026-09-11 17:13:26 scanned 20 tickers, 17 signals
+2026-09-11 17:13:26 SKIP TECH: max positions reached
+2026-09-11 17:13:26 SKIP TECH: max positions reached
+2026-09-11 17:13:26 SKIP NEM: max positions reached
+2026-09-11 17:13:26 SKIP EOG: max positions reached
+2026-09-11 17:13:26 SKIP EOG: max positions reached
+2026-09-11 17:13:26 SKIP LYB: max positions reached
+2026-09-11 17:13:26 SKIP LYB: max positions reached
+2026-09-11 17:13:29 --- loop end ---
+2026-09-11 17:14:30 --- loop start [PAPER] ---
+2026-09-11 17:14:44 scanned 20 tickers, 17 signals
+2026-09-11 17:14:44 SKIP TECH: max positions reached
+2026-09-11 17:14:44 SKIP TECH: max positions reached
+2026-09-11 17:14:44 SKIP NEM: max positions reached
+2026-09-11 17:14:44 SKIP EOG: max positions reached
+2026-09-11 17:14:44 SKIP EOG: max positions reached
+2026-09-11 17:14:44 SKIP LYB: max positions reached
+2026-09-11 17:14:44 SKIP LYB: max positions reached
+2026-09-11 17:14:48 --- loop end ---
+2026-09-11 17:15:49 --- loop start [PAPER] ---
+2026-09-11 17:16:04 scanned 20 tickers, 17 signals
+2026-09-11 17:16:04 SKIP TECH: max positions reached
+2026-09-11 17:16:04 SKIP TECH: max positions reached
+2026-09-11 17:16:04 SKIP NEM: max positions reached
+2026-09-11 17:16:04 SKIP EOG: max positions reached
+2026-09-11 17:16:04 SKIP EOG: max positions reached
+2026-09-11 17:16:04 SKIP LYB: max positions reached
+2026-09-11 17:16:04 SKIP LYB: max positions reached
+2026-09-11 17:16:08 --- loop end ---
+2026-09-11 17:17:08 --- loop start [PAPER] ---
+2026-09-11 17:17:24 scanned 20 tickers, 17 signals
+2026-09-11 17:17:24 SKIP TECH: max positions reached
+2026-09-11 17:17:24 SKIP TECH: max positions reached
+2026-09-11 17:17:24 SKIP NEM: max positions reached
+2026-09-11 17:17:24 SKIP EOG: max positions reached
+2026-09-11 17:17:24 SKIP EOG: max positions reached
+2026-09-11 17:17:24 SKIP LYB: max positions reached
+2026-09-11 17:17:24 SKIP LYB: max positions reached
+2026-09-11 17:17:28 --- loop end ---
+2026-09-11 17:18:28 --- loop start [PAPER] ---
+2026-09-11 17:18:46 scanned 20 tickers, 17 signals
+2026-09-11 17:18:46 SKIP TECH: max positions reached
+2026-09-11 17:18:46 SKIP TECH: max positions reached
+2026-09-11 17:18:46 SKIP NEM: max positions reached
+2026-09-11 17:18:46 SKIP EOG: max positions reached
+2026-09-11 17:18:46 SKIP EOG: max positions reached
+2026-09-11 17:18:46 SKIP LYB: max positions reached
+2026-09-11 17:18:46 SKIP LYB: max positions reached
+2026-09-11 17:18:50 --- loop end ---
+2026-09-11 17:19:51 --- loop start [PAPER] ---
+2026-09-11 17:20:06 scanned 20 tickers, 17 signals
+2026-09-11 17:20:06 SKIP TECH: max positions reached
+2026-09-11 17:20:06 SKIP TECH: max positions reached
+2026-09-11 17:20:06 SKIP NEM: max positions reached
+2026-09-11 17:20:06 SKIP EOG: max positions reached
+2026-09-11 17:20:06 SKIP EOG: max positions reached
+2026-09-11 17:20:06 SKIP LYB: max positions reached
+2026-09-11 17:20:06 SKIP LYB: max positions reached
+2026-09-11 17:20:10 --- loop end ---
+2026-09-11 17:21:11 --- loop start [PAPER] ---
+2026-09-11 17:21:26 scanned 20 tickers, 17 signals
+2026-09-11 17:21:26 SKIP TECH: max positions reached
+2026-09-11 17:21:26 SKIP TECH: max positions reached
+2026-09-11 17:21:26 SKIP NEM: max positions reached
+2026-09-11 17:21:26 SKIP EOG: max positions reached
+2026-09-11 17:21:26 SKIP EOG: max positions reached
+2026-09-11 17:21:26 SKIP LYB: max positions reached
+2026-09-11 17:21:26 SKIP LYB: max positions reached
+2026-09-11 17:21:30 --- loop end ---
+2026-09-11 17:22:31 --- loop start [PAPER] ---
+2026-09-11 17:22:46 scanned 20 tickers, 17 signals
+2026-09-11 17:22:46 SKIP TECH: max positions reached
+2026-09-11 17:22:46 SKIP TECH: max positions reached
+2026-09-11 17:22:46 SKIP NEM: max positions reached
+2026-09-11 17:22:46 SKIP EOG: max positions reached
+2026-09-11 17:22:46 SKIP EOG: max positions reached
+2026-09-11 17:22:46 SKIP LYB: max positions reached
+2026-09-11 17:22:46 SKIP LYB: max positions reached
+2026-09-11 17:22:50 --- loop end ---
+2026-09-11 17:23:51 --- loop start [PAPER] ---
+2026-09-11 17:24:06 scanned 20 tickers, 17 signals
+2026-09-11 17:24:06 SKIP TECH: max positions reached
+2026-09-11 17:24:06 SKIP TECH: max positions reached
+2026-09-11 17:24:06 SKIP NEM: max positions reached
+2026-09-11 17:24:06 SKIP EOG: max positions reached
+2026-09-11 17:24:06 SKIP EOG: max positions reached
+2026-09-11 17:24:06 SKIP LYB: max positions reached
+2026-09-11 17:24:06 SKIP LYB: max positions reached
+2026-09-11 17:24:10 --- loop end ---
+2026-09-11 17:25:11 --- loop start [PAPER] ---
+2026-09-11 17:25:26 scanned 20 tickers, 17 signals
+2026-09-11 17:25:26 SKIP TECH: max positions reached
+2026-09-11 17:25:26 SKIP TECH: max positions reached
+2026-09-11 17:25:26 SKIP NEM: max positions reached
+2026-09-11 17:25:26 SKIP EOG: max positions reached
+2026-09-11 17:25:26 SKIP EOG: max positions reached
+2026-09-11 17:25:26 SKIP LYB: max positions reached
+2026-09-11 17:25:26 SKIP LYB: max positions reached
+2026-09-11 17:25:30 --- loop end ---
+2026-09-11 17:26:30 --- loop start [PAPER] ---
+2026-09-11 17:26:47 scanned 20 tickers, 17 signals
+2026-09-11 17:26:47 SKIP TECH: max positions reached
+2026-09-11 17:26:47 SKIP TECH: max positions reached
+2026-09-11 17:26:47 SKIP NEM: max positions reached
+2026-09-11 17:26:47 SKIP EOG: max positions reached
+2026-09-11 17:26:47 SKIP EOG: max positions reached
+2026-09-11 17:26:47 SKIP LYB: max positions reached
+2026-09-11 17:26:47 SKIP LYB: max positions reached
+2026-09-11 17:26:51 --- loop end ---
+2026-09-11 17:27:52 --- loop start [PAPER] ---
+2026-09-11 17:28:07 scanned 20 tickers, 17 signals
+2026-09-11 17:28:07 SKIP TECH: max positions reached
+2026-09-11 17:28:07 SKIP TECH: max positions reached
+2026-09-11 17:28:07 SKIP NEM: max positions reached
+2026-09-11 17:28:07 SKIP EOG: max positions reached
+2026-09-11 17:28:07 SKIP EOG: max positions reached
+2026-09-11 17:28:07 SKIP LYB: max positions reached
+2026-09-11 17:28:07 SKIP LYB: max positions reached
+2026-09-11 17:28:11 --- loop end ---
+2026-09-11 17:29:12 --- loop start [PAPER] ---
+2026-09-11 17:29:28 scanned 20 tickers, 17 signals
+2026-09-11 17:29:28 SKIP TECH: max positions reached
+2026-09-11 17:29:28 SKIP TECH: max positions reached
+2026-09-11 17:29:28 SKIP NEM: max positions reached
+2026-09-11 17:29:28 SKIP EOG: max positions reached
+2026-09-11 17:29:28 SKIP EOG: max positions reached
+2026-09-11 17:29:28 SKIP LYB: max positions reached
+2026-09-11 17:29:28 SKIP LYB: max positions reached
+2026-09-11 17:29:31 --- loop end ---
+2026-09-11 17:30:32 --- loop start [PAPER] ---
+2026-09-11 17:30:48 scanned 20 tickers, 17 signals
+2026-09-11 17:30:48 SKIP TECH: max positions reached
+2026-09-11 17:30:48 SKIP TECH: max positions reached
+2026-09-11 17:30:48 SKIP NEM: max positions reached
+2026-09-11 17:30:48 SKIP EOG: max positions reached
+2026-09-11 17:30:48 SKIP EOG: max positions reached
+2026-09-11 17:30:48 SKIP LYB: max positions reached
+2026-09-11 17:30:48 SKIP LYB: max positions reached
+2026-09-11 17:30:51 --- loop end ---
+Cookie/crumb fetch failed (Timeout), continuing without crumb
+$GM: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (Timeout), continuing without crumb
+$BAC: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (Timeout), continuing without crumb
+$BNY: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (Timeout), continuing without crumb
+$LYB: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (Timeout), continuing without crumb
+Cookie/crumb fetch failed (ProxyError), continuing without crumb
+$COP: possibly delisted; no price data found  (period=1d)
+$VZ: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$UBER: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$WBD: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$DVN: possibly delisted; no price data found  (period=1d)
+$AWK: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$OXY: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$HPQ: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$EOG: possibly delisted; no price data found  (period=1d)
+$TECH: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$C: possibly delisted; no price data found  (period=1d)
+$NEM: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$STT: possibly delisted; no price data found  (period=1d)
+$EXE: possibly delisted; no price data found  (period=1d)
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+Cookie/crumb fetch failed (ConnectionError), continuing without crumb
+$AES: possibly delisted; no price data found  (period=1d)
+$WFC: possibly delisted; no price data found  (period=1d)
+
+20 Failed downloads:
+['GM', 'BAC', 'BNY', 'LYB', 'COP', 'VZ', 'UBER', 'WBD', 'DVN', 'AWK', 'OXY', 'HPQ', 'EOG', 'TECH', 'C', 'NEM', 'STT', 'EXE', 'AES', 'WFC']: possibly delisted; no price data found  (period=1d)
+2026-09-11 17:31:52 --- loop start [PAPER] ---
+2026-09-11 17:34:29 scanned 0 tickers, 0 signals
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/urllib/request.py", line 1344, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/usr/lib/python3.12/http/client.py", line 1365, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1411, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1360, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1120, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.12/http/client.py", line 1064, in send
+    self.connect()
+  File "/usr/lib/python3.12/http/client.py", line 1499, in connect
+    super().connect()
+  File "/usr/lib/python3.12/http/client.py", line 1030, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/live-trader/run_loop.py", line 119, in <module>
+    main()
+  File "/home/hatch/workspace/live-trader/run_loop.py", line 113, in main
+    for act in X.reconcile():
+               ^^^^^^^^^^^^^
+  File "/home/hatch/workspace/live-trader/executor.py", line 118, in reconcile
+    orders = _order_map(acct)
+             ^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/live-trader/executor.py", line 92, in _order_map
+    return {str(o.get("id")): o for o in T.get_orders(acct, prod=PROD, include_tags=True)}
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/skills/tradier/bin/tradier_api.py", line 99, in get_orders
+    r = api("GET", f"/accounts/{account}/orders", params=params, prod=prod)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/skills/tradier/bin/tradier_api.py", line 54, in api
+    with urllib.request.urlopen(req, data=body, timeout=30) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1392, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1347, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 111] Connection refused>
+2026-09-11 19:33:49 --- loop start [PAPER] ---
+2026-09-11 19:34:08 scanned 20 tickers, 17 signals
+2026-09-11 19:34:08 SKIP TECH: max positions reached
+2026-09-11 19:34:08 SKIP TECH: max positions reached
+2026-09-11 19:34:08 SKIP NEM: max positions reached
+2026-09-11 19:34:08 SKIP EOG: max positions reached
+2026-09-11 19:34:08 SKIP EOG: max positions reached
+2026-09-11 19:34:08 SKIP LYB: max positions reached
+2026-09-11 19:34:08 SKIP LYB: max positions reached
+2026-09-11 19:34:12 --- loop end ---
+2026-09-11 19:35:13 --- loop start [PAPER] ---
+2026-09-11 19:35:32 scanned 20 tickers, 17 signals
+2026-09-11 19:35:32 SKIP TECH: max positions reached
+2026-09-11 19:35:32 SKIP TECH: max positions reached
+2026-09-11 19:35:32 SKIP NEM: max positions reached
+2026-09-11 19:35:32 SKIP EOG: max positions reached
+2026-09-11 19:35:32 SKIP EOG: max positions reached
+2026-09-11 19:35:32 SKIP LYB: max positions reached
+2026-09-11 19:35:32 SKIP LYB: max positions reached
+2026-09-11 19:35:35 --- loop end ---
+2026-09-11 19:36:36 --- loop start [PAPER] ---
+2026-09-11 19:36:54 scanned 20 tickers, 17 signals
+2026-09-11 19:36:54 SKIP TECH: max positions reached
+2026-09-11 19:36:54 SKIP TECH: max positions reached
+2026-09-11 19:36:54 SKIP NEM: max positions reached
+2026-09-11 19:36:54 SKIP EOG: max positions reached
+2026-09-11 19:36:54 SKIP EOG: max positions reached
+2026-09-11 19:36:54 SKIP LYB: max positions reached
+2026-09-11 19:36:54 SKIP LYB: max positions reached
+2026-09-11 19:36:58 --- loop end ---
+2026-09-11 19:37:58 --- loop start [PAPER] ---
+2026-09-11 19:38:17 scanned 20 tickers, 17 signals
+2026-09-11 19:38:17 SKIP TECH: max positions reached
+2026-09-11 19:38:17 SKIP TECH: max positions reached
+2026-09-11 19:38:17 SKIP NEM: max positions reached
+2026-09-11 19:38:17 SKIP EOG: max positions reached
+2026-09-11 19:38:17 SKIP EOG: max positions reached
+2026-09-11 19:38:17 SKIP LYB: max positions reached
+2026-09-11 19:38:17 SKIP LYB: max positions reached
+2026-09-11 19:38:20 --- loop end ---
+2026-09-11 19:39:21 --- loop start [PAPER] ---
+2026-09-11 19:39:39 scanned 20 tickers, 17 signals
+2026-09-11 19:39:39 SKIP TECH: max positions reached
+2026-09-11 19:39:39 SKIP TECH: max positions reached
+2026-09-11 19:39:39 SKIP NEM: max positions reached
+2026-09-11 19:39:39 SKIP EOG: max positions reached
+2026-09-11 19:39:39 SKIP EOG: max positions reached
+2026-09-11 19:39:39 SKIP LYB: max positions reached
+2026-09-11 19:39:39 SKIP LYB: max positions reached
+2026-09-11 19:39:44 --- loop end ---
+2026-09-11 19:40:44 --- loop start [PAPER] ---
+2026-09-11 19:41:03 scanned 20 tickers, 17 signals
+2026-09-11 19:41:03 SKIP TECH: max positions reached
+2026-09-11 19:41:03 SKIP TECH: max positions reached
+2026-09-11 19:41:03 SKIP NEM: max positions reached
+2026-09-11 19:41:03 SKIP EOG: max positions reached
+2026-09-11 19:41:03 SKIP EOG: max positions reached
+2026-09-11 19:41:03 SKIP LYB: max positions reached
+2026-09-11 19:41:03 SKIP LYB: max positions reached
+2026-09-11 19:41:07 --- loop end ---
+2026-09-11 19:42:08 --- loop start [PAPER] ---
+2026-09-11 19:42:26 scanned 20 tickers, 17 signals
+2026-09-11 19:42:26 SKIP TECH: max positions reached
+2026-09-11 19:42:26 SKIP TECH: max positions reached
+2026-09-11 19:42:26 SKIP NEM: max positions reached
+2026-09-11 19:42:26 SKIP EOG: max positions reached
+2026-09-11 19:42:26 SKIP EOG: max positions reached
+2026-09-11 19:42:26 SKIP LYB: max positions reached
+2026-09-11 19:42:26 SKIP LYB: max positions reached
+2026-09-11 19:42:30 --- loop end ---
+2026-09-11 19:43:30 --- loop start [PAPER] ---
+2026-09-11 19:43:48 scanned 20 tickers, 17 signals
+2026-09-11 19:43:48 SKIP TECH: max positions reached
+2026-09-11 19:43:48 SKIP TECH: max positions reached
+2026-09-11 19:43:48 SKIP NEM: max positions reached
+2026-09-11 19:43:48 SKIP EOG: max positions reached
+2026-09-11 19:43:48 SKIP EOG: max positions reached
+2026-09-11 19:43:48 SKIP LYB: max positions reached
+2026-09-11 19:43:48 SKIP LYB: max positions reached
+2026-09-11 19:43:52 --- loop end ---
+2026-09-11 19:44:53 --- loop start [PAPER] ---
+2026-09-11 19:45:12 scanned 20 tickers, 17 signals
+2026-09-11 19:45:12 SKIP TECH: max positions reached
+2026-09-11 19:45:12 SKIP TECH: max positions reached
+2026-09-11 19:45:12 SKIP NEM: max positions reached
+2026-09-11 19:45:12 SKIP EOG: max positions reached
+2026-09-11 19:45:12 SKIP EOG: max positions reached
+2026-09-11 19:45:12 SKIP LYB: max positions reached
+2026-09-11 19:45:12 SKIP LYB: max positions reached
+2026-09-11 19:45:16 --- loop end ---
+2026-09-11 19:46:17 --- loop start [PAPER] ---
+2026-09-11 19:46:36 scanned 20 tickers, 17 signals
+2026-09-11 19:46:36 SKIP TECH: max positions reached
+2026-09-11 19:46:36 SKIP TECH: max positions reached
+2026-09-11 19:46:36 SKIP NEM: max positions reached
+2026-09-11 19:46:36 SKIP EOG: max positions reached
+2026-09-11 19:46:36 SKIP EOG: max positions reached
+2026-09-11 19:46:36 SKIP LYB: max positions reached
+2026-09-11 19:46:36 SKIP LYB: max positions reached
+2026-09-11 19:46:40 --- loop end ---
+2026-09-11 19:47:41 --- loop start [PAPER] ---
+2026-09-11 19:48:00 scanned 20 tickers, 17 signals
+2026-09-11 19:48:00 SKIP TECH: max positions reached
+2026-09-11 19:48:00 SKIP TECH: max positions reached
+2026-09-11 19:48:00 SKIP NEM: max positions reached
+2026-09-11 19:48:00 SKIP EOG: max positions reached
+2026-09-11 19:48:00 SKIP EOG: max positions reached
+2026-09-11 19:48:00 SKIP LYB: max positions reached
+2026-09-11 19:48:00 SKIP LYB: max positions reached
+2026-09-11 19:48:04 --- loop end ---
+2026-09-11 19:49:04 --- loop start [PAPER] ---
+2026-09-11 19:49:22 scanned 20 tickers, 17 signals
+2026-09-11 19:49:22 SKIP TECH: max positions reached
+2026-09-11 19:49:22 SKIP TECH: max positions reached
+2026-09-11 19:49:22 SKIP NEM: max positions reached
+2026-09-11 19:49:22 SKIP EOG: max positions reached
+2026-09-11 19:49:22 SKIP EOG: max positions reached
+2026-09-11 19:49:22 SKIP LYB: max positions reached
+2026-09-11 19:49:22 SKIP LYB: max positions reached
+2026-09-11 19:49:26 --- loop end ---
+2026-09-11 19:50:27 --- loop start [PAPER] ---
+2026-09-11 19:50:46 scanned 20 tickers, 17 signals
+2026-09-11 19:50:48 BUY TECH x6 @ 72.34 [VWAP_BREAKOUT] stop 70.89 target 75.23 sentiment +1.00 (5B/0b/30msg)
+2026-09-11 19:50:50 BUY NEM x3 @ 126.48 [VWAP_BREAKOUT] stop 123.95 target 131.54 sentiment +1.00 (16B/0b/30msg)
+2026-09-11 19:50:52 BUY EOG x3 @ 147.11 [OR_BREAKOUT] stop 144.17 target 152.99 sentiment +1.00 (9B/0b/30msg)
+2026-09-11 19:50:54 BUY LYB x7 @ 63.72 [OR_BREAKOUT] stop 62.45 target 66.27 sentiment +1.00 (6B/0b/30msg)
+2026-09-11 19:50:57 --- loop end ---
+2026-09-11 19:51:58 --- loop start [PAPER] ---
+2026-09-11 19:52:17 scanned 20 tickers, 17 signals
+2026-09-11 19:52:19 --- loop end ---

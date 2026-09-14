@@ -1,0 +1,72 @@
+sma_period: 200
+mid_timeframe: 4h
+rsi_period: 14
+rsi_low: 30
+rsi_high: 40
+swing_lookback: 50
+support_proximity_pct: 0.015
+use_daily_ma_support: true
+daily_ma_period: 50
+trigger_window: 20
+macd_fast: 12
+macd_slow: 26
+macd_signal: 9
+ema_period: 20
+stop_buffer_pct: 0.005
+exits_scalper:
+  target_pct: 0.02
+  stop_pct: 0.02
+exits_swing:
+  risk_reward: 2.0
+  use_trail: false
+  trail_pct: 0.03
+  max_hold_days: 20
+exits_swing_trail:
+  risk_reward: 2.0
+  use_trail: true
+  trail_pct: 0.03
+  max_hold_days: 20
+universe:
+- AAPL
+- MSFT
+- NVDA
+- AMZN
+- META
+- GOOGL
+- TSLA
+- JPM
+- XOM
+- NFLX
+- AMD
+- CRM
+- AVGO
+- COST
+- WMT
+- LLY
+- V
+- MA
+- UNH
+- HD
+- PG
+- JNJ
+- BAC
+- ORCL
+- ADBE
+- ABBV
+- KO
+- PEP
+- TMUS
+- CSCO
+- ACN
+- LIN
+- TXN
+- INTU
+- QCOM
+- AMGN
+- HON
+- IBM
+- GE
+- CAT
+start: '2024-10-15'
+end: '2026-09-11'
+rsi_source: daily
