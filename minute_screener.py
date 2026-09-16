@@ -1,23 +1,35 @@
 #!/usr/bin/env python3
 """
-minute_screener.py — Iteration 1: solid intraday screener.
+minute_screener.py — intraday signal engine (entry side).
 
-Watches a watchlist on 1-minute bars and emits signals. Signals only — no orders,
-no broker, no money. Designed so the live loop will call `scan_live()` once a
-minute; `replay_day()` replays a historical session bar-by-bar with no look-ahead
-for validation.
+Live path (used by run_loop.py every minute): scans HOURLY bars and emits
+signals evaluated at the latest bar. The loop still ticks every 60s; signals
+simply evolve as hourly bars form and complete.
 
-Signals (ported from Rtb's kiro / app_google / gap-and-go code, quirks removed):
-  1. OR_BREAKOUT   — 15-min opening-range break: close crosses above OR high.
-  2. VWAP_BREAKOUT — app_google rule: close above first-10-min high AND above VWAP.
-  3. BULL_FLAG     — kiro rule: 2%+ flagpole in 3-5 bars, low-volume pullback
-                     (pullback avg vol <= 0.5x pole vol), then close > flag high.
+Signals (ported from Rtb's kiro / app_google / gap-and-go code, quirks removed,
+translated to the hourly timeframe):
+  1. OR_BREAKOUT   — first-hour range break: hourly close crosses above the
+                     first hourly bar's high.
+  2. VWAP_BREAKOUT — hourly close above first-hour high AND above session VWAP.
+  3. BULL_FLAG     — 2%+ flagpole in 3-5 hourly bars, low-volume pullback,
+                     then close > flag high.
+
+replay_day()/scan_watchlist() keep the original 1-minute logic for historical
+validation of the intraday patterns.
 """
 import yfinance as yf
 import pandas as pd
 import numpy as np
 
-OR_MINUTES = 15
+OR_MINUTES = 15          # 1-minute validation path: opening-range length
+
+# Live signal timeframe (entries). The loop still ticks every minute; signals
+# are evaluated on these bars as they form/complete.
+BAR_INTERVAL = "1h"
+BAR_PERIOD = "5d"          # history fetched per scan (pattern context)
+OR_BARS = 1                # opening range = first OR_BARS bars of the session
+FIRSTN_BARS = 1            # breakout reference = high of first FIRSTN_BARS bars
+MIN_BARS = 10              # minimum bars of history before pattern signals arm
 
 
 def fetch_intraday(ticker, period="5d", interval="1m"):
@@ -29,7 +41,7 @@ def fetch_intraday(ticker, period="5d", interval="1m"):
 
 
 def fetch_intraday_batch(tickers, period="1d", interval="1m"):
-    """One batched download for the whole watchlist -> {ticker: 1m-bar DataFrame}.
+    """One batched download for the whole watchlist -> {ticker: bar DataFrame}.
 
     The per-minute loop calls this once per tick instead of one request per
     ticker, which keeps us far under yfinance's throttle limits."""
@@ -58,28 +70,32 @@ def session_vwap(bars):
     return cum_tpv / cum_v
 
 
-def detect_bar_signals(bars, i, or_high, or_low, first10_high, fired):
-    """Evaluate signals at bar i using ONLY bars[0..i]. Returns list of signal names."""
+def detect_bar_signals(bars, i, or_high, or_low, firstn_high, fired,
+                       sess_start=0, or_bars=OR_MINUTES, min_bars=10):
+    """Evaluate signals at bar i using ONLY bars[0..i] for pattern context,
+    with session-anchored levels (VWAP) from bars[sess_start..i].
+    Returns list of signal names."""
     out = []
     row = bars.iloc[i]
     prev = bars.iloc[i - 1]
-    vwap = session_vwap(bars.iloc[: i + 1]).iloc[-1]
+    sess = bars.iloc[sess_start:i + 1]
+    vwap = session_vwap(sess).iloc[-1]
     close, prev_close = float(row["Close"]), float(prev["Close"])
 
-    # 1. Opening-range breakout (fresh cross above OR high)
-    if i >= OR_MINUTES and "OR_BREAKOUT" not in fired:
+    # 1. Opening-range breakout (fresh cross above OR high), after OR complete
+    if i >= sess_start + or_bars and "OR_BREAKOUT" not in fired:
         if close > or_high and prev_close <= or_high:
             out.append("OR_BREAKOUT")
 
-    # 2. VWAP breakout (app_google): above first-10-min high AND above VWAP
-    if i >= 10 and "VWAP_BREAKOUT" not in fired:
-        prev_vwap = session_vwap(bars.iloc[:i]).iloc[-1]
-        if (close > first10_high and close > vwap
-                and (prev_close <= first10_high or prev_close <= prev_vwap)):
+    # 2. VWAP breakout: above first-N-bar high AND above session VWAP
+    if i >= min_bars and "VWAP_BREAKOUT" not in fired:
+        prev_vwap = session_vwap(sess.iloc[:-1]).iloc[-1] if len(sess) > 1 else vwap
+        if (close > firstn_high and close > vwap
+                and (prev_close <= firstn_high or prev_close <= prev_vwap)):
             out.append("VWAP_BREAKOUT")
 
-    # 3. Bull flag (kiro): pole 3-5 bars gaining >=2%, quiet pullback, break of flag high
-    if i >= 10 and "BULL_FLAG" not in fired:
+    # 3. Bull flag: pole 3-5 bars gaining >=2%, quiet pullback, break of flag high
+    if i >= min_bars and "BULL_FLAG" not in fired:
         for pole_len in (3, 4, 5):
             ps = i - pole_len  # pole starts here; bars[ps..i] = pole + 1 pullback bar min
             if ps < 5:
@@ -113,7 +129,8 @@ def replay_day(ticker, day_df):
     first10_high = float(bars.iloc[:10]["High"].max())
     fired, alerts = set(), []
     for i in range(1, len(bars)):
-        for sig in detect_bar_signals(bars, i, or_high, or_low, first10_high, fired):
+        for sig in detect_bar_signals(bars, i, or_high, or_low, first10_high, fired,
+                                      sess_start=0, or_bars=OR_MINUTES, min_bars=10):
             fired.add(sig)
             alerts.append({
                 "ticker": ticker,
@@ -127,6 +144,36 @@ def replay_day(ticker, day_df):
     for a in alerts:
         a["time"] = str(idx[a["bar"]])
         del a["bar"]
+    return alerts
+
+
+def replay_hourly(ticker, df):
+    """Evaluate hourly signals over today's session. df: multi-day 1h bars.
+    The opening range is today's first hourly bar; the session VWAP is anchored
+    at today's first bar; the bull-flag pattern may draw on recent history.
+    Returns list of alert dicts for bars evaluated today."""
+    from zoneinfo import ZoneInfo
+    import datetime
+    if df is None or df.empty or len(df) < MIN_BARS + 2:
+        return []
+    today = datetime.datetime.now(ZoneInfo("America/Phoenix")).date()
+    dates = df.index.date
+    if dates[-1] != today:
+        return []  # no bars yet today (pre-market) — nothing to evaluate
+    pos = [k for k, d in enumerate(dates) if d == today]
+    f0 = pos[0]
+    first = df.iloc[f0:f0 + FIRSTN_BARS]
+    or_high, or_low = float(first["High"].max()), float(first["Low"].min())
+    firstn_high = float(first["High"].max())
+    alerts, fired = [], set()
+    for i in pos[1:]:  # today's bars after the opening-range bar(s)
+        for sig in detect_bar_signals(df, i, or_high, or_low, firstn_high, fired,
+                                      sess_start=f0, or_bars=OR_BARS,
+                                      min_bars=MIN_BARS):
+            fired.add(sig)
+            alerts.append({"ticker": ticker, "signal": sig,
+                           "price": round(float(df.iloc[i]["Close"]), 2),
+                           "time": str(df.index[i])})
     return alerts
 
 
@@ -147,8 +194,9 @@ def scan_watchlist(tickers, period="5d"):
 
 
 def scan_live(watchlist_path=None):
-    """One pass of the production loop: read today's watchlist, scan the current
-    session's 1m bars, return alerts. The every-minute orchestrator calls this."""
+    """One pass of the production loop: read today's watchlist, scan HOURLY
+    bars, return alerts. The every-minute orchestrator calls this; signals
+    evolve as hourly bars form and complete."""
     import json
     from pathlib import Path
     wl_path = Path(watchlist_path or Path(__file__).parent / "watchlist.json")
@@ -156,7 +204,7 @@ def scan_live(watchlist_path=None):
         return {"error": f"no watchlist at {wl_path} — run watchlist_builder.py after the daily screen"}
     wl = json.loads(wl_path.read_text())
     tickers = [e["ticker"] for e in wl["tickers"]]
-    frames = fetch_intraday_batch(tickers)
+    frames = fetch_intraday_batch(tickers, period=BAR_PERIOD, interval=BAR_INTERVAL)
     alerts = []
     last_date = None
     for t in tickers:
@@ -164,8 +212,7 @@ def scan_live(watchlist_path=None):
         if df is None or df.empty:
             continue
         last_date = df.index[-1].date()
-        day_df = df[df.index.date == last_date]
-        alerts.extend(replay_day(t, day_df))
+        alerts.extend(replay_hourly(t, df))
     return {"date": str(last_date) if last_date else None,
             "tickers_scanned": len(frames), "alerts": alerts}
 
