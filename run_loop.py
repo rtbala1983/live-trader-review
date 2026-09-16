@@ -49,6 +49,28 @@ def sentiment_tag(sym, senti):
             f"({s['bullish']}B/{s['bearish']}b/{s['messages']}msg)")
 
 
+def load_scores():
+    """Screening scores from the morning watchlist build (watchlist.json).
+    Returns {ticker: {'score': float, 'screener': str}}; {} on any problem —
+    scores are annotation-only, never a gate."""
+    try:
+        d = json.loads((HERE / "watchlist.json").read_text())
+        out = {}
+        for t in d.get("tickers", []):
+            out[t["ticker"]] = {"score": t.get("score"),
+                                "screener": t.get("screener")}
+        return out
+    except Exception:
+        return {}
+
+
+def score_tag(sym, scores):
+    s = scores.get(sym)
+    if not s or s.get("score") is None:
+        return ""
+    return f" screen {s['score']:.1f} ({s.get('screener') or '?'})"
+
+
 def market_open_now():
     """True on Mon-Fri 06:30-13:00 America/Phoenix (9:30-16:00 ET)."""
     import datetime
@@ -94,6 +116,7 @@ def main():
     alerts = r.get("alerts", [])
     log(f"scanned {r.get('tickers_scanned')} tickers, {len(alerts)} signals")
     senti = load_sentiment()
+    scores = load_scores()
 
     for al in alerts:
         sym = al["ticker"]
@@ -116,9 +139,14 @@ def main():
             rec = X.enter_bracket(sym, qty, signal=al["signal"])
             if rec:
                 P.mark_traded(sym)
+                sc = scores.get(sym, {})
+                if sc.get("score") is not None:
+                    P.update_position(sym, screen_score=sc["score"],
+                                      screen_screener=sc.get("screener"))
                 log(f"BUY {sym} x{qty} @ {rec['entry_price']} [{al['signal']}] "
                     f"R={rec['risk']} stop {rec['stop_price']} "
                     f"T1 {rec['t1_price']} T2 {rec['t2_price']}"
+                    f"{score_tag(sym, scores)}"
                     f"{sentiment_tag(sym, senti)}")
             else:
                 log(f"FAIL {sym}: entry did not fill")
@@ -126,6 +154,7 @@ def main():
             r_, s_, t1_, t2_ = X.entry_levels(sym, px)
             log(f"WOULD BUY {sym} x{qty} @ ~{px} "
                 f"R~{r_} stop ~{s_} T1 ~{t1_} T2 ~{t2_} [{al['signal']}]"
+                f"{score_tag(sym, scores)}"
                 f"{sentiment_tag(sym, senti)}")
 
     if a.paper:

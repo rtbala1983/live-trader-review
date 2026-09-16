@@ -495,3 +495,1978 @@ urllib.error.URLError: <urlopen error [Errno 111] Connection refused>
 2026-09-11 19:51:58 --- loop start [PAPER] ---
 2026-09-11 19:52:17 scanned 20 tickers, 17 signals
 2026-09-11 19:52:19 --- loop end ---
+2026-09-14 14:00:08 --- loop start [PAPER] ---
+2026-09-14 14:00:16 scanned 23 tickers, 16 signals
+2026-09-14 14:00:19 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:01:20 --- loop start [PAPER] ---
+2026-09-14 14:01:27 scanned 23 tickers, 16 signals
+2026-09-14 14:01:28 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:02:29 --- loop start [PAPER] ---
+2026-09-14 14:02:37 scanned 23 tickers, 18 signals
+2026-09-14 14:02:38 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:03:38 --- loop start [PAPER] ---
+2026-09-14 14:03:46 scanned 23 tickers, 18 signals
+2026-09-14 14:03:47 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:04:48 --- loop start [PAPER] ---
+2026-09-14 14:04:56 scanned 23 tickers, 19 signals
+2026-09-14 14:04:57 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:05:57 --- loop start [PAPER] ---
+2026-09-14 14:06:06 scanned 23 tickers, 19 signals
+2026-09-14 14:06:07 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:07:07 --- loop start [PAPER] ---
+2026-09-14 14:07:16 scanned 23 tickers, 19 signals
+2026-09-14 14:07:17 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:08:17 --- loop start [PAPER] ---
+2026-09-14 14:08:26 scanned 23 tickers, 19 signals
+2026-09-14 14:08:26 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:09:27 --- loop start [PAPER] ---
+2026-09-14 14:09:35 scanned 23 tickers, 19 signals
+2026-09-14 14:09:36 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:10:37 --- loop start [PAPER] ---
+2026-09-14 14:10:45 scanned 23 tickers, 19 signals
+2026-09-14 14:10:46 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:11:47 --- loop start [PAPER] ---
+2026-09-14 14:11:55 scanned 23 tickers, 21 signals
+2026-09-14 14:11:56 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:12:56 --- loop start [PAPER] ---
+2026-09-14 14:13:06 scanned 23 tickers, 21 signals
+2026-09-14 14:13:06 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:14:07 --- loop start [PAPER] ---
+2026-09-14 14:14:15 scanned 23 tickers, 21 signals
+2026-09-14 14:14:16 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:15:17 --- loop start [PAPER] ---
+2026-09-14 14:15:25 scanned 23 tickers, 21 signals
+2026-09-14 14:15:26 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:16:27 --- loop start [PAPER] ---
+2026-09-14 14:16:35 scanned 23 tickers, 21 signals
+2026-09-14 14:16:35 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:17:36 --- loop start [PAPER] ---
+2026-09-14 14:17:45 scanned 23 tickers, 21 signals
+2026-09-14 14:17:46 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:18:46 --- loop start [PAPER] ---
+2026-09-14 14:18:55 scanned 23 tickers, 21 signals
+2026-09-14 14:18:55 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:19:56 --- loop start [PAPER] ---
+2026-09-14 14:20:05 scanned 23 tickers, 21 signals
+2026-09-14 14:20:05 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:21:06 --- loop start [PAPER] ---
+2026-09-14 14:21:14 scanned 23 tickers, 21 signals
+2026-09-14 14:21:15 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:22:15 --- loop start [PAPER] ---
+2026-09-14 14:22:24 scanned 23 tickers, 21 signals
+2026-09-14 14:22:24 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:23:25 --- loop start [PAPER] ---
+2026-09-14 14:23:33 scanned 23 tickers, 21 signals
+2026-09-14 14:23:34 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:24:35 --- loop start [PAPER] ---
+2026-09-14 14:24:44 scanned 23 tickers, 21 signals
+2026-09-14 14:24:44 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:25:45 --- loop start [PAPER] ---
+2026-09-14 14:25:53 scanned 23 tickers, 21 signals
+2026-09-14 14:25:54 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:26:55 --- loop start [PAPER] ---
+2026-09-14 14:27:03 scanned 23 tickers, 21 signals
+2026-09-14 14:27:04 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:28:05 --- loop start [PAPER] ---
+2026-09-14 14:28:13 scanned 23 tickers, 21 signals
+2026-09-14 14:28:13 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:29:14 --- loop start [PAPER] ---
+2026-09-14 14:29:23 scanned 23 tickers, 21 signals
+2026-09-14 14:29:24 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:30:24 --- loop start [PAPER] ---
+2026-09-14 14:30:32 scanned 23 tickers, 21 signals
+2026-09-14 14:30:33 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:31:33 --- loop start [PAPER] ---
+2026-09-14 14:31:41 scanned 23 tickers, 21 signals
+2026-09-14 14:31:41 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:32:42 --- loop start [PAPER] ---
+2026-09-14 14:32:50 scanned 23 tickers, 21 signals
+2026-09-14 14:32:51 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:33:51 --- loop start [PAPER] ---
+2026-09-14 14:33:59 scanned 23 tickers, 21 signals
+2026-09-14 14:34:00 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:35:01 --- loop start [PAPER] ---
+2026-09-14 14:35:09 scanned 23 tickers, 21 signals
+2026-09-14 14:35:09 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:36:10 --- loop start [PAPER] ---
+2026-09-14 14:36:18 scanned 23 tickers, 21 signals
+2026-09-14 14:36:19 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:37:20 --- loop start [PAPER] ---
+2026-09-14 14:37:28 scanned 23 tickers, 21 signals
+2026-09-14 14:37:28 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:38:29 --- loop start [PAPER] ---
+2026-09-14 14:38:36 scanned 23 tickers, 21 signals
+2026-09-14 14:38:37 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:39:38 --- loop start [PAPER] ---
+2026-09-14 14:39:46 scanned 23 tickers, 21 signals
+2026-09-14 14:39:46 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:40:47 --- loop start [PAPER] ---
+2026-09-14 14:40:55 scanned 23 tickers, 21 signals
+2026-09-14 14:40:56 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:41:56 --- loop start [PAPER] ---
+2026-09-14 14:42:05 scanned 23 tickers, 21 signals
+2026-09-14 14:42:05 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:43:06 --- loop start [PAPER] ---
+2026-09-14 14:43:15 scanned 23 tickers, 21 signals
+2026-09-14 14:43:15 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:44:16 --- loop start [PAPER] ---
+2026-09-14 14:44:24 scanned 23 tickers, 21 signals
+2026-09-14 14:44:25 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:45:25 --- loop start [PAPER] ---
+2026-09-14 14:45:34 scanned 23 tickers, 21 signals
+2026-09-14 14:45:34 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:46:35 --- loop start [PAPER] ---
+2026-09-14 14:46:44 scanned 23 tickers, 21 signals
+2026-09-14 14:46:44 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:47:45 --- loop start [PAPER] ---
+2026-09-14 14:47:52 scanned 23 tickers, 21 signals
+2026-09-14 14:47:53 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:48:53 --- loop start [PAPER] ---
+2026-09-14 14:49:02 scanned 23 tickers, 21 signals
+2026-09-14 14:49:02 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:50:03 --- loop start [PAPER] ---
+2026-09-14 14:50:11 scanned 23 tickers, 21 signals
+2026-09-14 14:50:12 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:51:13 --- loop start [PAPER] ---
+2026-09-14 14:51:24 scanned 23 tickers, 21 signals
+2026-09-14 14:51:25 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:52:26 --- loop start [PAPER] ---
+2026-09-14 14:52:34 scanned 23 tickers, 21 signals
+2026-09-14 14:52:35 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:53:36 --- loop start [PAPER] ---
+2026-09-14 14:53:45 scanned 23 tickers, 21 signals
+2026-09-14 14:53:45 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:54:46 --- loop start [PAPER] ---
+2026-09-14 14:54:55 scanned 23 tickers, 21 signals
+2026-09-14 14:54:56 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:55:56 --- loop start [PAPER] ---
+2026-09-14 14:56:06 scanned 23 tickers, 21 signals
+2026-09-14 14:56:07 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:57:09 --- loop start [PAPER] ---
+2026-09-14 14:57:17 scanned 23 tickers, 21 signals
+2026-09-14 14:57:18 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:58:18 --- loop start [PAPER] ---
+2026-09-14 14:58:28 scanned 23 tickers, 21 signals
+2026-09-14 14:58:29 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 14:59:29 --- loop start [PAPER] ---
+2026-09-14 14:59:38 scanned 23 tickers, 21 signals
+2026-09-14 14:59:39 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:00:40 --- loop start [PAPER] ---
+2026-09-14 15:00:52 scanned 23 tickers, 21 signals
+2026-09-14 15:00:53 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:01:54 --- loop start [PAPER] ---
+2026-09-14 15:02:03 scanned 23 tickers, 21 signals
+2026-09-14 15:02:03 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:03:04 --- loop start [PAPER] ---
+2026-09-14 15:03:13 scanned 23 tickers, 21 signals
+2026-09-14 15:03:14 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:04:15 --- loop start [PAPER] ---
+2026-09-14 15:04:24 scanned 23 tickers, 21 signals
+2026-09-14 15:04:25 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:05:26 --- loop start [PAPER] ---
+2026-09-14 15:05:34 scanned 23 tickers, 21 signals
+2026-09-14 15:05:35 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:06:36 --- loop start [PAPER] ---
+2026-09-14 15:06:45 scanned 23 tickers, 21 signals
+2026-09-14 15:06:45 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:07:46 --- loop start [PAPER] ---
+2026-09-14 15:07:56 scanned 23 tickers, 21 signals
+2026-09-14 15:07:57 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:08:57 --- loop start [PAPER] ---
+2026-09-14 15:09:06 scanned 23 tickers, 21 signals
+2026-09-14 15:09:06 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:10:07 --- loop start [PAPER] ---
+2026-09-14 15:10:16 scanned 23 tickers, 21 signals
+2026-09-14 15:10:17 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:11:18 --- loop start [PAPER] ---
+2026-09-14 15:11:26 scanned 23 tickers, 21 signals
+2026-09-14 15:11:27 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:12:28 --- loop start [PAPER] ---
+2026-09-14 15:12:37 scanned 23 tickers, 21 signals
+2026-09-14 15:12:38 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:13:38 --- loop start [PAPER] ---
+2026-09-14 15:13:48 scanned 23 tickers, 21 signals
+2026-09-14 15:13:49 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:14:49 --- loop start [PAPER] ---
+2026-09-14 15:14:59 scanned 23 tickers, 21 signals
+2026-09-14 15:15:00 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:16:01 --- loop start [PAPER] ---
+2026-09-14 15:16:10 scanned 23 tickers, 21 signals
+2026-09-14 15:16:11 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:17:11 --- loop start [PAPER] ---
+2026-09-14 15:17:21 scanned 23 tickers, 21 signals
+2026-09-14 15:17:22 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:18:22 --- loop start [PAPER] ---
+2026-09-14 15:18:32 scanned 23 tickers, 21 signals
+2026-09-14 15:18:32 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:19:33 --- loop start [PAPER] ---
+2026-09-14 15:19:42 scanned 23 tickers, 21 signals
+2026-09-14 15:19:42 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:20:43 --- loop start [PAPER] ---
+2026-09-14 15:20:53 scanned 23 tickers, 21 signals
+2026-09-14 15:20:53 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:21:54 --- loop start [PAPER] ---
+2026-09-14 15:22:04 scanned 23 tickers, 21 signals
+2026-09-14 15:22:04 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:23:05 --- loop start [PAPER] ---
+2026-09-14 15:23:14 scanned 23 tickers, 21 signals
+2026-09-14 15:23:15 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:24:15 --- loop start [PAPER] ---
+2026-09-14 15:24:25 scanned 23 tickers, 21 signals
+2026-09-14 15:24:26 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:25:27 --- loop start [PAPER] ---
+2026-09-14 15:25:36 scanned 23 tickers, 21 signals
+2026-09-14 15:25:37 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:26:38 --- loop start [PAPER] ---
+2026-09-14 15:26:47 scanned 23 tickers, 21 signals
+2026-09-14 15:26:48 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:27:48 --- loop start [PAPER] ---
+2026-09-14 15:27:57 scanned 23 tickers, 21 signals
+2026-09-14 15:27:58 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:28:59 --- loop start [PAPER] ---
+2026-09-14 15:29:08 scanned 23 tickers, 21 signals
+2026-09-14 15:29:09 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:30:09 --- loop start [PAPER] ---
+2026-09-14 15:30:19 scanned 23 tickers, 21 signals
+2026-09-14 15:30:19 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:31:20 --- loop start [PAPER] ---
+2026-09-14 15:31:31 scanned 23 tickers, 21 signals
+2026-09-14 15:31:31 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:32:32 --- loop start [PAPER] ---
+2026-09-14 15:32:42 scanned 23 tickers, 21 signals
+2026-09-14 15:32:42 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:33:43 --- loop start [PAPER] ---
+2026-09-14 15:33:53 scanned 23 tickers, 21 signals
+2026-09-14 15:33:53 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:34:54 --- loop start [PAPER] ---
+2026-09-14 15:35:04 scanned 23 tickers, 21 signals
+2026-09-14 15:35:05 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:36:05 --- loop start [PAPER] ---
+2026-09-14 15:36:15 scanned 23 tickers, 21 signals
+2026-09-14 15:36:16 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:37:16 --- loop start [PAPER] ---
+2026-09-14 15:37:26 scanned 23 tickers, 21 signals
+2026-09-14 15:37:27 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:38:28 --- loop start [PAPER] ---
+2026-09-14 15:38:38 scanned 23 tickers, 21 signals
+2026-09-14 15:38:38 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:39:39 --- loop start [PAPER] ---
+2026-09-14 15:39:48 scanned 23 tickers, 21 signals
+2026-09-14 15:39:49 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:40:49 --- loop start [PAPER] ---
+2026-09-14 15:40:59 scanned 23 tickers, 21 signals
+2026-09-14 15:40:59 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:42:00 --- loop start [PAPER] ---
+2026-09-14 15:42:11 scanned 23 tickers, 21 signals
+2026-09-14 15:42:11 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:43:12 --- loop start [PAPER] ---
+2026-09-14 15:43:22 scanned 23 tickers, 21 signals
+2026-09-14 15:43:22 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:44:23 --- loop start [PAPER] ---
+2026-09-14 15:44:33 scanned 23 tickers, 21 signals
+2026-09-14 15:44:34 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:45:35 --- loop start [PAPER] ---
+2026-09-14 15:45:44 scanned 23 tickers, 21 signals
+2026-09-14 15:45:45 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:46:46 --- loop start [PAPER] ---
+2026-09-14 15:46:57 scanned 23 tickers, 21 signals
+2026-09-14 15:46:57 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:47:58 --- loop start [PAPER] ---
+2026-09-14 15:48:08 scanned 23 tickers, 21 signals
+2026-09-14 15:48:09 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:49:09 --- loop start [PAPER] ---
+2026-09-14 15:49:19 scanned 23 tickers, 21 signals
+2026-09-14 15:49:20 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:50:21 --- loop start [PAPER] ---
+2026-09-14 15:50:31 scanned 23 tickers, 21 signals
+2026-09-14 15:50:31 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:51:32 --- loop start [PAPER] ---
+2026-09-14 15:51:42 scanned 23 tickers, 21 signals
+2026-09-14 15:51:43 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:52:43 --- loop start [PAPER] ---
+2026-09-14 15:52:53 scanned 23 tickers, 21 signals
+2026-09-14 15:52:53 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:53:54 --- loop start [PAPER] ---
+2026-09-14 15:54:03 scanned 23 tickers, 21 signals
+2026-09-14 15:54:04 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:55:05 --- loop start [PAPER] ---
+2026-09-14 15:55:14 scanned 23 tickers, 21 signals
+2026-09-14 15:55:14 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:56:15 --- loop start [PAPER] ---
+2026-09-14 15:56:25 scanned 23 tickers, 21 signals
+2026-09-14 15:56:25 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:57:26 --- loop start [PAPER] ---
+2026-09-14 15:57:36 scanned 23 tickers, 21 signals
+2026-09-14 15:57:37 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:58:37 --- loop start [PAPER] ---
+2026-09-14 15:58:48 scanned 23 tickers, 21 signals
+2026-09-14 15:58:48 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 15:59:49 --- loop start [PAPER] ---
+2026-09-14 15:59:59 scanned 23 tickers, 21 signals
+2026-09-14 16:00:00 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:01:00 --- loop start [PAPER] ---
+2026-09-14 16:01:11 scanned 23 tickers, 21 signals
+2026-09-14 16:01:11 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:02:12 --- loop start [PAPER] ---
+2026-09-14 16:02:22 scanned 23 tickers, 21 signals
+2026-09-14 16:02:23 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:03:24 --- loop start [PAPER] ---
+2026-09-14 16:03:35 scanned 23 tickers, 21 signals
+2026-09-14 16:03:35 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:04:36 --- loop start [PAPER] ---
+2026-09-14 16:04:46 scanned 23 tickers, 21 signals
+2026-09-14 16:04:46 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:05:47 --- loop start [PAPER] ---
+2026-09-14 16:05:57 scanned 23 tickers, 21 signals
+2026-09-14 16:05:57 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:06:58 --- loop start [PAPER] ---
+2026-09-14 16:07:08 scanned 23 tickers, 21 signals
+2026-09-14 16:07:09 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:08:10 --- loop start [PAPER] ---
+2026-09-14 16:08:20 scanned 23 tickers, 21 signals
+2026-09-14 16:08:20 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:09:21 --- loop start [PAPER] ---
+2026-09-14 16:09:31 scanned 23 tickers, 21 signals
+2026-09-14 16:09:32 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:10:32 --- loop start [PAPER] ---
+2026-09-14 16:10:44 scanned 23 tickers, 21 signals
+2026-09-14 16:10:44 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:11:45 --- loop start [PAPER] ---
+2026-09-14 16:11:55 scanned 23 tickers, 21 signals
+2026-09-14 16:11:56 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:12:57 --- loop start [PAPER] ---
+2026-09-14 16:13:07 scanned 23 tickers, 21 signals
+2026-09-14 16:13:08 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:14:08 --- loop start [PAPER] ---
+2026-09-14 16:14:19 scanned 23 tickers, 21 signals
+2026-09-14 16:14:20 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:15:21 --- loop start [PAPER] ---
+2026-09-14 16:15:31 scanned 23 tickers, 21 signals
+2026-09-14 16:15:32 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:16:32 --- loop start [PAPER] ---
+2026-09-14 16:16:43 scanned 23 tickers, 21 signals
+2026-09-14 16:16:44 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:17:44 --- loop start [PAPER] ---
+2026-09-14 16:17:55 scanned 23 tickers, 21 signals
+2026-09-14 16:17:55 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:18:56 --- loop start [PAPER] ---
+2026-09-14 16:19:07 scanned 23 tickers, 21 signals
+2026-09-14 16:19:07 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:20:08 --- loop start [PAPER] ---
+2026-09-14 16:20:18 scanned 23 tickers, 21 signals
+2026-09-14 16:20:19 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:21:19 --- loop start [PAPER] ---
+2026-09-14 16:21:30 scanned 23 tickers, 21 signals
+2026-09-14 16:21:31 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:22:31 --- loop start [PAPER] ---
+2026-09-14 16:22:42 scanned 23 tickers, 21 signals
+2026-09-14 16:22:42 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:23:43 --- loop start [PAPER] ---
+2026-09-14 16:23:54 scanned 23 tickers, 21 signals
+2026-09-14 16:23:55 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:24:55 --- loop start [PAPER] ---
+2026-09-14 16:25:06 scanned 23 tickers, 21 signals
+2026-09-14 16:25:07 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:26:08 --- loop start [PAPER] ---
+2026-09-14 16:26:19 scanned 23 tickers, 21 signals
+2026-09-14 16:26:19 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:27:20 --- loop start [PAPER] ---
+2026-09-14 16:27:30 scanned 23 tickers, 21 signals
+2026-09-14 16:27:31 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:28:32 --- loop start [PAPER] ---
+2026-09-14 16:28:43 scanned 23 tickers, 21 signals
+2026-09-14 16:28:43 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:29:44 --- loop start [PAPER] ---
+2026-09-14 16:29:55 scanned 23 tickers, 21 signals
+2026-09-14 16:29:55 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:30:56 --- loop start [PAPER] ---
+2026-09-14 16:31:07 scanned 23 tickers, 21 signals
+2026-09-14 16:31:07 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:32:08 --- loop start [PAPER] ---
+2026-09-14 16:32:18 scanned 23 tickers, 21 signals
+2026-09-14 16:32:18 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:33:19 --- loop start [PAPER] ---
+2026-09-14 16:33:30 scanned 23 tickers, 21 signals
+2026-09-14 16:33:31 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:34:31 --- loop start [PAPER] ---
+2026-09-14 16:34:42 scanned 23 tickers, 21 signals
+2026-09-14 16:34:43 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:35:43 --- loop start [PAPER] ---
+2026-09-14 16:35:55 scanned 23 tickers, 21 signals
+2026-09-14 16:35:55 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:36:56 --- loop start [PAPER] ---
+2026-09-14 16:37:07 scanned 23 tickers, 21 signals
+2026-09-14 16:37:07 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:38:08 --- loop start [PAPER] ---
+2026-09-14 16:38:19 scanned 23 tickers, 21 signals
+2026-09-14 16:38:20 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:39:21 --- loop start [PAPER] ---
+2026-09-14 16:39:32 scanned 23 tickers, 21 signals
+2026-09-14 16:39:32 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:40:33 --- loop start [PAPER] ---
+2026-09-14 16:40:44 scanned 23 tickers, 21 signals
+2026-09-14 16:40:45 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:41:46 --- loop start [PAPER] ---
+2026-09-14 16:41:57 scanned 23 tickers, 21 signals
+2026-09-14 16:41:57 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:42:58 --- loop start [PAPER] ---
+2026-09-14 16:43:08 scanned 23 tickers, 21 signals
+2026-09-14 16:43:09 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:44:10 --- loop start [PAPER] ---
+2026-09-14 16:44:21 scanned 23 tickers, 21 signals
+2026-09-14 16:44:21 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:45:22 --- loop start [PAPER] ---
+2026-09-14 16:45:34 scanned 23 tickers, 21 signals
+2026-09-14 16:45:34 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:46:35 --- loop start [PAPER] ---
+2026-09-14 16:46:46 scanned 23 tickers, 21 signals
+2026-09-14 16:46:47 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:47:47 --- loop start [PAPER] ---
+2026-09-14 16:47:58 scanned 23 tickers, 21 signals
+2026-09-14 16:47:59 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:48:59 --- loop start [PAPER] ---
+2026-09-14 16:49:11 scanned 23 tickers, 21 signals
+2026-09-14 16:49:11 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:50:12 --- loop start [PAPER] ---
+2026-09-14 16:50:23 scanned 23 tickers, 21 signals
+2026-09-14 16:50:24 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:51:25 --- loop start [PAPER] ---
+2026-09-14 16:51:36 scanned 23 tickers, 21 signals
+2026-09-14 16:51:36 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:52:37 --- loop start [PAPER] ---
+2026-09-14 16:52:49 scanned 23 tickers, 21 signals
+2026-09-14 16:52:49 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:53:50 --- loop start [PAPER] ---
+2026-09-14 16:54:02 scanned 23 tickers, 21 signals
+2026-09-14 16:54:03 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:55:03 --- loop start [PAPER] ---
+2026-09-14 16:55:16 scanned 23 tickers, 21 signals
+2026-09-14 16:55:16 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:56:17 --- loop start [PAPER] ---
+2026-09-14 16:56:28 scanned 23 tickers, 21 signals
+2026-09-14 16:56:29 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:57:29 --- loop start [PAPER] ---
+2026-09-14 16:57:42 scanned 23 tickers, 21 signals
+2026-09-14 16:57:43 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:58:44 --- loop start [PAPER] ---
+2026-09-14 16:58:56 scanned 23 tickers, 21 signals
+2026-09-14 16:58:56 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 16:59:57 --- loop start [PAPER] ---
+2026-09-14 17:00:08 scanned 23 tickers, 21 signals
+2026-09-14 17:00:09 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 17:01:09 --- loop start [PAPER] ---
+2026-09-14 17:01:21 scanned 23 tickers, 21 signals
+2026-09-14 17:01:22 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 17:02:22 --- loop start [PAPER] ---
+2026-09-14 17:02:35 scanned 23 tickers, 21 signals
+2026-09-14 17:02:35 TICK ERROR: TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-09-14 17:03:36 --- loop start [PAPER] ---
+2026-09-14 17:03:48 scanned 23 tickers, 21 signals
+2026-09-14 17:03:50 BUY SMTC x3 @ 151.09 [OR_BREAKOUT] R=0.76 stop 150.33 T1 152.3 T2 153.36 sentiment +1.00 (12B/0b/30msg)
+2026-09-14 17:03:53 BUY SSL x34 @ 14.55 [VWAP_BREAKOUT] R=0.07 stop 14.48 T1 14.67 T2 14.77 sentiment +1.00 (9B/0b/30msg)
+2026-09-14 17:03:56 BUY VG x32 @ 15.59 [VWAP_BREAKOUT] R=0.08 stop 15.51 T1 15.71 T2 15.82 sentiment +1.00 (17B/0b/30msg)
+2026-09-14 17:03:59 BUY INGM x18 @ 27.06 [VWAP_BREAKOUT] R=0.14 stop 26.92 T1 27.28 T2 27.47 sentiment +0.50 (3B/1b/28msg)
+2026-09-14 17:04:02 BUY CXW x14 @ 34.29 [VWAP_BREAKOUT] R=0.17 stop 34.12 T1 34.56 T2 34.8 sentiment +1.00 (9B/0b/30msg)
+2026-09-14 17:04:02 SKIP DBRG: max positions reached
+2026-09-14 17:04:02 SKIP DBRG: max positions reached
+2026-09-14 17:04:02 SKIP AEHR: max positions reached
+2026-09-14 17:04:02 SKIP AEHR: max positions reached
+2026-09-14 17:04:02 SKIP ORCL: max positions reached
+2026-09-14 17:04:02 SKIP ORCL: max positions reached
+2026-09-14 17:04:02 SKIP FSLY: max positions reached
+2026-09-14 17:04:02 SKIP FSLY: max positions reached
+2026-09-14 17:04:02 SKIP INFQ: max positions reached
+2026-09-14 17:04:02 SKIP INFQ: max positions reached
+2026-09-14 17:04:02 SKIP NBIS: max positions reached
+2026-09-14 17:04:02 SKIP NBIS: max positions reached
+2026-09-14 17:04:05 --- loop end ---
+2026-09-14 17:05:05 --- loop start [PAPER] ---
+2026-09-14 17:05:20 scanned 23 tickers, 21 signals
+2026-09-14 17:05:20 SKIP DBRG: max positions reached
+2026-09-14 17:05:20 SKIP DBRG: max positions reached
+2026-09-14 17:05:20 SKIP AEHR: max positions reached
+2026-09-14 17:05:20 SKIP AEHR: max positions reached
+2026-09-14 17:05:20 SKIP ORCL: max positions reached
+2026-09-14 17:05:20 SKIP ORCL: max positions reached
+2026-09-14 17:05:20 SKIP FSLY: max positions reached
+2026-09-14 17:05:20 SKIP FSLY: max positions reached
+2026-09-14 17:05:20 SKIP INFQ: max positions reached
+2026-09-14 17:05:20 SKIP INFQ: max positions reached
+2026-09-14 17:05:20 SKIP NBIS: max positions reached
+2026-09-14 17:05:20 SKIP NBIS: max positions reached
+2026-09-14 17:05:23 watchdog: SMTC [OR_BREAKOUT]: no broker position, stale stop canceled
+2026-09-14 17:05:23 --- loop end ---
+2026-09-14 17:06:23 --- loop start [PAPER] ---
+2026-09-14 17:06:37 scanned 23 tickers, 21 signals
+2026-09-14 17:06:40 BUY DBRG x31 @ 15.93 [VWAP_BREAKOUT] R=0.08 stop 15.85 T1 16.06 T2 16.17 sentiment +1.00 (8B/0b/30msg)
+2026-09-14 17:06:40 SKIP AEHR: max positions reached
+2026-09-14 17:06:40 SKIP AEHR: max positions reached
+2026-09-14 17:06:40 SKIP ORCL: max positions reached
+2026-09-14 17:06:40 SKIP ORCL: max positions reached
+2026-09-14 17:06:40 SKIP FSLY: max positions reached
+2026-09-14 17:06:40 SKIP FSLY: max positions reached
+2026-09-14 17:06:40 SKIP INFQ: max positions reached
+2026-09-14 17:06:40 SKIP INFQ: max positions reached
+2026-09-14 17:06:40 SKIP NBIS: max positions reached
+2026-09-14 17:06:40 SKIP NBIS: max positions reached
+2026-09-14 17:06:43 --- loop end ---
+2026-09-14 17:07:43 --- loop start [PAPER] ---
+2026-09-14 17:07:58 scanned 23 tickers, 21 signals
+2026-09-14 17:07:58 SKIP AEHR: max positions reached
+2026-09-14 17:07:58 SKIP AEHR: max positions reached
+2026-09-14 17:07:58 SKIP ORCL: max positions reached
+2026-09-14 17:07:58 SKIP ORCL: max positions reached
+2026-09-14 17:07:58 SKIP FSLY: max positions reached
+2026-09-14 17:07:58 SKIP FSLY: max positions reached
+2026-09-14 17:07:58 SKIP INFQ: max positions reached
+2026-09-14 17:07:58 SKIP INFQ: max positions reached
+2026-09-14 17:07:58 SKIP NBIS: max positions reached
+2026-09-14 17:07:58 SKIP NBIS: max positions reached
+2026-09-14 17:08:02 --- loop end ---
+2026-09-14 17:09:02 --- loop start [PAPER] ---
+2026-09-14 17:09:17 scanned 23 tickers, 21 signals
+2026-09-14 17:09:17 SKIP AEHR: max positions reached
+2026-09-14 17:09:17 SKIP AEHR: max positions reached
+2026-09-14 17:09:17 SKIP ORCL: max positions reached
+2026-09-14 17:09:17 SKIP ORCL: max positions reached
+2026-09-14 17:09:17 SKIP FSLY: max positions reached
+2026-09-14 17:09:17 SKIP FSLY: max positions reached
+2026-09-14 17:09:17 SKIP INFQ: max positions reached
+2026-09-14 17:09:17 SKIP INFQ: max positions reached
+2026-09-14 17:09:17 SKIP NBIS: max positions reached
+2026-09-14 17:09:17 SKIP NBIS: max positions reached
+2026-09-14 17:09:20 --- loop end ---
+2026-09-14 17:10:21 --- loop start [PAPER] ---
+2026-09-14 17:10:35 scanned 23 tickers, 21 signals
+2026-09-14 17:10:35 SKIP AEHR: max positions reached
+2026-09-14 17:10:35 SKIP AEHR: max positions reached
+2026-09-14 17:10:35 SKIP ORCL: max positions reached
+2026-09-14 17:10:35 SKIP ORCL: max positions reached
+2026-09-14 17:10:35 SKIP FSLY: max positions reached
+2026-09-14 17:10:35 SKIP FSLY: max positions reached
+2026-09-14 17:10:35 SKIP INFQ: max positions reached
+2026-09-14 17:10:35 SKIP INFQ: max positions reached
+2026-09-14 17:10:35 SKIP NBIS: max positions reached
+2026-09-14 17:10:35 SKIP NBIS: max positions reached
+2026-09-14 17:10:38 --- loop end ---
+2026-09-14 17:11:39 --- loop start [PAPER] ---
+2026-09-14 17:11:53 scanned 23 tickers, 21 signals
+2026-09-14 17:11:53 SKIP AEHR: max positions reached
+2026-09-14 17:11:53 SKIP AEHR: max positions reached
+2026-09-14 17:11:53 SKIP ORCL: max positions reached
+2026-09-14 17:11:53 SKIP ORCL: max positions reached
+2026-09-14 17:11:53 SKIP FSLY: max positions reached
+2026-09-14 17:11:53 SKIP FSLY: max positions reached
+2026-09-14 17:11:53 SKIP INFQ: max positions reached
+2026-09-14 17:11:53 SKIP INFQ: max positions reached
+2026-09-14 17:11:53 SKIP NBIS: max positions reached
+2026-09-14 17:11:53 SKIP NBIS: max positions reached
+2026-09-14 17:11:56 --- loop end ---
+2026-09-14 17:12:56 --- loop start [PAPER] ---
+2026-09-14 17:13:10 scanned 23 tickers, 21 signals
+2026-09-14 17:13:10 SKIP AEHR: max positions reached
+2026-09-14 17:13:10 SKIP AEHR: max positions reached
+2026-09-14 17:13:10 SKIP ORCL: max positions reached
+2026-09-14 17:13:10 SKIP ORCL: max positions reached
+2026-09-14 17:13:10 SKIP FSLY: max positions reached
+2026-09-14 17:13:10 SKIP FSLY: max positions reached
+2026-09-14 17:13:10 SKIP INFQ: max positions reached
+2026-09-14 17:13:10 SKIP INFQ: max positions reached
+2026-09-14 17:13:10 SKIP NBIS: max positions reached
+2026-09-14 17:13:10 SKIP NBIS: max positions reached
+2026-09-14 17:13:13 --- loop end ---
+2026-09-14 17:14:13 --- loop start [PAPER] ---
+2026-09-14 17:14:28 scanned 23 tickers, 21 signals
+2026-09-14 17:14:28 SKIP AEHR: max positions reached
+2026-09-14 17:14:28 SKIP AEHR: max positions reached
+2026-09-14 17:14:28 SKIP ORCL: max positions reached
+2026-09-14 17:14:28 SKIP ORCL: max positions reached
+2026-09-14 17:14:28 SKIP FSLY: max positions reached
+2026-09-14 17:14:28 SKIP FSLY: max positions reached
+2026-09-14 17:14:28 SKIP INFQ: max positions reached
+2026-09-14 17:14:28 SKIP INFQ: max positions reached
+2026-09-14 17:14:28 SKIP NBIS: max positions reached
+2026-09-14 17:14:28 SKIP NBIS: max positions reached
+2026-09-14 17:14:31 --- loop end ---
+2026-09-14 17:15:31 --- loop start [PAPER] ---
+2026-09-14 17:15:45 scanned 23 tickers, 21 signals
+2026-09-14 17:15:45 SKIP AEHR: max positions reached
+2026-09-14 17:15:45 SKIP AEHR: max positions reached
+2026-09-14 17:15:45 SKIP ORCL: max positions reached
+2026-09-14 17:15:45 SKIP ORCL: max positions reached
+2026-09-14 17:15:45 SKIP FSLY: max positions reached
+2026-09-14 17:15:45 SKIP FSLY: max positions reached
+2026-09-14 17:15:45 SKIP INFQ: max positions reached
+2026-09-14 17:15:45 SKIP INFQ: max positions reached
+2026-09-14 17:15:45 SKIP NBIS: max positions reached
+2026-09-14 17:15:45 SKIP NBIS: max positions reached
+2026-09-14 17:15:48 --- loop end ---
+2026-09-14 17:16:49 --- loop start [PAPER] ---
+2026-09-14 17:17:04 scanned 23 tickers, 21 signals
+2026-09-14 17:17:04 SKIP AEHR: max positions reached
+2026-09-14 17:17:04 SKIP AEHR: max positions reached
+2026-09-14 17:17:04 SKIP ORCL: max positions reached
+2026-09-14 17:17:04 SKIP ORCL: max positions reached
+2026-09-14 17:17:04 SKIP FSLY: max positions reached
+2026-09-14 17:17:04 SKIP FSLY: max positions reached
+2026-09-14 17:17:04 SKIP INFQ: max positions reached
+2026-09-14 17:17:04 SKIP INFQ: max positions reached
+2026-09-14 17:17:04 SKIP NBIS: max positions reached
+2026-09-14 17:17:04 SKIP NBIS: max positions reached
+2026-09-14 17:17:07 --- loop end ---
+2026-09-14 17:18:08 --- loop start [PAPER] ---
+2026-09-14 17:18:23 scanned 23 tickers, 21 signals
+2026-09-14 17:18:23 SKIP AEHR: max positions reached
+2026-09-14 17:18:23 SKIP AEHR: max positions reached
+2026-09-14 17:18:23 SKIP ORCL: max positions reached
+2026-09-14 17:18:23 SKIP ORCL: max positions reached
+2026-09-14 17:18:23 SKIP FSLY: max positions reached
+2026-09-14 17:18:23 SKIP FSLY: max positions reached
+2026-09-14 17:18:23 SKIP INFQ: max positions reached
+2026-09-14 17:18:23 SKIP INFQ: max positions reached
+2026-09-14 17:18:23 SKIP NBIS: max positions reached
+2026-09-14 17:18:23 SKIP NBIS: max positions reached
+2026-09-14 17:18:27 --- loop end ---
+2026-09-14 17:19:28 --- loop start [PAPER] ---
+2026-09-14 17:19:42 scanned 23 tickers, 21 signals
+2026-09-14 17:19:42 SKIP AEHR: max positions reached
+2026-09-14 17:19:42 SKIP AEHR: max positions reached
+2026-09-14 17:19:42 SKIP ORCL: max positions reached
+2026-09-14 17:19:42 SKIP ORCL: max positions reached
+2026-09-14 17:19:42 SKIP FSLY: max positions reached
+2026-09-14 17:19:42 SKIP FSLY: max positions reached
+2026-09-14 17:19:42 SKIP INFQ: max positions reached
+2026-09-14 17:19:42 SKIP INFQ: max positions reached
+2026-09-14 17:19:42 SKIP NBIS: max positions reached
+2026-09-14 17:19:42 SKIP NBIS: max positions reached
+2026-09-14 17:19:45 --- loop end ---
+2026-09-14 17:20:46 --- loop start [PAPER] ---
+2026-09-14 17:20:59 scanned 23 tickers, 21 signals
+2026-09-14 17:20:59 SKIP AEHR: max positions reached
+2026-09-14 17:20:59 SKIP AEHR: max positions reached
+2026-09-14 17:20:59 SKIP ORCL: max positions reached
+2026-09-14 17:20:59 SKIP ORCL: max positions reached
+2026-09-14 17:20:59 SKIP FSLY: max positions reached
+2026-09-14 17:20:59 SKIP FSLY: max positions reached
+2026-09-14 17:20:59 SKIP INFQ: max positions reached
+2026-09-14 17:20:59 SKIP INFQ: max positions reached
+2026-09-14 17:20:59 SKIP NBIS: max positions reached
+2026-09-14 17:20:59 SKIP NBIS: max positions reached
+2026-09-14 17:21:03 --- loop end ---
+2026-09-14 17:22:03 --- loop start [PAPER] ---
+2026-09-14 17:22:17 scanned 23 tickers, 21 signals
+2026-09-14 17:22:17 SKIP AEHR: max positions reached
+2026-09-14 17:22:17 SKIP AEHR: max positions reached
+2026-09-14 17:22:17 SKIP ORCL: max positions reached
+2026-09-14 17:22:17 SKIP ORCL: max positions reached
+2026-09-14 17:22:17 SKIP FSLY: max positions reached
+2026-09-14 17:22:17 SKIP FSLY: max positions reached
+2026-09-14 17:22:17 SKIP INFQ: max positions reached
+2026-09-14 17:22:17 SKIP INFQ: max positions reached
+2026-09-14 17:22:17 SKIP NBIS: max positions reached
+2026-09-14 17:22:17 SKIP NBIS: max positions reached
+2026-09-14 17:22:21 --- loop end ---
+2026-09-14 17:23:21 --- loop start [PAPER] ---
+2026-09-14 17:23:36 scanned 23 tickers, 21 signals
+2026-09-14 17:23:36 SKIP AEHR: max positions reached
+2026-09-14 17:23:36 SKIP AEHR: max positions reached
+2026-09-14 17:23:36 SKIP ORCL: max positions reached
+2026-09-14 17:23:36 SKIP ORCL: max positions reached
+2026-09-14 17:23:36 SKIP FSLY: max positions reached
+2026-09-14 17:23:36 SKIP FSLY: max positions reached
+2026-09-14 17:23:36 SKIP INFQ: max positions reached
+2026-09-14 17:23:36 SKIP INFQ: max positions reached
+2026-09-14 17:23:36 SKIP NBIS: max positions reached
+2026-09-14 17:23:36 SKIP NBIS: max positions reached
+2026-09-14 17:23:39 --- loop end ---
+2026-09-14 17:24:39 --- loop start [PAPER] ---
+2026-09-14 17:24:53 scanned 23 tickers, 21 signals
+2026-09-14 17:24:53 SKIP AEHR: max positions reached
+2026-09-14 17:24:53 SKIP AEHR: max positions reached
+2026-09-14 17:24:53 SKIP ORCL: max positions reached
+2026-09-14 17:24:53 SKIP ORCL: max positions reached
+2026-09-14 17:24:53 SKIP FSLY: max positions reached
+2026-09-14 17:24:53 SKIP FSLY: max positions reached
+2026-09-14 17:24:53 SKIP INFQ: max positions reached
+2026-09-14 17:24:53 SKIP INFQ: max positions reached
+2026-09-14 17:24:53 SKIP NBIS: max positions reached
+2026-09-14 17:24:53 SKIP NBIS: max positions reached
+2026-09-14 17:24:56 --- loop end ---
+2026-09-14 17:25:57 --- loop start [PAPER] ---
+2026-09-14 17:26:12 scanned 23 tickers, 21 signals
+2026-09-14 17:26:12 SKIP AEHR: max positions reached
+2026-09-14 17:26:12 SKIP AEHR: max positions reached
+2026-09-14 17:26:12 SKIP ORCL: max positions reached
+2026-09-14 17:26:12 SKIP ORCL: max positions reached
+2026-09-14 17:26:12 SKIP FSLY: max positions reached
+2026-09-14 17:26:12 SKIP FSLY: max positions reached
+2026-09-14 17:26:12 SKIP INFQ: max positions reached
+2026-09-14 17:26:12 SKIP INFQ: max positions reached
+2026-09-14 17:26:12 SKIP NBIS: max positions reached
+2026-09-14 17:26:12 SKIP NBIS: max positions reached
+2026-09-14 17:26:15 --- loop end ---
+2026-09-14 17:27:16 --- loop start [PAPER] ---
+2026-09-14 17:27:31 scanned 23 tickers, 21 signals
+2026-09-14 17:27:31 SKIP AEHR: max positions reached
+2026-09-14 17:27:31 SKIP AEHR: max positions reached
+2026-09-14 17:27:31 SKIP ORCL: max positions reached
+2026-09-14 17:27:31 SKIP ORCL: max positions reached
+2026-09-14 17:27:31 SKIP FSLY: max positions reached
+2026-09-14 17:27:31 SKIP FSLY: max positions reached
+2026-09-14 17:27:31 SKIP INFQ: max positions reached
+2026-09-14 17:27:31 SKIP INFQ: max positions reached
+2026-09-14 17:27:31 SKIP NBIS: max positions reached
+2026-09-14 17:27:31 SKIP NBIS: max positions reached
+2026-09-14 17:27:34 --- loop end ---
+2026-09-14 17:28:34 --- loop start [PAPER] ---
+2026-09-14 17:28:48 scanned 23 tickers, 21 signals
+2026-09-14 17:28:48 SKIP AEHR: max positions reached
+2026-09-14 17:28:48 SKIP AEHR: max positions reached
+2026-09-14 17:28:48 SKIP ORCL: max positions reached
+2026-09-14 17:28:48 SKIP ORCL: max positions reached
+2026-09-14 17:28:48 SKIP FSLY: max positions reached
+2026-09-14 17:28:48 SKIP FSLY: max positions reached
+2026-09-14 17:28:48 SKIP INFQ: max positions reached
+2026-09-14 17:28:48 SKIP INFQ: max positions reached
+2026-09-14 17:28:48 SKIP NBIS: max positions reached
+2026-09-14 17:28:48 SKIP NBIS: max positions reached
+2026-09-14 17:28:52 --- loop end ---
+2026-09-14 17:29:52 --- loop start [PAPER] ---
+2026-09-14 17:30:06 scanned 23 tickers, 21 signals
+2026-09-14 17:30:06 SKIP AEHR: max positions reached
+2026-09-14 17:30:06 SKIP AEHR: max positions reached
+2026-09-14 17:30:06 SKIP ORCL: max positions reached
+2026-09-14 17:30:06 SKIP ORCL: max positions reached
+2026-09-14 17:30:06 SKIP FSLY: max positions reached
+2026-09-14 17:30:06 SKIP FSLY: max positions reached
+2026-09-14 17:30:06 SKIP INFQ: max positions reached
+2026-09-14 17:30:06 SKIP INFQ: max positions reached
+2026-09-14 17:30:06 SKIP NBIS: max positions reached
+2026-09-14 17:30:06 SKIP NBIS: max positions reached
+2026-09-14 17:30:10 --- loop end ---
+2026-09-14 17:31:11 --- loop start [PAPER] ---
+2026-09-14 17:31:26 scanned 23 tickers, 21 signals
+2026-09-14 17:31:26 SKIP AEHR: max positions reached
+2026-09-14 17:31:26 SKIP AEHR: max positions reached
+2026-09-14 17:31:26 SKIP ORCL: max positions reached
+2026-09-14 17:31:26 SKIP ORCL: max positions reached
+2026-09-14 17:31:26 SKIP FSLY: max positions reached
+2026-09-14 17:31:26 SKIP FSLY: max positions reached
+2026-09-14 17:31:26 SKIP INFQ: max positions reached
+2026-09-14 17:31:26 SKIP INFQ: max positions reached
+2026-09-14 17:31:26 SKIP NBIS: max positions reached
+2026-09-14 17:31:26 SKIP NBIS: max positions reached
+2026-09-14 17:31:29 --- loop end ---
+2026-09-14 17:32:29 --- loop start [PAPER] ---
+2026-09-14 17:32:43 scanned 23 tickers, 21 signals
+2026-09-14 17:32:43 SKIP AEHR: max positions reached
+2026-09-14 17:32:43 SKIP AEHR: max positions reached
+2026-09-14 17:32:43 SKIP ORCL: max positions reached
+2026-09-14 17:32:43 SKIP ORCL: max positions reached
+2026-09-14 17:32:43 SKIP FSLY: max positions reached
+2026-09-14 17:32:43 SKIP FSLY: max positions reached
+2026-09-14 17:32:43 SKIP INFQ: max positions reached
+2026-09-14 17:32:43 SKIP INFQ: max positions reached
+2026-09-14 17:32:43 SKIP NBIS: max positions reached
+2026-09-14 17:32:43 SKIP NBIS: max positions reached
+2026-09-14 17:32:46 --- loop end ---
+2026-09-14 17:33:47 --- loop start [PAPER] ---
+2026-09-14 17:34:02 scanned 23 tickers, 21 signals
+2026-09-14 17:34:02 SKIP AEHR: max positions reached
+2026-09-14 17:34:02 SKIP AEHR: max positions reached
+2026-09-14 17:34:02 SKIP ORCL: max positions reached
+2026-09-14 17:34:02 SKIP ORCL: max positions reached
+2026-09-14 17:34:02 SKIP FSLY: max positions reached
+2026-09-14 17:34:02 SKIP FSLY: max positions reached
+2026-09-14 17:34:02 SKIP INFQ: max positions reached
+2026-09-14 17:34:02 SKIP INFQ: max positions reached
+2026-09-14 17:34:02 SKIP NBIS: max positions reached
+2026-09-14 17:34:02 SKIP NBIS: max positions reached
+2026-09-14 17:34:05 --- loop end ---
+2026-09-14 17:35:06 --- loop start [PAPER] ---
+2026-09-14 17:35:21 scanned 23 tickers, 21 signals
+2026-09-14 17:35:21 SKIP AEHR: max positions reached
+2026-09-14 17:35:21 SKIP AEHR: max positions reached
+2026-09-14 17:35:21 SKIP ORCL: max positions reached
+2026-09-14 17:35:21 SKIP ORCL: max positions reached
+2026-09-14 17:35:21 SKIP FSLY: max positions reached
+2026-09-14 17:35:21 SKIP FSLY: max positions reached
+2026-09-14 17:35:21 SKIP INFQ: max positions reached
+2026-09-14 17:35:21 SKIP INFQ: max positions reached
+2026-09-14 17:35:21 SKIP NBIS: max positions reached
+2026-09-14 17:35:21 SKIP NBIS: max positions reached
+2026-09-14 17:35:24 --- loop end ---
+2026-09-14 17:36:25 --- loop start [PAPER] ---
+2026-09-14 17:36:40 scanned 23 tickers, 21 signals
+2026-09-14 17:36:40 SKIP AEHR: max positions reached
+2026-09-14 17:36:40 SKIP AEHR: max positions reached
+2026-09-14 17:36:40 SKIP ORCL: max positions reached
+2026-09-14 17:36:40 SKIP ORCL: max positions reached
+2026-09-14 17:36:40 SKIP FSLY: max positions reached
+2026-09-14 17:36:40 SKIP FSLY: max positions reached
+2026-09-14 17:36:40 SKIP INFQ: max positions reached
+2026-09-14 17:36:40 SKIP INFQ: max positions reached
+2026-09-14 17:36:40 SKIP NBIS: max positions reached
+2026-09-14 17:36:40 SKIP NBIS: max positions reached
+2026-09-14 17:36:43 --- loop end ---
+2026-09-14 17:37:44 --- loop start [PAPER] ---
+2026-09-14 17:37:58 scanned 23 tickers, 21 signals
+2026-09-14 17:37:58 SKIP AEHR: max positions reached
+2026-09-14 17:37:58 SKIP AEHR: max positions reached
+2026-09-14 17:37:58 SKIP ORCL: max positions reached
+2026-09-14 17:37:58 SKIP ORCL: max positions reached
+2026-09-14 17:37:58 SKIP FSLY: max positions reached
+2026-09-14 17:37:58 SKIP FSLY: max positions reached
+2026-09-14 17:37:58 SKIP INFQ: max positions reached
+2026-09-14 17:37:58 SKIP INFQ: max positions reached
+2026-09-14 17:37:58 SKIP NBIS: max positions reached
+2026-09-14 17:37:58 SKIP NBIS: max positions reached
+2026-09-14 17:38:01 --- loop end ---
+2026-09-14 17:39:02 --- loop start [PAPER] ---
+2026-09-14 17:39:16 scanned 23 tickers, 21 signals
+2026-09-14 17:39:16 SKIP AEHR: max positions reached
+2026-09-14 17:39:16 SKIP AEHR: max positions reached
+2026-09-14 17:39:16 SKIP ORCL: max positions reached
+2026-09-14 17:39:16 SKIP ORCL: max positions reached
+2026-09-14 17:39:16 SKIP FSLY: max positions reached
+2026-09-14 17:39:16 SKIP FSLY: max positions reached
+2026-09-14 17:39:16 SKIP INFQ: max positions reached
+2026-09-14 17:39:16 SKIP INFQ: max positions reached
+2026-09-14 17:39:16 SKIP NBIS: max positions reached
+2026-09-14 17:39:16 SKIP NBIS: max positions reached
+2026-09-14 17:39:20 --- loop end ---
+2026-09-14 17:40:20 --- loop start [PAPER] ---
+2026-09-14 17:40:35 scanned 23 tickers, 21 signals
+2026-09-14 17:40:35 SKIP AEHR: max positions reached
+2026-09-14 17:40:35 SKIP AEHR: max positions reached
+2026-09-14 17:40:35 SKIP ORCL: max positions reached
+2026-09-14 17:40:35 SKIP ORCL: max positions reached
+2026-09-14 17:40:35 SKIP FSLY: max positions reached
+2026-09-14 17:40:35 SKIP FSLY: max positions reached
+2026-09-14 17:40:35 SKIP INFQ: max positions reached
+2026-09-14 17:40:35 SKIP INFQ: max positions reached
+2026-09-14 17:40:35 SKIP NBIS: max positions reached
+2026-09-14 17:40:35 SKIP NBIS: max positions reached
+2026-09-14 17:40:39 --- loop end ---
+2026-09-14 17:41:39 --- loop start [PAPER] ---
+2026-09-14 17:41:54 scanned 23 tickers, 21 signals
+2026-09-14 17:41:54 SKIP AEHR: max positions reached
+2026-09-14 17:41:54 SKIP AEHR: max positions reached
+2026-09-14 17:41:54 SKIP ORCL: max positions reached
+2026-09-14 17:41:54 SKIP ORCL: max positions reached
+2026-09-14 17:41:54 SKIP FSLY: max positions reached
+2026-09-14 17:41:54 SKIP FSLY: max positions reached
+2026-09-14 17:41:54 SKIP INFQ: max positions reached
+2026-09-14 17:41:54 SKIP INFQ: max positions reached
+2026-09-14 17:41:54 SKIP NBIS: max positions reached
+2026-09-14 17:41:54 SKIP NBIS: max positions reached
+2026-09-14 17:41:57 --- loop end ---
+2026-09-14 17:42:57 --- loop start [PAPER] ---
+2026-09-14 17:43:12 scanned 23 tickers, 21 signals
+2026-09-14 17:43:12 SKIP AEHR: max positions reached
+2026-09-14 17:43:12 SKIP AEHR: max positions reached
+2026-09-14 17:43:12 SKIP ORCL: max positions reached
+2026-09-14 17:43:12 SKIP ORCL: max positions reached
+2026-09-14 17:43:12 SKIP FSLY: max positions reached
+2026-09-14 17:43:12 SKIP FSLY: max positions reached
+2026-09-14 17:43:12 SKIP INFQ: max positions reached
+2026-09-14 17:43:12 SKIP INFQ: max positions reached
+2026-09-14 17:43:12 SKIP NBIS: max positions reached
+2026-09-14 17:43:12 SKIP NBIS: max positions reached
+2026-09-14 17:43:15 --- loop end ---
+2026-09-14 17:44:16 --- loop start [PAPER] ---
+2026-09-14 17:44:30 scanned 23 tickers, 21 signals
+2026-09-14 17:44:30 SKIP AEHR: max positions reached
+2026-09-14 17:44:30 SKIP AEHR: max positions reached
+2026-09-14 17:44:30 SKIP ORCL: max positions reached
+2026-09-14 17:44:30 SKIP ORCL: max positions reached
+2026-09-14 17:44:30 SKIP FSLY: max positions reached
+2026-09-14 17:44:30 SKIP FSLY: max positions reached
+2026-09-14 17:44:30 SKIP INFQ: max positions reached
+2026-09-14 17:44:30 SKIP INFQ: max positions reached
+2026-09-14 17:44:30 SKIP NBIS: max positions reached
+2026-09-14 17:44:30 SKIP NBIS: max positions reached
+2026-09-14 17:44:33 --- loop end ---
+2026-09-14 17:45:34 --- loop start [PAPER] ---
+2026-09-14 17:45:53 scanned 23 tickers, 21 signals
+2026-09-14 17:45:53 SKIP AEHR: max positions reached
+2026-09-14 17:45:53 SKIP AEHR: max positions reached
+2026-09-14 17:45:53 SKIP ORCL: max positions reached
+2026-09-14 17:45:53 SKIP ORCL: max positions reached
+2026-09-14 17:45:53 SKIP FSLY: max positions reached
+2026-09-14 17:45:53 SKIP FSLY: max positions reached
+2026-09-14 17:45:53 SKIP INFQ: max positions reached
+2026-09-14 17:45:53 SKIP INFQ: max positions reached
+2026-09-14 17:45:53 SKIP NBIS: max positions reached
+2026-09-14 17:45:53 SKIP NBIS: max positions reached
+2026-09-14 17:45:56 --- loop end ---
+2026-09-14 17:46:57 --- loop start [PAPER] ---
+2026-09-14 17:47:01 watchdog: INGM [VWAP_BREAKOUT]: stop-loss filled
+2026-09-14 17:47:12 scanned 23 tickers, 21 signals
+2026-09-14 17:47:15 BUY AEHR x5 @ 86.93 [OR_BREAKOUT] R=0.43 stop 86.5 T1 87.63 T2 88.23 sentiment +0.89 (17B/1b/30msg)
+2026-09-14 17:47:15 SKIP ORCL: max positions reached
+2026-09-14 17:47:15 SKIP ORCL: max positions reached
+2026-09-14 17:47:15 SKIP FSLY: max positions reached
+2026-09-14 17:47:15 SKIP FSLY: max positions reached
+2026-09-14 17:47:15 SKIP INFQ: max positions reached
+2026-09-14 17:47:15 SKIP INFQ: max positions reached
+2026-09-14 17:47:15 SKIP NBIS: max positions reached
+2026-09-14 17:47:15 SKIP NBIS: max positions reached
+2026-09-14 17:47:18 --- loop end ---
+2026-09-14 17:48:19 --- loop start [PAPER] ---
+2026-09-14 17:48:33 scanned 23 tickers, 23 signals
+2026-09-14 17:48:33 SKIP ORCL: max positions reached
+2026-09-14 17:48:33 SKIP ORCL: max positions reached
+2026-09-14 17:48:33 SKIP ARMK: max positions reached
+2026-09-14 17:48:33 SKIP ARMK: max positions reached
+2026-09-14 17:48:33 SKIP FSLY: max positions reached
+2026-09-14 17:48:33 SKIP FSLY: max positions reached
+2026-09-14 17:48:33 SKIP INFQ: max positions reached
+2026-09-14 17:48:33 SKIP INFQ: max positions reached
+2026-09-14 17:48:33 SKIP NBIS: max positions reached
+2026-09-14 17:48:33 SKIP NBIS: max positions reached
+2026-09-14 17:48:36 --- loop end ---
+2026-09-14 17:49:37 --- loop start [PAPER] ---
+2026-09-14 17:49:41 watchdog: AEHR [OR_BREAKOUT]: T1 hit @ 87.68, sold 2, riding 3.0 | AEHR [OR_BREAKOUT]: stop moved to 86.93 for 3.0 sh (t1-breakeven)
+2026-09-14 17:49:52 scanned 23 tickers, 23 signals
+2026-09-14 17:49:52 SKIP ORCL: max positions reached
+2026-09-14 17:49:52 SKIP ORCL: max positions reached
+2026-09-14 17:49:52 SKIP ARMK: max positions reached
+2026-09-14 17:49:52 SKIP ARMK: max positions reached
+2026-09-14 17:49:52 SKIP FSLY: max positions reached
+2026-09-14 17:49:52 SKIP FSLY: max positions reached
+2026-09-14 17:49:52 SKIP INFQ: max positions reached
+2026-09-14 17:49:52 SKIP INFQ: max positions reached
+2026-09-14 17:49:52 SKIP NBIS: max positions reached
+2026-09-14 17:49:52 SKIP NBIS: max positions reached
+2026-09-14 17:49:55 --- loop end ---
+2026-09-14 17:50:57 --- loop start [PAPER] ---
+2026-09-14 17:51:12 scanned 23 tickers, 23 signals
+2026-09-14 17:51:12 SKIP ORCL: max positions reached
+2026-09-14 17:51:12 SKIP ORCL: max positions reached
+2026-09-14 17:51:12 SKIP ARMK: max positions reached
+2026-09-14 17:51:12 SKIP ARMK: max positions reached
+2026-09-14 17:51:12 SKIP FSLY: max positions reached
+2026-09-14 17:51:12 SKIP FSLY: max positions reached
+2026-09-14 17:51:12 SKIP INFQ: max positions reached
+2026-09-14 17:51:12 SKIP INFQ: max positions reached
+2026-09-14 17:51:12 SKIP NBIS: max positions reached
+2026-09-14 17:51:12 SKIP NBIS: max positions reached
+2026-09-14 17:51:15 --- loop end ---
+2026-09-14 17:52:15 --- loop start [PAPER] ---
+2026-09-14 17:52:33 scanned 23 tickers, 23 signals
+2026-09-14 17:52:33 SKIP ORCL: max positions reached
+2026-09-14 17:52:33 SKIP ORCL: max positions reached
+2026-09-14 17:52:33 SKIP ARMK: max positions reached
+2026-09-14 17:52:33 SKIP ARMK: max positions reached
+2026-09-14 17:52:33 SKIP FSLY: max positions reached
+2026-09-14 17:52:33 SKIP FSLY: max positions reached
+2026-09-14 17:52:33 SKIP INFQ: max positions reached
+2026-09-14 17:52:33 SKIP INFQ: max positions reached
+2026-09-14 17:52:33 SKIP NBIS: max positions reached
+2026-09-14 17:52:33 SKIP NBIS: max positions reached
+2026-09-14 17:52:37 --- loop end ---
+2026-09-14 17:53:37 --- loop start [PAPER] ---
+2026-09-14 17:53:52 scanned 23 tickers, 23 signals
+2026-09-14 17:53:52 SKIP ORCL: max positions reached
+2026-09-14 17:53:52 SKIP ORCL: max positions reached
+2026-09-14 17:53:52 SKIP ARMK: max positions reached
+2026-09-14 17:53:52 SKIP ARMK: max positions reached
+2026-09-14 17:53:52 SKIP FSLY: max positions reached
+2026-09-14 17:53:52 SKIP FSLY: max positions reached
+2026-09-14 17:53:52 SKIP INFQ: max positions reached
+2026-09-14 17:53:52 SKIP INFQ: max positions reached
+2026-09-14 17:53:52 SKIP NBIS: max positions reached
+2026-09-14 17:53:52 SKIP NBIS: max positions reached
+2026-09-14 17:53:55 --- loop end ---
+2026-09-14 17:54:56 --- loop start [PAPER] ---
+2026-09-14 17:55:10 scanned 23 tickers, 23 signals
+2026-09-14 17:55:10 SKIP ORCL: max positions reached
+2026-09-14 17:55:10 SKIP ORCL: max positions reached
+2026-09-14 17:55:10 SKIP ARMK: max positions reached
+2026-09-14 17:55:10 SKIP ARMK: max positions reached
+2026-09-14 17:55:10 SKIP FSLY: max positions reached
+2026-09-14 17:55:10 SKIP FSLY: max positions reached
+2026-09-14 17:55:10 SKIP INFQ: max positions reached
+2026-09-14 17:55:10 SKIP INFQ: max positions reached
+2026-09-14 17:55:10 SKIP NBIS: max positions reached
+2026-09-14 17:55:10 SKIP NBIS: max positions reached
+2026-09-14 17:55:14 --- loop end ---
+2026-09-14 17:56:14 --- loop start [PAPER] ---
+2026-09-14 17:56:29 scanned 23 tickers, 23 signals
+2026-09-14 17:56:29 SKIP ORCL: max positions reached
+2026-09-14 17:56:29 SKIP ORCL: max positions reached
+2026-09-14 17:56:29 SKIP ARMK: max positions reached
+2026-09-14 17:56:29 SKIP ARMK: max positions reached
+2026-09-14 17:56:29 SKIP FSLY: max positions reached
+2026-09-14 17:56:29 SKIP FSLY: max positions reached
+2026-09-14 17:56:29 SKIP INFQ: max positions reached
+2026-09-14 17:56:29 SKIP INFQ: max positions reached
+2026-09-14 17:56:29 SKIP NBIS: max positions reached
+2026-09-14 17:56:29 SKIP NBIS: max positions reached
+2026-09-14 17:56:32 --- loop end ---
+2026-09-14 17:57:33 --- loop start [PAPER] ---
+2026-09-14 17:57:47 scanned 23 tickers, 23 signals
+2026-09-14 17:57:47 SKIP ORCL: max positions reached
+2026-09-14 17:57:47 SKIP ORCL: max positions reached
+2026-09-14 17:57:47 SKIP ARMK: max positions reached
+2026-09-14 17:57:47 SKIP ARMK: max positions reached
+2026-09-14 17:57:47 SKIP FSLY: max positions reached
+2026-09-14 17:57:47 SKIP FSLY: max positions reached
+2026-09-14 17:57:47 SKIP INFQ: max positions reached
+2026-09-14 17:57:47 SKIP INFQ: max positions reached
+2026-09-14 17:57:47 SKIP NBIS: max positions reached
+2026-09-14 17:57:47 SKIP NBIS: max positions reached
+2026-09-14 17:57:51 --- loop end ---
+2026-09-14 17:58:52 --- loop start [PAPER] ---
+2026-09-14 17:59:07 scanned 23 tickers, 23 signals
+2026-09-14 17:59:07 SKIP ORCL: max positions reached
+2026-09-14 17:59:07 SKIP ORCL: max positions reached
+2026-09-14 17:59:07 SKIP ARMK: max positions reached
+2026-09-14 17:59:07 SKIP ARMK: max positions reached
+2026-09-14 17:59:07 SKIP FSLY: max positions reached
+2026-09-14 17:59:07 SKIP FSLY: max positions reached
+2026-09-14 17:59:07 SKIP INFQ: max positions reached
+2026-09-14 17:59:07 SKIP INFQ: max positions reached
+2026-09-14 17:59:07 SKIP NBIS: max positions reached
+2026-09-14 17:59:07 SKIP NBIS: max positions reached
+2026-09-14 17:59:10 --- loop end ---
+2026-09-14 18:00:11 --- loop start [PAPER] ---
+2026-09-14 18:00:26 scanned 23 tickers, 23 signals
+2026-09-14 18:00:26 SKIP ORCL: max positions reached
+2026-09-14 18:00:26 SKIP ORCL: max positions reached
+2026-09-14 18:00:26 SKIP ARMK: max positions reached
+2026-09-14 18:00:26 SKIP ARMK: max positions reached
+2026-09-14 18:00:26 SKIP FSLY: max positions reached
+2026-09-14 18:00:26 SKIP FSLY: max positions reached
+2026-09-14 18:00:26 SKIP INFQ: max positions reached
+2026-09-14 18:00:26 SKIP INFQ: max positions reached
+2026-09-14 18:00:26 SKIP NBIS: max positions reached
+2026-09-14 18:00:26 SKIP NBIS: max positions reached
+2026-09-14 18:00:29 --- loop end ---
+2026-09-14 18:01:30 --- loop start [PAPER] ---
+2026-09-14 18:01:45 scanned 23 tickers, 23 signals
+2026-09-14 18:01:45 SKIP ORCL: max positions reached
+2026-09-14 18:01:45 SKIP ORCL: max positions reached
+2026-09-14 18:01:45 SKIP ARMK: max positions reached
+2026-09-14 18:01:45 SKIP ARMK: max positions reached
+2026-09-14 18:01:45 SKIP FSLY: max positions reached
+2026-09-14 18:01:45 SKIP FSLY: max positions reached
+2026-09-14 18:01:45 SKIP INFQ: max positions reached
+2026-09-14 18:01:45 SKIP INFQ: max positions reached
+2026-09-14 18:01:45 SKIP NBIS: max positions reached
+2026-09-14 18:01:45 SKIP NBIS: max positions reached
+2026-09-14 18:01:48 --- loop end ---
+2026-09-14 18:02:49 --- loop start [PAPER] ---
+2026-09-14 18:03:05 scanned 23 tickers, 23 signals
+2026-09-14 18:03:05 SKIP ORCL: max positions reached
+2026-09-14 18:03:05 SKIP ORCL: max positions reached
+2026-09-14 18:03:05 SKIP ARMK: max positions reached
+2026-09-14 18:03:05 SKIP ARMK: max positions reached
+2026-09-14 18:03:05 SKIP FSLY: max positions reached
+2026-09-14 18:03:05 SKIP FSLY: max positions reached
+2026-09-14 18:03:05 SKIP INFQ: max positions reached
+2026-09-14 18:03:05 SKIP INFQ: max positions reached
+2026-09-14 18:03:05 SKIP NBIS: max positions reached
+2026-09-14 18:03:05 SKIP NBIS: max positions reached
+2026-09-14 18:03:08 --- loop end ---
+2026-09-14 18:04:09 --- loop start [PAPER] ---
+2026-09-14 18:04:24 scanned 23 tickers, 23 signals
+2026-09-14 18:04:24 SKIP ORCL: max positions reached
+2026-09-14 18:04:24 SKIP ORCL: max positions reached
+2026-09-14 18:04:24 SKIP ARMK: max positions reached
+2026-09-14 18:04:24 SKIP ARMK: max positions reached
+2026-09-14 18:04:24 SKIP FSLY: max positions reached
+2026-09-14 18:04:24 SKIP FSLY: max positions reached
+2026-09-14 18:04:24 SKIP INFQ: max positions reached
+2026-09-14 18:04:24 SKIP INFQ: max positions reached
+2026-09-14 18:04:24 SKIP NBIS: max positions reached
+2026-09-14 18:04:24 SKIP NBIS: max positions reached
+2026-09-14 18:04:27 --- loop end ---
+2026-09-14 18:05:28 --- loop start [PAPER] ---
+2026-09-14 18:05:43 scanned 23 tickers, 23 signals
+2026-09-14 18:05:43 SKIP ORCL: max positions reached
+2026-09-14 18:05:43 SKIP ORCL: max positions reached
+2026-09-14 18:05:43 SKIP ARMK: max positions reached
+2026-09-14 18:05:43 SKIP ARMK: max positions reached
+2026-09-14 18:05:43 SKIP FSLY: max positions reached
+2026-09-14 18:05:43 SKIP FSLY: max positions reached
+2026-09-14 18:05:43 SKIP INFQ: max positions reached
+2026-09-14 18:05:43 SKIP INFQ: max positions reached
+2026-09-14 18:05:43 SKIP NBIS: max positions reached
+2026-09-14 18:05:43 SKIP NBIS: max positions reached
+2026-09-14 18:05:46 --- loop end ---
+2026-09-14 18:06:47 --- loop start [PAPER] ---
+2026-09-14 18:07:02 scanned 23 tickers, 23 signals
+2026-09-14 18:07:02 SKIP ORCL: max positions reached
+2026-09-14 18:07:02 SKIP ORCL: max positions reached
+2026-09-14 18:07:02 SKIP ARMK: max positions reached
+2026-09-14 18:07:02 SKIP ARMK: max positions reached
+2026-09-14 18:07:02 SKIP FSLY: max positions reached
+2026-09-14 18:07:02 SKIP FSLY: max positions reached
+2026-09-14 18:07:02 SKIP INFQ: max positions reached
+2026-09-14 18:07:02 SKIP INFQ: max positions reached
+2026-09-14 18:07:02 SKIP NBIS: max positions reached
+2026-09-14 18:07:02 SKIP NBIS: max positions reached
+2026-09-14 18:07:05 --- loop end ---
+2026-09-14 18:08:06 --- loop start [PAPER] ---
+2026-09-14 18:08:20 scanned 23 tickers, 23 signals
+2026-09-14 18:08:20 SKIP ORCL: max positions reached
+2026-09-14 18:08:20 SKIP ORCL: max positions reached
+2026-09-14 18:08:20 SKIP ARMK: max positions reached
+2026-09-14 18:08:20 SKIP ARMK: max positions reached
+2026-09-14 18:08:20 SKIP FSLY: max positions reached
+2026-09-14 18:08:20 SKIP FSLY: max positions reached
+2026-09-14 18:08:20 SKIP INFQ: max positions reached
+2026-09-14 18:08:20 SKIP INFQ: max positions reached
+2026-09-14 18:08:20 SKIP NBIS: max positions reached
+2026-09-14 18:08:20 SKIP NBIS: max positions reached
+2026-09-14 18:08:24 --- loop end ---
+2026-09-14 18:09:24 --- loop start [PAPER] ---
+2026-09-14 18:09:39 scanned 23 tickers, 23 signals
+2026-09-14 18:09:39 SKIP ORCL: max positions reached
+2026-09-14 18:09:39 SKIP ORCL: max positions reached
+2026-09-14 18:09:39 SKIP ARMK: max positions reached
+2026-09-14 18:09:39 SKIP ARMK: max positions reached
+2026-09-14 18:09:39 SKIP FSLY: max positions reached
+2026-09-14 18:09:39 SKIP FSLY: max positions reached
+2026-09-14 18:09:39 SKIP INFQ: max positions reached
+2026-09-14 18:09:39 SKIP INFQ: max positions reached
+2026-09-14 18:09:39 SKIP NBIS: max positions reached
+2026-09-14 18:09:39 SKIP NBIS: max positions reached
+2026-09-14 18:09:42 --- loop end ---
+2026-09-15 17:05:03 --- loop start [PAPER] ---
+2026-09-15 17:05:08 watchdog: SSL [VWAP_BREAKOUT]: no broker position, stale stop canceled
+2026-09-15 17:05:08 watchdog: VG [VWAP_BREAKOUT]: no broker position, stale stop canceled
+2026-09-15 17:05:08 watchdog: CXW [VWAP_BREAKOUT]: T2 hit @ 35.14, exited
+2026-09-15 17:05:08 watchdog: AEHR [OR_BREAKOUT]: re-placed missing stop
+2026-09-15 17:05:24 scanned 26 tickers, 43 signals
+2026-09-15 17:05:28 BUY BWIN x15 @ 32.46 [OR_BREAKOUT] R=0.16 stop 32.3 T1 32.72 T2 32.95 screen 264.7 (high_volume_movers) sentiment +1.00 (4B/0b/30msg)
+2026-09-15 17:05:33 BUY RUM x60 @ 8.32 [OR_BREAKOUT] R=0.04 stop 8.28 T1 8.39 T2 8.44 screen 156.8 (high_volume_movers) sentiment +1.00 (14B/0b/30msg)
+2026-09-15 17:05:37 BUY ZS x2 @ 195.48 [OR_BREAKOUT] R=0.98 stop 194.5 T1 197.04 T2 198.41 screen 128.6 (high_volume_movers) sentiment +1.00 (12B/0b/30msg)
+2026-09-15 17:05:37 SKIP TENB: max positions reached
+2026-09-15 17:05:37 SKIP TENB: max positions reached
+2026-09-15 17:05:37 SKIP NTSK: max positions reached
+2026-09-15 17:05:37 SKIP NTSK: max positions reached
+2026-09-15 17:05:37 SKIP SAIL: max positions reached
+2026-09-15 17:05:37 SKIP SAIL: max positions reached
+2026-09-15 17:05:37 SKIP CRWD: max positions reached
+2026-09-15 17:05:37 SKIP CRWD: max positions reached
+2026-09-15 17:05:37 SKIP NET: max positions reached
+2026-09-15 17:05:37 SKIP NET: max positions reached
+2026-09-15 17:05:37 SKIP S: max positions reached
+2026-09-15 17:05:37 SKIP S: max positions reached
+2026-09-15 17:05:37 SKIP SLDE: max positions reached
+2026-09-15 17:05:37 SKIP SLDE: max positions reached
+2026-09-15 17:05:37 SKIP TXG: max positions reached
+2026-09-15 17:05:37 SKIP TXG: max positions reached
+2026-09-15 17:05:37 SKIP FRO: max positions reached
+2026-09-15 17:05:37 SKIP FRO: max positions reached
+2026-09-15 17:05:37 SKIP OKTA: max positions reached
+2026-09-15 17:05:37 SKIP OKTA: max positions reached
+2026-09-15 17:05:37 SKIP COCO: max positions reached
+2026-09-15 17:05:37 SKIP COCO: max positions reached
+2026-09-15 17:05:37 SKIP TWST: max positions reached
+2026-09-15 17:05:37 SKIP TWST: max positions reached
+2026-09-15 17:05:37 SKIP ARMK: max positions reached
+2026-09-15 17:05:37 SKIP ARMK: max positions reached
+2026-09-15 17:05:37 SKIP OVV: max positions reached
+2026-09-15 17:05:37 SKIP OVV: max positions reached
+2026-09-15 17:05:37 SKIP FBP: max positions reached
+2026-09-15 17:05:37 SKIP FBP: max positions reached
+2026-09-15 17:05:37 SKIP WAY: max positions reached
+2026-09-15 17:05:37 SKIP VNOM: max positions reached
+2026-09-15 17:05:37 SKIP VNOM: max positions reached
+2026-09-15 17:05:37 SKIP WTTR: max positions reached
+2026-09-15 17:05:37 SKIP WTTR: max positions reached
+2026-09-15 17:05:37 SKIP HOG: max positions reached
+2026-09-15 17:05:37 SKIP HOG: max positions reached
+2026-09-15 17:05:39 watchdog: AEHR [OR_BREAKOUT]: stop-loss filled
+2026-09-15 17:05:39 --- loop end ---
+2026-09-15 17:06:40 --- loop start [PAPER] ---
+2026-09-15 17:06:55 scanned 26 tickers, 43 signals
+2026-09-15 17:07:00 BUY TENB x13 @ 38.33 [OR_BREAKOUT] R=0.19 stop 38.14 T1 38.64 T2 38.9 screen 127.5 (high_volume_movers) sentiment +0.00 (1B/1b/30msg)
+2026-09-15 17:07:00 SKIP NTSK: max positions reached
+2026-09-15 17:07:00 SKIP NTSK: max positions reached
+2026-09-15 17:07:00 SKIP SAIL: max positions reached
+2026-09-15 17:07:00 SKIP SAIL: max positions reached
+2026-09-15 17:07:00 SKIP CRWD: max positions reached
+2026-09-15 17:07:00 SKIP CRWD: max positions reached
+2026-09-15 17:07:00 SKIP NET: max positions reached
+2026-09-15 17:07:00 SKIP NET: max positions reached
+2026-09-15 17:07:00 SKIP S: max positions reached
+2026-09-15 17:07:00 SKIP S: max positions reached
+2026-09-15 17:07:00 SKIP SLDE: max positions reached
+2026-09-15 17:07:00 SKIP SLDE: max positions reached
+2026-09-15 17:07:00 SKIP TXG: max positions reached
+2026-09-15 17:07:00 SKIP TXG: max positions reached
+2026-09-15 17:07:00 SKIP FRO: max positions reached
+2026-09-15 17:07:00 SKIP FRO: max positions reached
+2026-09-15 17:07:00 SKIP OKTA: max positions reached
+2026-09-15 17:07:00 SKIP OKTA: max positions reached
+2026-09-15 17:07:00 SKIP COCO: max positions reached
+2026-09-15 17:07:00 SKIP COCO: max positions reached
+2026-09-15 17:07:00 SKIP TWST: max positions reached
+2026-09-15 17:07:00 SKIP TWST: max positions reached
+2026-09-15 17:07:00 SKIP ARMK: max positions reached
+2026-09-15 17:07:00 SKIP ARMK: max positions reached
+2026-09-15 17:07:00 SKIP OVV: max positions reached
+2026-09-15 17:07:00 SKIP OVV: max positions reached
+2026-09-15 17:07:00 SKIP FBP: max positions reached
+2026-09-15 17:07:00 SKIP FBP: max positions reached
+2026-09-15 17:07:00 SKIP WAY: max positions reached
+2026-09-15 17:07:00 SKIP VNOM: max positions reached
+2026-09-15 17:07:00 SKIP VNOM: max positions reached
+2026-09-15 17:07:00 SKIP WTTR: max positions reached
+2026-09-15 17:07:00 SKIP WTTR: max positions reached
+2026-09-15 17:07:00 SKIP HOG: max positions reached
+2026-09-15 17:07:00 SKIP HOG: max positions reached
+2026-09-15 17:07:02 --- loop end ---
+2026-09-15 17:08:03 --- loop start [PAPER] ---
+2026-09-15 17:08:19 scanned 26 tickers, 43 signals
+2026-09-15 17:08:19 SKIP NTSK: max positions reached
+2026-09-15 17:08:19 SKIP NTSK: max positions reached
+2026-09-15 17:08:19 SKIP SAIL: max positions reached
+2026-09-15 17:08:19 SKIP SAIL: max positions reached
+2026-09-15 17:08:19 SKIP CRWD: max positions reached
+2026-09-15 17:08:19 SKIP CRWD: max positions reached
+2026-09-15 17:08:19 SKIP NET: max positions reached
+2026-09-15 17:08:19 SKIP NET: max positions reached
+2026-09-15 17:08:19 SKIP S: max positions reached
+2026-09-15 17:08:19 SKIP S: max positions reached
+2026-09-15 17:08:19 SKIP SLDE: max positions reached
+2026-09-15 17:08:19 SKIP SLDE: max positions reached
+2026-09-15 17:08:19 SKIP TXG: max positions reached
+2026-09-15 17:08:19 SKIP TXG: max positions reached
+2026-09-15 17:08:19 SKIP FRO: max positions reached
+2026-09-15 17:08:19 SKIP FRO: max positions reached
+2026-09-15 17:08:19 SKIP OKTA: max positions reached
+2026-09-15 17:08:19 SKIP OKTA: max positions reached
+2026-09-15 17:08:19 SKIP COCO: max positions reached
+2026-09-15 17:08:19 SKIP COCO: max positions reached
+2026-09-15 17:08:19 SKIP TWST: max positions reached
+2026-09-15 17:08:19 SKIP TWST: max positions reached
+2026-09-15 17:08:19 SKIP ARMK: max positions reached
+2026-09-15 17:08:19 SKIP ARMK: max positions reached
+2026-09-15 17:08:19 SKIP OVV: max positions reached
+2026-09-15 17:08:19 SKIP OVV: max positions reached
+2026-09-15 17:08:19 SKIP FBP: max positions reached
+2026-09-15 17:08:19 SKIP FBP: max positions reached
+2026-09-15 17:08:19 SKIP WAY: max positions reached
+2026-09-15 17:08:19 SKIP VNOM: max positions reached
+2026-09-15 17:08:19 SKIP VNOM: max positions reached
+2026-09-15 17:08:19 SKIP WTTR: max positions reached
+2026-09-15 17:08:19 SKIP WTTR: max positions reached
+2026-09-15 17:08:19 SKIP HOG: max positions reached
+2026-09-15 17:08:19 SKIP HOG: max positions reached
+2026-09-15 17:08:21 --- loop end ---
+2026-09-15 17:09:22 --- loop start [PAPER] ---
+2026-09-15 17:09:37 scanned 26 tickers, 43 signals
+2026-09-15 17:09:37 SKIP NTSK: max positions reached
+2026-09-15 17:09:37 SKIP NTSK: max positions reached
+2026-09-15 17:09:37 SKIP SAIL: max positions reached
+2026-09-15 17:09:37 SKIP SAIL: max positions reached
+2026-09-15 17:09:37 SKIP CRWD: max positions reached
+2026-09-15 17:09:37 SKIP CRWD: max positions reached
+2026-09-15 17:09:37 SKIP NET: max positions reached
+2026-09-15 17:09:37 SKIP NET: max positions reached
+2026-09-15 17:09:37 SKIP S: max positions reached
+2026-09-15 17:09:37 SKIP S: max positions reached
+2026-09-15 17:09:37 SKIP SLDE: max positions reached
+2026-09-15 17:09:37 SKIP SLDE: max positions reached
+2026-09-15 17:09:37 SKIP TXG: max positions reached
+2026-09-15 17:09:37 SKIP TXG: max positions reached
+2026-09-15 17:09:37 SKIP FRO: max positions reached
+2026-09-15 17:09:37 SKIP FRO: max positions reached
+2026-09-15 17:09:37 SKIP OKTA: max positions reached
+2026-09-15 17:09:37 SKIP OKTA: max positions reached
+2026-09-15 17:09:37 SKIP COCO: max positions reached
+2026-09-15 17:09:37 SKIP COCO: max positions reached
+2026-09-15 17:09:37 SKIP TWST: max positions reached
+2026-09-15 17:09:37 SKIP TWST: max positions reached
+2026-09-15 17:09:37 SKIP ARMK: max positions reached
+2026-09-15 17:09:37 SKIP ARMK: max positions reached
+2026-09-15 17:09:37 SKIP OVV: max positions reached
+2026-09-15 17:09:37 SKIP OVV: max positions reached
+2026-09-15 17:09:37 SKIP FBP: max positions reached
+2026-09-15 17:09:37 SKIP FBP: max positions reached
+2026-09-15 17:09:37 SKIP WAY: max positions reached
+2026-09-15 17:09:37 SKIP VNOM: max positions reached
+2026-09-15 17:09:37 SKIP VNOM: max positions reached
+2026-09-15 17:09:37 SKIP WTTR: max positions reached
+2026-09-15 17:09:37 SKIP WTTR: max positions reached
+2026-09-15 17:09:37 SKIP HOG: max positions reached
+2026-09-15 17:09:37 SKIP HOG: max positions reached
+2026-09-15 17:09:41 --- loop end ---
+2026-09-15 17:10:41 --- loop start [PAPER] ---
+2026-09-15 17:10:57 scanned 26 tickers, 43 signals
+2026-09-15 17:10:57 SKIP NTSK: max positions reached
+2026-09-15 17:10:57 SKIP NTSK: max positions reached
+2026-09-15 17:10:57 SKIP SAIL: max positions reached
+2026-09-15 17:10:57 SKIP SAIL: max positions reached
+2026-09-15 17:10:57 SKIP CRWD: max positions reached
+2026-09-15 17:10:57 SKIP CRWD: max positions reached
+2026-09-15 17:10:57 SKIP NET: max positions reached
+2026-09-15 17:10:57 SKIP NET: max positions reached
+2026-09-15 17:10:57 SKIP S: max positions reached
+2026-09-15 17:10:57 SKIP S: max positions reached
+2026-09-15 17:10:57 SKIP SLDE: max positions reached
+2026-09-15 17:10:57 SKIP SLDE: max positions reached
+2026-09-15 17:10:57 SKIP TXG: max positions reached
+2026-09-15 17:10:57 SKIP TXG: max positions reached
+2026-09-15 17:10:57 SKIP FRO: max positions reached
+2026-09-15 17:10:57 SKIP FRO: max positions reached
+2026-09-15 17:10:57 SKIP OKTA: max positions reached
+2026-09-15 17:10:57 SKIP OKTA: max positions reached
+2026-09-15 17:10:57 SKIP COCO: max positions reached
+2026-09-15 17:10:57 SKIP COCO: max positions reached
+2026-09-15 17:10:57 SKIP TWST: max positions reached
+2026-09-15 17:10:57 SKIP TWST: max positions reached
+2026-09-15 17:10:57 SKIP ARMK: max positions reached
+2026-09-15 17:10:57 SKIP ARMK: max positions reached
+2026-09-15 17:10:57 SKIP OVV: max positions reached
+2026-09-15 17:10:57 SKIP OVV: max positions reached
+2026-09-15 17:10:57 SKIP FBP: max positions reached
+2026-09-15 17:10:57 SKIP FBP: max positions reached
+2026-09-15 17:10:57 SKIP WAY: max positions reached
+2026-09-15 17:10:57 SKIP VNOM: max positions reached
+2026-09-15 17:10:57 SKIP VNOM: max positions reached
+2026-09-15 17:10:57 SKIP WTTR: max positions reached
+2026-09-15 17:10:57 SKIP WTTR: max positions reached
+2026-09-15 17:10:57 SKIP HOG: max positions reached
+2026-09-15 17:10:57 SKIP HOG: max positions reached
+2026-09-15 17:11:00 --- loop end ---
+2026-09-15 17:12:01 --- loop start [PAPER] ---
+2026-09-15 17:12:17 scanned 26 tickers, 43 signals
+2026-09-15 17:12:17 SKIP NTSK: max positions reached
+2026-09-15 17:12:17 SKIP NTSK: max positions reached
+2026-09-15 17:12:17 SKIP SAIL: max positions reached
+2026-09-15 17:12:17 SKIP SAIL: max positions reached
+2026-09-15 17:12:17 SKIP CRWD: max positions reached
+2026-09-15 17:12:17 SKIP CRWD: max positions reached
+2026-09-15 17:12:17 SKIP NET: max positions reached
+2026-09-15 17:12:17 SKIP NET: max positions reached
+2026-09-15 17:12:17 SKIP S: max positions reached
+2026-09-15 17:12:17 SKIP S: max positions reached
+2026-09-15 17:12:17 SKIP SLDE: max positions reached
+2026-09-15 17:12:17 SKIP SLDE: max positions reached
+2026-09-15 17:12:17 SKIP TXG: max positions reached
+2026-09-15 17:12:17 SKIP TXG: max positions reached
+2026-09-15 17:12:17 SKIP FRO: max positions reached
+2026-09-15 17:12:17 SKIP FRO: max positions reached
+2026-09-15 17:12:17 SKIP OKTA: max positions reached
+2026-09-15 17:12:17 SKIP OKTA: max positions reached
+2026-09-15 17:12:17 SKIP COCO: max positions reached
+2026-09-15 17:12:17 SKIP COCO: max positions reached
+2026-09-15 17:12:17 SKIP TWST: max positions reached
+2026-09-15 17:12:17 SKIP TWST: max positions reached
+2026-09-15 17:12:17 SKIP ARMK: max positions reached
+2026-09-15 17:12:17 SKIP ARMK: max positions reached
+2026-09-15 17:12:17 SKIP OVV: max positions reached
+2026-09-15 17:12:17 SKIP OVV: max positions reached
+2026-09-15 17:12:17 SKIP FBP: max positions reached
+2026-09-15 17:12:17 SKIP FBP: max positions reached
+2026-09-15 17:12:17 SKIP WAY: max positions reached
+2026-09-15 17:12:17 SKIP VNOM: max positions reached
+2026-09-15 17:12:17 SKIP VNOM: max positions reached
+2026-09-15 17:12:17 SKIP WTTR: max positions reached
+2026-09-15 17:12:17 SKIP WTTR: max positions reached
+2026-09-15 17:12:17 SKIP HOG: max positions reached
+2026-09-15 17:12:17 SKIP HOG: max positions reached
+2026-09-15 17:12:20 --- loop end ---
+2026-09-15 17:13:21 --- loop start [PAPER] ---
+2026-09-15 17:13:37 scanned 26 tickers, 43 signals
+2026-09-15 17:13:37 SKIP NTSK: max positions reached
+2026-09-15 17:13:37 SKIP NTSK: max positions reached
+2026-09-15 17:13:37 SKIP SAIL: max positions reached
+2026-09-15 17:13:37 SKIP SAIL: max positions reached
+2026-09-15 17:13:37 SKIP CRWD: max positions reached
+2026-09-15 17:13:37 SKIP CRWD: max positions reached
+2026-09-15 17:13:37 SKIP NET: max positions reached
+2026-09-15 17:13:37 SKIP NET: max positions reached
+2026-09-15 17:13:37 SKIP S: max positions reached
+2026-09-15 17:13:37 SKIP S: max positions reached
+2026-09-15 17:13:37 SKIP SLDE: max positions reached
+2026-09-15 17:13:37 SKIP SLDE: max positions reached
+2026-09-15 17:13:37 SKIP TXG: max positions reached
+2026-09-15 17:13:37 SKIP TXG: max positions reached
+2026-09-15 17:13:37 SKIP FRO: max positions reached
+2026-09-15 17:13:37 SKIP FRO: max positions reached
+2026-09-15 17:13:37 SKIP OKTA: max positions reached
+2026-09-15 17:13:37 SKIP OKTA: max positions reached
+2026-09-15 17:13:37 SKIP COCO: max positions reached
+2026-09-15 17:13:37 SKIP COCO: max positions reached
+2026-09-15 17:13:37 SKIP TWST: max positions reached
+2026-09-15 17:13:37 SKIP TWST: max positions reached
+2026-09-15 17:13:37 SKIP ARMK: max positions reached
+2026-09-15 17:13:37 SKIP ARMK: max positions reached
+2026-09-15 17:13:37 SKIP OVV: max positions reached
+2026-09-15 17:13:37 SKIP OVV: max positions reached
+2026-09-15 17:13:37 SKIP FBP: max positions reached
+2026-09-15 17:13:37 SKIP FBP: max positions reached
+2026-09-15 17:13:37 SKIP WAY: max positions reached
+2026-09-15 17:13:37 SKIP VNOM: max positions reached
+2026-09-15 17:13:37 SKIP VNOM: max positions reached
+2026-09-15 17:13:37 SKIP WTTR: max positions reached
+2026-09-15 17:13:37 SKIP WTTR: max positions reached
+2026-09-15 17:13:37 SKIP HOG: max positions reached
+2026-09-15 17:13:37 SKIP HOG: max positions reached
+2026-09-15 17:13:40 --- loop end ---
+2026-09-15 19:30:22 --- loop start [PAPER] ---
+2026-09-15 19:30:24 watchdog: DBRG [VWAP_BREAKOUT]: stop-loss filled
+2026-09-15 19:30:24 watchdog: RUM [OR_BREAKOUT]: stop-loss filled
+2026-09-15 19:30:24 watchdog: ZS [OR_BREAKOUT]: stop-loss filled
+2026-09-15 19:30:24 watchdog: TENB [OR_BREAKOUT]: stop-loss filled
+2026-09-15 19:30:40 scanned 26 tickers, 43 signals
+2026-09-15 19:30:45 BUY NTSK x28 @ 17.59 [VWAP_BREAKOUT] R=0.09 stop 17.5 T1 17.73 T2 17.85 screen 126.6 (high_volume_movers) sentiment +1.00 (16B/0b/30msg)
+2026-09-15 19:30:50 BUY SAIL x24 @ 20.31 [VWAP_BREAKOUT] R=0.1 stop 20.21 T1 20.47 T2 20.61 screen 125.4 (high_volume_movers) sentiment +1.00 (5B/0b/30msg)
+2026-09-15 19:30:54 BUY CRWD x2 @ 240.44 [VWAP_BREAKOUT] R=1.2 stop 239.24 T1 242.36 T2 244.05 screen 113.9 (high_volume_movers) sentiment -0.33 (3B/6b/30msg)
+2026-09-15 19:30:59 BUY NET x1 @ 328.49 [OR_BREAKOUT] R=1.64 stop 326.85 T1 331.12 T2 333.42 screen 107.7 (breakout_momentum) sentiment +0.33 (6B/3b/30msg)
+2026-09-15 19:30:59 SKIP S: max positions reached
+2026-09-15 19:30:59 SKIP S: max positions reached
+2026-09-15 19:30:59 SKIP SLDE: max positions reached
+2026-09-15 19:30:59 SKIP SLDE: max positions reached
+2026-09-15 19:30:59 SKIP TXG: max positions reached
+2026-09-15 19:30:59 SKIP TXG: max positions reached
+2026-09-15 19:30:59 SKIP FRO: max positions reached
+2026-09-15 19:30:59 SKIP FRO: max positions reached
+2026-09-15 19:30:59 SKIP OKTA: max positions reached
+2026-09-15 19:30:59 SKIP OKTA: max positions reached
+2026-09-15 19:30:59 SKIP COCO: max positions reached
+2026-09-15 19:30:59 SKIP COCO: max positions reached
+2026-09-15 19:30:59 SKIP TWST: max positions reached
+2026-09-15 19:30:59 SKIP TWST: max positions reached
+2026-09-15 19:30:59 SKIP ARMK: max positions reached
+2026-09-15 19:30:59 SKIP ARMK: max positions reached
+2026-09-15 19:30:59 SKIP OVV: max positions reached
+2026-09-15 19:30:59 SKIP OVV: max positions reached
+2026-09-15 19:30:59 SKIP FBP: max positions reached
+2026-09-15 19:30:59 SKIP FBP: max positions reached
+2026-09-15 19:30:59 SKIP WAY: max positions reached
+2026-09-15 19:30:59 SKIP VNOM: max positions reached
+2026-09-15 19:30:59 SKIP VNOM: max positions reached
+2026-09-15 19:30:59 SKIP WTTR: max positions reached
+2026-09-15 19:30:59 SKIP WTTR: max positions reached
+2026-09-15 19:30:59 SKIP HOG: max positions reached
+2026-09-15 19:30:59 SKIP HOG: max positions reached
+2026-09-15 19:31:02 --- loop end ---
+2026-09-15 19:32:03 --- loop start [PAPER] ---
+2026-09-15 19:32:24 scanned 26 tickers, 43 signals
+2026-09-15 19:32:24 SKIP S: max positions reached
+2026-09-15 19:32:24 SKIP S: max positions reached
+2026-09-15 19:32:24 SKIP SLDE: max positions reached
+2026-09-15 19:32:24 SKIP SLDE: max positions reached
+2026-09-15 19:32:24 SKIP TXG: max positions reached
+2026-09-15 19:32:24 SKIP TXG: max positions reached
+2026-09-15 19:32:24 SKIP FRO: max positions reached
+2026-09-15 19:32:24 SKIP FRO: max positions reached
+2026-09-15 19:32:24 SKIP OKTA: max positions reached
+2026-09-15 19:32:24 SKIP OKTA: max positions reached
+2026-09-15 19:32:24 SKIP COCO: max positions reached
+2026-09-15 19:32:24 SKIP COCO: max positions reached
+2026-09-15 19:32:24 SKIP TWST: max positions reached
+2026-09-15 19:32:24 SKIP TWST: max positions reached
+2026-09-15 19:32:24 SKIP ARMK: max positions reached
+2026-09-15 19:32:24 SKIP ARMK: max positions reached
+2026-09-15 19:32:24 SKIP OVV: max positions reached
+2026-09-15 19:32:24 SKIP OVV: max positions reached
+2026-09-15 19:32:24 SKIP FBP: max positions reached
+2026-09-15 19:32:24 SKIP FBP: max positions reached
+2026-09-15 19:32:24 SKIP WAY: max positions reached
+2026-09-15 19:32:24 SKIP VNOM: max positions reached
+2026-09-15 19:32:24 SKIP VNOM: max positions reached
+2026-09-15 19:32:24 SKIP WTTR: max positions reached
+2026-09-15 19:32:24 SKIP WTTR: max positions reached
+2026-09-15 19:32:24 SKIP HOG: max positions reached
+2026-09-15 19:32:24 SKIP HOG: max positions reached
+2026-09-15 19:32:28 --- loop end ---
+2026-09-15 19:35:36 --- loop start [PAPER] ---
+2026-09-15 19:35:40 watchdog: SAIL [VWAP_BREAKOUT]: stop-loss filled
+2026-09-15 19:35:57 scanned 26 tickers, 43 signals
+2026-09-15 19:36:03 BUY S x21 @ 23.31 [OR_BREAKOUT] R=0.12 stop 23.19 T1 23.5 T2 23.66 screen 104.5 (breakout_momentum) sentiment +0.82 (10B/1b/30msg)
+2026-09-15 19:36:03 SKIP SLDE: max positions reached
+2026-09-15 19:36:03 SKIP SLDE: max positions reached
+2026-09-15 19:36:03 SKIP TXG: max positions reached
+2026-09-15 19:36:03 SKIP TXG: max positions reached
+2026-09-15 19:36:03 SKIP FRO: max positions reached
+2026-09-15 19:36:03 SKIP FRO: max positions reached
+2026-09-15 19:36:03 SKIP OKTA: max positions reached
+2026-09-15 19:36:03 SKIP OKTA: max positions reached
+2026-09-15 19:36:03 SKIP COCO: max positions reached
+2026-09-15 19:36:03 SKIP COCO: max positions reached
+2026-09-15 19:36:03 SKIP TWST: max positions reached
+2026-09-15 19:36:03 SKIP TWST: max positions reached
+2026-09-15 19:36:03 SKIP ARMK: max positions reached
+2026-09-15 19:36:03 SKIP ARMK: max positions reached
+2026-09-15 19:36:03 SKIP OVV: max positions reached
+2026-09-15 19:36:03 SKIP OVV: max positions reached
+2026-09-15 19:36:03 SKIP FBP: max positions reached
+2026-09-15 19:36:03 SKIP FBP: max positions reached
+2026-09-15 19:36:03 SKIP WAY: max positions reached
+2026-09-15 19:36:03 SKIP VNOM: max positions reached
+2026-09-15 19:36:03 SKIP VNOM: max positions reached
+2026-09-15 19:36:03 SKIP WTTR: max positions reached
+2026-09-15 19:36:03 SKIP WTTR: max positions reached
+2026-09-15 19:36:03 SKIP HOG: max positions reached
+2026-09-15 19:36:03 SKIP HOG: max positions reached
+2026-09-15 19:36:06 --- loop end ---
+2026-09-15 19:37:07 --- loop start [PAPER] ---
+2026-09-15 19:37:29 scanned 26 tickers, 43 signals
+2026-09-15 19:37:29 SKIP SLDE: max positions reached
+2026-09-15 19:37:29 SKIP SLDE: max positions reached
+2026-09-15 19:37:29 SKIP TXG: max positions reached
+2026-09-15 19:37:29 SKIP TXG: max positions reached
+2026-09-15 19:37:29 SKIP FRO: max positions reached
+2026-09-15 19:37:29 SKIP FRO: max positions reached
+2026-09-15 19:37:29 SKIP OKTA: max positions reached
+2026-09-15 19:37:29 SKIP OKTA: max positions reached
+2026-09-15 19:37:29 SKIP COCO: max positions reached
+2026-09-15 19:37:29 SKIP COCO: max positions reached
+2026-09-15 19:37:29 SKIP TWST: max positions reached
+2026-09-15 19:37:29 SKIP TWST: max positions reached
+2026-09-15 19:37:29 SKIP ARMK: max positions reached
+2026-09-15 19:37:29 SKIP ARMK: max positions reached
+2026-09-15 19:37:29 SKIP OVV: max positions reached
+2026-09-15 19:37:29 SKIP OVV: max positions reached
+2026-09-15 19:37:29 SKIP FBP: max positions reached
+2026-09-15 19:37:29 SKIP FBP: max positions reached
+2026-09-15 19:37:29 SKIP WAY: max positions reached
+2026-09-15 19:37:29 SKIP VNOM: max positions reached
+2026-09-15 19:37:29 SKIP VNOM: max positions reached
+2026-09-15 19:37:29 SKIP WTTR: max positions reached
+2026-09-15 19:37:29 SKIP WTTR: max positions reached
+2026-09-15 19:37:29 SKIP HOG: max positions reached
+2026-09-15 19:37:29 SKIP HOG: max positions reached
+2026-09-15 19:37:33 --- loop end ---
+2026-09-15 19:38:33 --- loop start [PAPER] ---
+2026-09-15 19:38:54 scanned 26 tickers, 43 signals
+2026-09-15 19:38:54 SKIP SLDE: max positions reached
+2026-09-15 19:38:54 SKIP SLDE: max positions reached
+2026-09-15 19:38:54 SKIP TXG: max positions reached
+2026-09-15 19:38:54 SKIP TXG: max positions reached
+2026-09-15 19:38:54 SKIP FRO: max positions reached
+2026-09-15 19:38:54 SKIP FRO: max positions reached
+2026-09-15 19:38:54 SKIP OKTA: max positions reached
+2026-09-15 19:38:54 SKIP OKTA: max positions reached
+2026-09-15 19:38:54 SKIP COCO: max positions reached
+2026-09-15 19:38:54 SKIP COCO: max positions reached
+2026-09-15 19:38:54 SKIP TWST: max positions reached
+2026-09-15 19:38:54 SKIP TWST: max positions reached
+2026-09-15 19:38:54 SKIP ARMK: max positions reached
+2026-09-15 19:38:54 SKIP ARMK: max positions reached
+2026-09-15 19:38:54 SKIP OVV: max positions reached
+2026-09-15 19:38:54 SKIP OVV: max positions reached
+2026-09-15 19:38:54 SKIP FBP: max positions reached
+2026-09-15 19:38:54 SKIP FBP: max positions reached
+2026-09-15 19:38:54 SKIP WAY: max positions reached
+2026-09-15 19:38:54 SKIP VNOM: max positions reached
+2026-09-15 19:38:54 SKIP VNOM: max positions reached
+2026-09-15 19:38:54 SKIP WTTR: max positions reached
+2026-09-15 19:38:54 SKIP WTTR: max positions reached
+2026-09-15 19:38:54 SKIP HOG: max positions reached
+2026-09-15 19:38:54 SKIP HOG: max positions reached
+2026-09-15 19:38:58 --- loop end ---
+2026-09-15 19:39:59 --- loop start [PAPER] ---
+2026-09-15 19:40:22 scanned 26 tickers, 43 signals
+2026-09-15 19:40:22 SKIP SLDE: max positions reached
+2026-09-15 19:40:22 SKIP SLDE: max positions reached
+2026-09-15 19:40:22 SKIP TXG: max positions reached
+2026-09-15 19:40:22 SKIP TXG: max positions reached
+2026-09-15 19:40:22 SKIP FRO: max positions reached
+2026-09-15 19:40:22 SKIP FRO: max positions reached
+2026-09-15 19:40:22 SKIP OKTA: max positions reached
+2026-09-15 19:40:22 SKIP OKTA: max positions reached
+2026-09-15 19:40:22 SKIP COCO: max positions reached
+2026-09-15 19:40:22 SKIP COCO: max positions reached
+2026-09-15 19:40:22 SKIP TWST: max positions reached
+2026-09-15 19:40:22 SKIP TWST: max positions reached
+2026-09-15 19:40:22 SKIP ARMK: max positions reached
+2026-09-15 19:40:22 SKIP ARMK: max positions reached
+2026-09-15 19:40:22 SKIP OVV: max positions reached
+2026-09-15 19:40:22 SKIP OVV: max positions reached
+2026-09-15 19:40:22 SKIP FBP: max positions reached
+2026-09-15 19:40:22 SKIP FBP: max positions reached
+2026-09-15 19:40:22 SKIP WAY: max positions reached
+2026-09-15 19:40:22 SKIP VNOM: max positions reached
+2026-09-15 19:40:22 SKIP VNOM: max positions reached
+2026-09-15 19:40:22 SKIP WTTR: max positions reached
+2026-09-15 19:40:22 SKIP WTTR: max positions reached
+2026-09-15 19:40:22 SKIP HOG: max positions reached
+2026-09-15 19:40:22 SKIP HOG: max positions reached
+2026-09-15 19:40:25 --- loop end ---
+2026-09-15 19:41:26 --- loop start [PAPER] ---
+2026-09-15 19:41:30 watchdog: NET [OR_BREAKOUT]: stop-loss filled
+2026-09-15 19:41:46 scanned 26 tickers, 43 signals
+2026-09-15 19:41:51 BUY SLDE x19 @ 26.28 [OR_BREAKOUT] R=0.13 stop 26.15 T1 26.49 T2 26.67 screen 93.3 (breakout_momentum) sentiment +1.00 (9B/0b/30msg)
+2026-09-15 19:41:51 SKIP TXG: max positions reached
+2026-09-15 19:41:51 SKIP TXG: max positions reached
+2026-09-15 19:41:51 SKIP FRO: max positions reached
+2026-09-15 19:41:51 SKIP FRO: max positions reached
+2026-09-15 19:41:51 SKIP OKTA: max positions reached
+2026-09-15 19:41:51 SKIP OKTA: max positions reached
+2026-09-15 19:41:51 SKIP COCO: max positions reached
+2026-09-15 19:41:51 SKIP COCO: max positions reached
+2026-09-15 19:41:51 SKIP TWST: max positions reached
+2026-09-15 19:41:51 SKIP TWST: max positions reached
+2026-09-15 19:41:51 SKIP ARMK: max positions reached
+2026-09-15 19:41:51 SKIP ARMK: max positions reached
+2026-09-15 19:41:51 SKIP OVV: max positions reached
+2026-09-15 19:41:51 SKIP OVV: max positions reached
+2026-09-15 19:41:51 SKIP FBP: max positions reached
+2026-09-15 19:41:51 SKIP FBP: max positions reached
+2026-09-15 19:41:51 SKIP WAY: max positions reached
+2026-09-15 19:41:51 SKIP VNOM: max positions reached
+2026-09-15 19:41:51 SKIP VNOM: max positions reached
+2026-09-15 19:41:51 SKIP WTTR: max positions reached
+2026-09-15 19:41:51 SKIP WTTR: max positions reached
+2026-09-15 19:41:51 SKIP HOG: max positions reached
+2026-09-15 19:41:51 SKIP HOG: max positions reached
+2026-09-15 19:41:55 --- loop end ---
+2026-09-15 19:42:55 --- loop start [PAPER] ---
+2026-09-15 19:43:17 scanned 26 tickers, 43 signals
+2026-09-15 19:43:17 SKIP TXG: max positions reached
+2026-09-15 19:43:17 SKIP TXG: max positions reached
+2026-09-15 19:43:17 SKIP FRO: max positions reached
+2026-09-15 19:43:17 SKIP FRO: max positions reached
+2026-09-15 19:43:17 SKIP OKTA: max positions reached
+2026-09-15 19:43:17 SKIP OKTA: max positions reached
+2026-09-15 19:43:17 SKIP COCO: max positions reached
+2026-09-15 19:43:17 SKIP COCO: max positions reached
+2026-09-15 19:43:17 SKIP TWST: max positions reached
+2026-09-15 19:43:17 SKIP TWST: max positions reached
+2026-09-15 19:43:17 SKIP ARMK: max positions reached
+2026-09-15 19:43:17 SKIP ARMK: max positions reached
+2026-09-15 19:43:17 SKIP OVV: max positions reached
+2026-09-15 19:43:17 SKIP OVV: max positions reached
+2026-09-15 19:43:17 SKIP FBP: max positions reached
+2026-09-15 19:43:17 SKIP FBP: max positions reached
+2026-09-15 19:43:17 SKIP WAY: max positions reached
+2026-09-15 19:43:17 SKIP VNOM: max positions reached
+2026-09-15 19:43:17 SKIP VNOM: max positions reached
+2026-09-15 19:43:17 SKIP WTTR: max positions reached
+2026-09-15 19:43:17 SKIP WTTR: max positions reached
+2026-09-15 19:43:17 SKIP HOG: max positions reached
+2026-09-15 19:43:17 SKIP HOG: max positions reached
+2026-09-15 19:43:20 --- loop end ---
+$FRO: possibly delisted; no price data found  (period=1d)
+
+1 Failed download:
+['FRO']: possibly delisted; no price data found  (period=1d)
+2026-09-15 19:44:21 --- loop start [PAPER] ---
+2026-09-15 19:44:51 scanned 25 tickers, 41 signals
+2026-09-15 19:44:51 SKIP TXG: max positions reached
+2026-09-15 19:44:51 SKIP TXG: max positions reached
+2026-09-15 19:44:51 SKIP OKTA: max positions reached
+2026-09-15 19:44:51 SKIP OKTA: max positions reached
+2026-09-15 19:44:51 SKIP COCO: max positions reached
+2026-09-15 19:44:51 SKIP COCO: max positions reached
+2026-09-15 19:44:51 SKIP TWST: max positions reached
+2026-09-15 19:44:51 SKIP TWST: max positions reached
+2026-09-15 19:44:51 SKIP ARMK: max positions reached
+2026-09-15 19:44:51 SKIP ARMK: max positions reached
+2026-09-15 19:44:51 SKIP OVV: max positions reached
+2026-09-15 19:44:51 SKIP OVV: max positions reached
+2026-09-15 19:44:51 SKIP FBP: max positions reached
+2026-09-15 19:44:51 SKIP FBP: max positions reached
+2026-09-15 19:44:51 SKIP WAY: max positions reached
+2026-09-15 19:44:51 SKIP VNOM: max positions reached
+2026-09-15 19:44:51 SKIP VNOM: max positions reached
+2026-09-15 19:44:51 SKIP WTTR: max positions reached
+2026-09-15 19:44:51 SKIP WTTR: max positions reached
+2026-09-15 19:44:51 SKIP HOG: max positions reached
+2026-09-15 19:44:51 SKIP HOG: max positions reached
+2026-09-15 19:44:57 --- loop end ---
+2026-09-15 19:45:58 --- loop start [PAPER] ---
+2026-09-15 19:46:19 scanned 26 tickers, 43 signals
+2026-09-15 19:46:19 SKIP TXG: max positions reached
+2026-09-15 19:46:19 SKIP TXG: max positions reached
+2026-09-15 19:46:19 SKIP FRO: max positions reached
+2026-09-15 19:46:19 SKIP FRO: max positions reached
+2026-09-15 19:46:19 SKIP OKTA: max positions reached
+2026-09-15 19:46:19 SKIP OKTA: max positions reached
+2026-09-15 19:46:19 SKIP COCO: max positions reached
+2026-09-15 19:46:19 SKIP COCO: max positions reached
+2026-09-15 19:46:19 SKIP TWST: max positions reached
+2026-09-15 19:46:19 SKIP TWST: max positions reached
+2026-09-15 19:46:19 SKIP ARMK: max positions reached
+2026-09-15 19:46:19 SKIP ARMK: max positions reached
+2026-09-15 19:46:19 SKIP OVV: max positions reached
+2026-09-15 19:46:19 SKIP OVV: max positions reached
+2026-09-15 19:46:19 SKIP FBP: max positions reached
+2026-09-15 19:46:19 SKIP FBP: max positions reached
+2026-09-15 19:46:19 SKIP WAY: max positions reached
+2026-09-15 19:46:19 SKIP VNOM: max positions reached
+2026-09-15 19:46:19 SKIP VNOM: max positions reached
+2026-09-15 19:46:19 SKIP WTTR: max positions reached
+2026-09-15 19:46:19 SKIP WTTR: max positions reached
+2026-09-15 19:46:19 SKIP HOG: max positions reached
+2026-09-15 19:46:19 SKIP HOG: max positions reached
+2026-09-15 19:46:23 --- loop end ---
+2026-09-15 19:47:24 --- loop start [PAPER] ---
+2026-09-15 19:47:45 scanned 26 tickers, 43 signals
+2026-09-15 19:47:45 SKIP TXG: max positions reached
+2026-09-15 19:47:45 SKIP TXG: max positions reached
+2026-09-15 19:47:45 SKIP FRO: max positions reached
+2026-09-15 19:47:45 SKIP FRO: max positions reached
+2026-09-15 19:47:45 SKIP OKTA: max positions reached
+2026-09-15 19:47:45 SKIP OKTA: max positions reached
+2026-09-15 19:47:45 SKIP COCO: max positions reached
+2026-09-15 19:47:45 SKIP COCO: max positions reached
+2026-09-15 19:47:45 SKIP TWST: max positions reached
+2026-09-15 19:47:45 SKIP TWST: max positions reached
+2026-09-15 19:47:45 SKIP ARMK: max positions reached
+2026-09-15 19:47:45 SKIP ARMK: max positions reached
+2026-09-15 19:47:45 SKIP OVV: max positions reached
+2026-09-15 19:47:45 SKIP OVV: max positions reached
+2026-09-15 19:47:45 SKIP FBP: max positions reached
+2026-09-15 19:47:45 SKIP FBP: max positions reached
+2026-09-15 19:47:45 SKIP WAY: max positions reached
+2026-09-15 19:47:45 SKIP VNOM: max positions reached
+2026-09-15 19:47:45 SKIP VNOM: max positions reached
+2026-09-15 19:47:45 SKIP WTTR: max positions reached
+2026-09-15 19:47:45 SKIP WTTR: max positions reached
+2026-09-15 19:47:45 SKIP HOG: max positions reached
+2026-09-15 19:47:45 SKIP HOG: max positions reached
+2026-09-15 19:47:49 --- loop end ---
+2026-09-15 19:48:49 --- loop start [PAPER] ---
+2026-09-15 19:49:10 scanned 26 tickers, 43 signals
+2026-09-15 19:49:10 SKIP TXG: max positions reached
+2026-09-15 19:49:10 SKIP TXG: max positions reached
+2026-09-15 19:49:10 SKIP FRO: max positions reached
+2026-09-15 19:49:10 SKIP FRO: max positions reached
+2026-09-15 19:49:10 SKIP OKTA: max positions reached
+2026-09-15 19:49:10 SKIP OKTA: max positions reached
+2026-09-15 19:49:10 SKIP COCO: max positions reached
+2026-09-15 19:49:10 SKIP COCO: max positions reached
+2026-09-15 19:49:10 SKIP TWST: max positions reached
+2026-09-15 19:49:10 SKIP TWST: max positions reached
+2026-09-15 19:49:10 SKIP ARMK: max positions reached
+2026-09-15 19:49:10 SKIP ARMK: max positions reached
+2026-09-15 19:49:10 SKIP OVV: max positions reached
+2026-09-15 19:49:10 SKIP OVV: max positions reached
+2026-09-15 19:49:10 SKIP FBP: max positions reached
+2026-09-15 19:49:10 SKIP FBP: max positions reached
+2026-09-15 19:49:10 SKIP WAY: max positions reached
+2026-09-15 19:49:10 SKIP VNOM: max positions reached
+2026-09-15 19:49:10 SKIP VNOM: max positions reached
+2026-09-15 19:49:10 SKIP WTTR: max positions reached
+2026-09-15 19:49:10 SKIP WTTR: max positions reached
+2026-09-15 19:49:10 SKIP HOG: max positions reached
+2026-09-15 19:49:10 SKIP HOG: max positions reached
+2026-09-15 19:49:14 --- loop end ---
+2026-09-15 19:50:15 --- loop start [PAPER] ---
+2026-09-15 19:50:35 scanned 26 tickers, 43 signals
+2026-09-15 19:50:35 SKIP TXG: max positions reached
+2026-09-15 19:50:35 SKIP TXG: max positions reached
+2026-09-15 19:50:35 SKIP FRO: max positions reached
+2026-09-15 19:50:35 SKIP FRO: max positions reached
+2026-09-15 19:50:35 SKIP OKTA: max positions reached
+2026-09-15 19:50:35 SKIP OKTA: max positions reached
+2026-09-15 19:50:35 SKIP COCO: max positions reached
+2026-09-15 19:50:35 SKIP COCO: max positions reached
+2026-09-15 19:50:35 SKIP TWST: max positions reached
+2026-09-15 19:50:35 SKIP TWST: max positions reached
+2026-09-15 19:50:35 SKIP ARMK: max positions reached
+2026-09-15 19:50:35 SKIP ARMK: max positions reached
+2026-09-15 19:50:35 SKIP OVV: max positions reached
+2026-09-15 19:50:35 SKIP OVV: max positions reached
+2026-09-15 19:50:35 SKIP FBP: max positions reached
+2026-09-15 19:50:35 SKIP FBP: max positions reached
+2026-09-15 19:50:35 SKIP WAY: max positions reached
+2026-09-15 19:50:35 SKIP VNOM: max positions reached
+2026-09-15 19:50:35 SKIP VNOM: max positions reached
+2026-09-15 19:50:35 SKIP WTTR: max positions reached
+2026-09-15 19:50:35 SKIP WTTR: max positions reached
+2026-09-15 19:50:35 SKIP HOG: max positions reached
+2026-09-15 19:50:35 SKIP HOG: max positions reached
+2026-09-15 19:50:39 --- loop end ---
+$VNOM: possibly delisted; no price data found  (period=1d)
+
+1 Failed download:
+['VNOM']: possibly delisted; no price data found  (period=1d)
+2026-09-15 19:51:40 --- loop start [PAPER] ---
+2026-09-15 19:52:09 scanned 25 tickers, 41 signals
+2026-09-15 19:52:09 SKIP TXG: max positions reached
+2026-09-15 19:52:09 SKIP TXG: max positions reached
+2026-09-15 19:52:09 SKIP FRO: max positions reached
+2026-09-15 19:52:09 SKIP FRO: max positions reached
+2026-09-15 19:52:09 SKIP OKTA: max positions reached
+2026-09-15 19:52:09 SKIP OKTA: max positions reached
+2026-09-15 19:52:09 SKIP COCO: max positions reached
+2026-09-15 19:52:09 SKIP COCO: max positions reached
+2026-09-15 19:52:09 SKIP TWST: max positions reached
+2026-09-15 19:52:09 SKIP TWST: max positions reached
+2026-09-15 19:52:09 SKIP ARMK: max positions reached
+2026-09-15 19:52:09 SKIP ARMK: max positions reached
+2026-09-15 19:52:09 SKIP OVV: max positions reached
+2026-09-15 19:52:09 SKIP OVV: max positions reached
+2026-09-15 19:52:09 SKIP FBP: max positions reached
+2026-09-15 19:52:09 SKIP FBP: max positions reached
+2026-09-15 19:52:09 SKIP WAY: max positions reached
+2026-09-15 19:52:09 SKIP WTTR: max positions reached
+2026-09-15 19:52:09 SKIP WTTR: max positions reached
+2026-09-15 19:52:09 SKIP HOG: max positions reached
+2026-09-15 19:52:09 SKIP HOG: max positions reached
+2026-09-15 19:52:13 --- loop end ---
+2026-09-15 19:53:13 --- loop start [PAPER] ---
+2026-09-15 19:53:35 scanned 26 tickers, 43 signals
+2026-09-15 19:53:35 SKIP TXG: max positions reached
+2026-09-15 19:53:35 SKIP TXG: max positions reached
+2026-09-15 19:53:35 SKIP FRO: max positions reached
+2026-09-15 19:53:35 SKIP FRO: max positions reached
+2026-09-15 19:53:35 SKIP OKTA: max positions reached
+2026-09-15 19:53:35 SKIP OKTA: max positions reached
+2026-09-15 19:53:35 SKIP COCO: max positions reached
+2026-09-15 19:53:35 SKIP COCO: max positions reached
+2026-09-15 19:53:35 SKIP TWST: max positions reached
+2026-09-15 19:53:35 SKIP TWST: max positions reached
+2026-09-15 19:53:35 SKIP ARMK: max positions reached
+2026-09-15 19:53:35 SKIP ARMK: max positions reached
+2026-09-15 19:53:35 SKIP OVV: max positions reached
+2026-09-15 19:53:35 SKIP OVV: max positions reached
+2026-09-15 19:53:35 SKIP FBP: max positions reached
+2026-09-15 19:53:35 SKIP FBP: max positions reached
+2026-09-15 19:53:35 SKIP WAY: max positions reached
+2026-09-15 19:53:35 SKIP VNOM: max positions reached
+2026-09-15 19:53:35 SKIP VNOM: max positions reached
+2026-09-15 19:53:35 SKIP WTTR: max positions reached
+2026-09-15 19:53:35 SKIP WTTR: max positions reached
+2026-09-15 19:53:35 SKIP HOG: max positions reached
+2026-09-15 19:53:35 SKIP HOG: max positions reached
+2026-09-15 19:53:38 --- loop end ---
+2026-09-15 19:54:39 --- loop start [PAPER] ---
+2026-09-15 19:55:00 scanned 26 tickers, 43 signals
+2026-09-15 19:55:00 SKIP TXG: max positions reached
+2026-09-15 19:55:00 SKIP TXG: max positions reached
+2026-09-15 19:55:00 SKIP FRO: max positions reached
+2026-09-15 19:55:00 SKIP FRO: max positions reached
+2026-09-15 19:55:00 SKIP OKTA: max positions reached
+2026-09-15 19:55:00 SKIP OKTA: max positions reached
+2026-09-15 19:55:00 SKIP COCO: max positions reached
+2026-09-15 19:55:00 SKIP COCO: max positions reached
+2026-09-15 19:55:00 SKIP TWST: max positions reached
+2026-09-15 19:55:00 SKIP TWST: max positions reached
+2026-09-15 19:55:00 SKIP ARMK: max positions reached
+2026-09-15 19:55:00 SKIP ARMK: max positions reached
+2026-09-15 19:55:00 SKIP OVV: max positions reached
+2026-09-15 19:55:00 SKIP OVV: max positions reached
+2026-09-15 19:55:00 SKIP FBP: max positions reached
+2026-09-15 19:55:00 SKIP FBP: max positions reached
+2026-09-15 19:55:00 SKIP WAY: max positions reached
+2026-09-15 19:55:00 SKIP VNOM: max positions reached
+2026-09-15 19:55:00 SKIP VNOM: max positions reached
+2026-09-15 19:55:00 SKIP WTTR: max positions reached
+2026-09-15 19:55:00 SKIP WTTR: max positions reached
+2026-09-15 19:55:00 SKIP HOG: max positions reached
+2026-09-15 19:55:00 SKIP HOG: max positions reached
+2026-09-15 19:55:04 --- loop end ---
+$TENB: possibly delisted; no price data found  (period=1d)
+
+1 Failed download:
+['TENB']: possibly delisted; no price data found  (period=1d)
+2026-09-15 19:56:05 --- loop start [PAPER] ---
+2026-09-15 19:56:34 scanned 25 tickers, 41 signals
+2026-09-15 19:56:34 SKIP TXG: max positions reached
+2026-09-15 19:56:34 SKIP TXG: max positions reached
+2026-09-15 19:56:34 SKIP FRO: max positions reached
+2026-09-15 19:56:34 SKIP FRO: max positions reached
+2026-09-15 19:56:34 SKIP OKTA: max positions reached
+2026-09-15 19:56:34 SKIP OKTA: max positions reached
+2026-09-15 19:56:34 SKIP COCO: max positions reached
+2026-09-15 19:56:34 SKIP COCO: max positions reached
+2026-09-15 19:56:34 SKIP TWST: max positions reached
+2026-09-15 19:56:34 SKIP TWST: max positions reached
+2026-09-15 19:56:34 SKIP ARMK: max positions reached
+2026-09-15 19:56:34 SKIP ARMK: max positions reached
+2026-09-15 19:56:34 SKIP OVV: max positions reached
+2026-09-15 19:56:34 SKIP OVV: max positions reached
+2026-09-15 19:56:34 SKIP FBP: max positions reached
+2026-09-15 19:56:34 SKIP FBP: max positions reached
+2026-09-15 19:56:34 SKIP WAY: max positions reached
+2026-09-15 19:56:34 SKIP VNOM: max positions reached
+2026-09-15 19:56:34 SKIP VNOM: max positions reached
+2026-09-15 19:56:34 SKIP WTTR: max positions reached
+2026-09-15 19:56:34 SKIP WTTR: max positions reached
+2026-09-15 19:56:34 SKIP HOG: max positions reached
+2026-09-15 19:56:34 SKIP HOG: max positions reached
+2026-09-15 19:56:38 --- loop end ---
+2026-09-15 19:57:39 --- loop start [PAPER] ---
+2026-09-15 19:57:59 scanned 26 tickers, 43 signals
+2026-09-15 19:57:59 SKIP TXG: max positions reached
+2026-09-15 19:57:59 SKIP TXG: max positions reached
+2026-09-15 19:57:59 SKIP FRO: max positions reached
+2026-09-15 19:57:59 SKIP FRO: max positions reached
+2026-09-15 19:57:59 SKIP OKTA: max positions reached
+2026-09-15 19:57:59 SKIP OKTA: max positions reached
+2026-09-15 19:57:59 SKIP COCO: max positions reached
+2026-09-15 19:57:59 SKIP COCO: max positions reached
+2026-09-15 19:57:59 SKIP TWST: max positions reached
+2026-09-15 19:57:59 SKIP TWST: max positions reached
+2026-09-15 19:57:59 SKIP ARMK: max positions reached
+2026-09-15 19:57:59 SKIP ARMK: max positions reached
+2026-09-15 19:57:59 SKIP OVV: max positions reached
+2026-09-15 19:57:59 SKIP OVV: max positions reached
+2026-09-15 19:57:59 SKIP FBP: max positions reached
+2026-09-15 19:57:59 SKIP FBP: max positions reached
+2026-09-15 19:57:59 SKIP WAY: max positions reached
+2026-09-15 19:57:59 SKIP VNOM: max positions reached
+2026-09-15 19:57:59 SKIP VNOM: max positions reached
+2026-09-15 19:57:59 SKIP WTTR: max positions reached
+2026-09-15 19:57:59 SKIP WTTR: max positions reached
+2026-09-15 19:57:59 SKIP HOG: max positions reached
+2026-09-15 19:57:59 SKIP HOG: max positions reached
+2026-09-15 19:58:04 --- loop end ---
+2026-09-15 19:59:04 --- loop start [PAPER] ---
+2026-09-15 19:59:10 watchdog: CRWD [VWAP_BREAKOUT]: T1 hit @ 242.45, sold 1, riding 1.0 | CRWD [VWAP_BREAKOUT]: stop moved to 240.44 for 1.0 sh (t1-breakeven)
+2026-09-15 19:59:27 scanned 26 tickers, 43 signals
+2026-09-15 19:59:27 SKIP TXG: max positions reached
+2026-09-15 19:59:27 SKIP TXG: max positions reached
+2026-09-15 19:59:27 SKIP FRO: max positions reached
+2026-09-15 19:59:27 SKIP FRO: max positions reached
+2026-09-15 19:59:27 SKIP OKTA: max positions reached
+2026-09-15 19:59:27 SKIP OKTA: max positions reached
+2026-09-15 19:59:27 SKIP COCO: max positions reached
+2026-09-15 19:59:27 SKIP COCO: max positions reached
+2026-09-15 19:59:27 SKIP TWST: max positions reached
+2026-09-15 19:59:27 SKIP TWST: max positions reached
+2026-09-15 19:59:27 SKIP ARMK: max positions reached
+2026-09-15 19:59:27 SKIP ARMK: max positions reached
+2026-09-15 19:59:27 SKIP OVV: max positions reached
+2026-09-15 19:59:27 SKIP OVV: max positions reached
+2026-09-15 19:59:27 SKIP FBP: max positions reached
+2026-09-15 19:59:27 SKIP FBP: max positions reached
+2026-09-15 19:59:27 SKIP WAY: max positions reached
+2026-09-15 19:59:27 SKIP VNOM: max positions reached
+2026-09-15 19:59:27 SKIP VNOM: max positions reached
+2026-09-15 19:59:27 SKIP WTTR: max positions reached
+2026-09-15 19:59:27 SKIP WTTR: max positions reached
+2026-09-15 19:59:27 SKIP HOG: max positions reached
+2026-09-15 19:59:27 SKIP HOG: max positions reached
+2026-09-15 19:59:31 --- loop end ---
+2026-09-15 20:00:32 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:01:32 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:02:33 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:03:34 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:04:35 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:05:35 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:06:36 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:07:37 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:08:38 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:09:38 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:10:39 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:11:40 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:12:41 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:13:41 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:14:42 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:15:43 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:16:44 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:17:44 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:18:45 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:19:46 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:20:47 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:21:47 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:22:48 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:23:49 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:24:50 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:25:50 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick
+2026-09-15 20:26:51 market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick

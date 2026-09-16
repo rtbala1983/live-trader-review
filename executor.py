@@ -4,7 +4,7 @@
 Tradier has no native bracket/OCO order, so the bracket is emulated:
   1. place entry (market, day)
   2. wait for fill -> record fill price
-  3. compute risk R from 1-min ATR(14): R = max(atr_stop_mult * ATR, min_r_pct * entry)
+  3. compute risk R from hourly ATR(14): R = max(atr_stop_mult * ATR, min_r_pct * entry)
   4. immediately place the stop-loss (entry - R) as a resting GTC broker order
      (GTC so it survives overnight/weekends — positions are held until the
      stop or the targets exit them; there is no EOD flatten)
@@ -53,12 +53,17 @@ def last_price(symbol):
     return float(q[0].get("last") or q[0].get("close") or 0)
 
 
-def atr_1m(symbol, n=14):
-    """ATR(n) from today's 1-minute bars. Returns None if unavailable."""
+def atr(symbol, n=None):
+    """ATR(n) over the configured bar interval (default 1h, 1mo history).
+    Interval/period/n come from config.json (atr_interval/atr_period/atr_n).
+    Returns None if unavailable."""
+    n = n or CFG.get("atr_n", 14)
+    interval = CFG.get("atr_interval", "1h")
+    period = CFG.get("atr_period", "1mo")
     import yfinance as yf
     import pandas as pd
     try:
-        df = yf.download(symbol, period="1d", interval="1m", progress=False,
+        df = yf.download(symbol, period=period, interval=interval, progress=False,
                          auto_adjust=True, timeout=20)
     except Exception:
         return None
@@ -73,10 +78,11 @@ def atr_1m(symbol, n=14):
 
 
 def entry_levels(symbol, ref_px):
-    """Adaptive exit levels from 1-min ATR: R = max(atr_stop_mult*ATR, min_r_pct*ref).
-    Returns (R, stop_px, t1_px, t2_px). Falls back to min_r_pct if ATR unavailable."""
-    atr = atr_1m(symbol)
-    r = CFG["atr_stop_mult"] * atr if atr else 0
+    """Adaptive exit levels from ATR: R = max(atr_stop_mult*ATR, min_r_pct*ref).
+    ATR uses the configured interval (default 1h). Falls back to min_r_pct
+    if ATR unavailable."""
+    atr_v = atr(symbol)
+    r = CFG["atr_stop_mult"] * atr_v if atr_v else 0
     r = max(r, CFG["min_r_pct"] * ref_px)
     stop_px = round(ref_px - r, 2)
     t1_px = round(ref_px + CFG["t1_r_mult"] * r, 2)
