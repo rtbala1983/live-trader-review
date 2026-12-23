@@ -1,11 +1,7 @@
-positions.json
-trades.log
-watchlist.json
-sentiment.json
-*_cache.json
-*.pkl
+.env
+*.env
+venv/
+.venv/
 __pycache__/
 *.pyc
-*.log
-.paper_loop.lock
-*.bak-*
+.DS_Store
