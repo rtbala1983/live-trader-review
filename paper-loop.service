@@ -1,0 +1,50 @@
+[Unit]
+Description=Paper-trading minute loop (Tradier sandbox)
+# The loop needs network for Tradier/yfinance; not fatal if the target is
+# absent, but order it after network when available.
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# HOME differs by launcher (agents run with HOME=/home/hatch, systemd would
+# use /root). Pin it so any ~ reference in the toolchain resolves the same.
+Environment=HOME=/home/hatch
+# Egress proxy: this VM's outbound network requires the hatch egress proxy
+# (direct HTTPS gets TLS-intercepted and yfinance/Tradier calls fail with
+# SSL WRONG_VERSION_NUMBER). Agent shells carry these vars; systemd units do
+# not inherit them, so they are pinned here. Added 2026-09-23 after the
+# supervisor found every tick failing on SSL WRONG_VERSION_NUMBER.
+Environment=http_proxy=http://hatch-runtime:4ca4500676484f2887f7cb0b2e2e3f72@hatch-egress-proxy:3128
+Environment=https_proxy=http://hatch-runtime:4ca4500676484f2887f7cb0b2e2e3f72@hatch-egress-proxy:3128
+Environment=HTTP_PROXY=http://hatch-runtime:4ca4500676484f2887f7cb0b2e2e3f72@hatch-egress-proxy:3128
+Environment=HTTPS_PROXY=http://hatch-runtime:4ca4500676484f2887f7cb0b2e2e3f72@hatch-egress-proxy:3128
+Environment=ALL_PROXY=http://hatch-runtime:4ca4500676484f2887f7cb0b2e2e3f72@hatch-egress-proxy:3128
+Environment=all_proxy=http://hatch-runtime:4ca4500676484f2887f7cb0b2e2e3f72@hatch-egress-proxy:3128
+Environment=no_proxy=localhost,127.0.0.1,::1
+Environment=NO_PROXY=localhost,127.0.0.1,::1
+# Trust the egress proxy's intercept CA: fresh VMs do not have it in the
+# system store, so Python's ssl fails with CERTIFICATE_VERIFY_FAILED
+# (self-signed certificate in chain) without this. Added 2026-09-29.
+Environment=SSL_CERT_FILE=/run/hatch/egress-tls/ca-bundle.pem
+WorkingDirectory=/home/hatch/workspace/live-trader
+# Self-test gate (hard requirement): the loop may ONLY run if a passing
+# bracket self-test created the marker file. A failed condition leaves the
+# unit inactive — it is NOT restarted, and the 07:00 supervisor cron stays
+# silent by design when the marker is absent.
+ExecCondition=/usr/bin/test -f /home/hatch/workspace/live-trader/.selftest_pass
+ExecStart=/home/hatch/workspace/live-trader/paper_loop.sh
+# Root cause of the repeated loop deaths (Sep 11-22): the loop ran as a bare
+# `while true` bash process started ad-hoc from agent turns, with no OS-level
+# supervision — any external kill (session teardown, OOM, reboot) was fatal
+# and nothing restarted it. Restart=always closes that hole: any death is
+# followed by a restart within RestartSec, regardless of cause.
+Restart=always
+RestartSec=30
+# paper_loop.sh appends tick output to loop.log itself (existing cron
+# workflows tail that file); the service's own stdout/stderr go to journal.
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -6,3 +6,6 @@ sentiment.json
 *.pkl
 __pycache__/
 *.pyc
+*.log
+.paper_loop.lock
+*.bak-*

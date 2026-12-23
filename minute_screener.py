@@ -31,6 +31,14 @@ OR_BARS = 1                # opening range = first OR_BARS bars of the session
 FIRSTN_BARS = 1            # breakout reference = high of first FIRSTN_BARS bars
 MIN_BARS = 10              # minimum bars of history before pattern signals arm
 
+# Entry confirmation filters (added 2026-12-14 per Rtb):
+# 1. Volume confirmation: breakout bar volume must be at least
+#    VOLUME_CONFIRM_MULT x the median volume of the prior VOLUME_LOOKBACK bars.
+# 2. Market filter: no new long entries while SPY trades below its session VWAP.
+VOLUME_CONFIRM_MULT = 1.5
+VOLUME_LOOKBACK = 20
+MARKET_TICKER = "SPY"
+
 
 def fetch_intraday(ticker, period="5d", interval="1m"):
     df = yf.download(ticker, period=period, interval=interval,
@@ -70,6 +78,35 @@ def session_vwap(bars):
     return cum_tpv / cum_v
 
 
+def volume_confirmed(bars, i):
+    """True when bar i's volume is at least VOLUME_CONFIRM_MULT x the median
+    volume of the prior VOLUME_LOOKBACK bars. Fail-open only when there is
+    not enough volume history to judge."""
+    if i < 5:
+        return True
+    prior = bars["Volume"].iloc[max(0, i - VOLUME_LOOKBACK):i]
+    prior = prior[prior > 0]
+    if len(prior) < 5:
+        return True
+    return float(bars["Volume"].iloc[i]) >= VOLUME_CONFIRM_MULT * float(prior.median())
+
+
+def market_filter_ok(spy_df):
+    """True when SPY's latest close is above today's session VWAP.
+    Returns (ok, close, vwap); fail-open (True, None, None) with no data."""
+    from zoneinfo import ZoneInfo
+    import datetime
+    if spy_df is None or spy_df.empty:
+        return True, None, None
+    today = datetime.datetime.now(ZoneInfo("America/Phoenix")).date()
+    sess = spy_df[[d == today for d in spy_df.index.date]]
+    if sess.empty:
+        return True, None, None
+    vwap = float(session_vwap(sess).iloc[-1])
+    close = float(sess["Close"].iloc[-1])
+    return close > vwap, close, vwap
+
+
 def detect_bar_signals(bars, i, or_high, or_low, firstn_high, fired,
                        sess_start=0, or_bars=OR_MINUTES, min_bars=10):
     """Evaluate signals at bar i using ONLY bars[0..i] for pattern context,
@@ -84,14 +121,15 @@ def detect_bar_signals(bars, i, or_high, or_low, firstn_high, fired,
 
     # 1. Opening-range breakout (fresh cross above OR high), after OR complete
     if i >= sess_start + or_bars and "OR_BREAKOUT" not in fired:
-        if close > or_high and prev_close <= or_high:
+        if close > or_high and prev_close <= or_high and volume_confirmed(bars, i):
             out.append("OR_BREAKOUT")
 
     # 2. VWAP breakout: above first-N-bar high AND above session VWAP
     if i >= min_bars and "VWAP_BREAKOUT" not in fired:
         prev_vwap = session_vwap(sess.iloc[:-1]).iloc[-1] if len(sess) > 1 else vwap
         if (close > firstn_high and close > vwap
-                and (prev_close <= firstn_high or prev_close <= prev_vwap)):
+                and (prev_close <= firstn_high or prev_close <= prev_vwap)
+                and volume_confirmed(bars, i)):
             out.append("VWAP_BREAKOUT")
 
     # 3. Bull flag: pole 3-5 bars gaining >=2%, quiet pullback, break of flag high
@@ -113,7 +151,8 @@ def detect_bar_signals(bars, i, or_high, or_low, firstn_high, fired,
             if pullback["Volume"].mean() > pole["Volume"].mean() * 0.5:
                 continue  # volume must dry up in the pullback
             flag_high = float(pole["High"].max())
-            if close > flag_high * 1.001 and prev_close <= flag_high * 1.001:
+            if (close > flag_high * 1.001 and prev_close <= flag_high * 1.001
+                    and float(row["Volume"]) > float(pullback["Volume"].mean())):
                 out.append("BULL_FLAG")
                 break
     return out
@@ -204,7 +243,9 @@ def scan_live(watchlist_path=None):
         return {"error": f"no watchlist at {wl_path} — run watchlist_builder.py after the daily screen"}
     wl = json.loads(wl_path.read_text())
     tickers = [e["ticker"] for e in wl["tickers"]]
-    frames = fetch_intraday_batch(tickers, period=BAR_PERIOD, interval=BAR_INTERVAL)
+    frames = fetch_intraday_batch(tickers + [MARKET_TICKER],
+                                  period=BAR_PERIOD, interval=BAR_INTERVAL)
+    mkt_ok, spy_close, spy_vwap = market_filter_ok(frames.get(MARKET_TICKER))
     alerts = []
     last_date = None
     for t in tickers:
@@ -213,8 +254,12 @@ def scan_live(watchlist_path=None):
             continue
         last_date = df.index[-1].date()
         alerts.extend(replay_hourly(t, df))
+    if not mkt_ok:
+        alerts = []  # market filter: no new longs while SPY is below session VWAP
     return {"date": str(last_date) if last_date else None,
-            "tickers_scanned": len(frames), "alerts": alerts}
+            "tickers_scanned": len([t for t in tickers if t in frames]),
+            "alerts": alerts, "market_ok": mkt_ok,
+            "spy_close": spy_close, "spy_vwap": spy_vwap}
 
 
 if __name__ == "__main__":

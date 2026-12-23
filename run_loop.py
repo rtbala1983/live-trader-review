@@ -72,13 +72,18 @@ def score_tag(sym, scores):
 
 
 def market_open_now():
-    """True on Mon-Fri 06:30-13:00 America/Phoenix (9:30-16:00 ET)."""
+    """True during the regular session, Mon-Fri 09:30-16:00 America/New_York.
+
+    Evaluated in Eastern time so the Phoenix clock time shifts correctly
+    with daylight saving (07:30-14:00 MST in winter, 06:30-13:00 in summer).
+    Fixed 2026-12-14 per Rtb: stick to actual market hours.
+    """
     import datetime
     from zoneinfo import ZoneInfo
-    now = datetime.datetime.now(ZoneInfo("America/Phoenix"))
+    now = datetime.datetime.now(ZoneInfo("America/New_York"))
     if now.weekday() >= 5:
         return False
-    return datetime.time(6, 30) <= now.time() < datetime.time(13, 0)
+    return datetime.time(9, 30) <= now.time() < datetime.time(16, 0)
 
 
 def main():
@@ -88,7 +93,7 @@ def main():
     a = ap.parse_args()
     mode = "PAPER" if a.paper else "DRY-RUN"
     if a.paper and not market_open_now():
-        log("market closed (Mon-Fri 06:30-13:00 MST only) — no trading this tick")
+        log("market closed (Mon-Fri 09:30-16:00 ET only) — no trading this tick")
         return
     log(f"--- loop start [{mode}] ---")
 

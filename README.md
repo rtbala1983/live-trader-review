@@ -14,7 +14,7 @@ signal, exits are handled by ATR-adaptive risk rules.
 2. **Watchlist** (`watchlist_builder.py`) — top 10 per L3 screener, deduplicated
    (~20–30 tickers) → `watchlist.json`, rebuilt daily for the next morning.
 3. **Live loop** (`run_loop.py`, via `paper_loop.sh`, 60-second ticks Mon–Fri
-   6:30am–1:00pm Phoenix) — `minute_screener.py` scans 1-minute bars of the
+   regular session 9:30am–4:00pm ET) — `minute_screener.py` scans 1-minute bars of the
    watchlist for three signals: `OR_BREAKOUT`, `VWAP_BREAKOUT`, `BULL_FLAG`.
 4. **Executor** (`executor.py`) — market entry, then the adaptive exit bracket.
    `reconcile()` watchdog runs each tick: repairs missing stops, enforces
@@ -23,11 +23,18 @@ signal, exits are handled by ATR-adaptive risk rules.
 
 ## Entry rules
 
-- Position size: `qty = max(1, floor(500 / price))` (~$500 notional; stocks over
-  $500 get 1 share). Dollar risk per trade varies with ATR — risk-based sizing
-  is a known follow-up, not yet adopted.
+- Position size: `qty = max(1, floor(5000 / price))` (~$5,000 notional per
+  Rtb 2026-12-14; stocks over $5,000 get 1 share). Dollar risk per trade
+  varies with ATR — risk-based sizing is a known follow-up, not yet adopted.
 - Max 5 open positions. No duplicate open ticker. No same-day re-entry after
   an exit.
+- Volume confirmation (2026-12-14): OR/VWAP breakout bar volume must be
+  >= 1.5x the median volume of the prior 20 hourly bars; bull-flag breakout
+  volume must exceed the pullback's average volume.
+- Market filter (2026-12-14): no new long entries while SPY trades below
+  its session VWAP.
+- Trading window: regular session only, Mon-Fri 09:30-16:00 ET
+  (evaluated in Eastern time; fixed 2026-12-14).
 - Market entry; cancel if not filled within 60 seconds.
 - No entries into earnings: if a ticker reports today or next session, the
   signal is skipped (`SKIP ... no entries into earnings`).
@@ -76,7 +83,7 @@ signal, exits are handled by ATR-adaptive risk rules.
 | What | When |
 |---|---|
 | V2 screen + watchlist build | Daily ~3:30pm |
-| Paper loop (`paper_loop.sh`, 60s ticks) | Mon–Fri 6:30am–1:00pm |
+| Paper loop (`paper_loop.sh`, 60s ticks) | Mon–Fri 9:30am–4:00pm ET |
 | Loop supervisor (restart if down) | Daily 7:00am |
 | Paper EOD summary (R/stop/T1/T2, scaling, exits, open) | Weekdays 1:15pm |
 | Fresh-start verification (example one-off) | as scheduled |

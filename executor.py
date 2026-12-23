@@ -213,11 +213,24 @@ def reconcile():
         stop_st = stop.get("status")
         has_pos = abs(broker_pos.get(sym, 0)) > 0
 
-        # stop filled -> close the record (target was software-only, nothing to cancel)
+        # stop filled -> close the record ONLY if the broker holds nothing.
+        # A filled stop may have covered fewer shares than the tracked
+        # position (stale/partial stop: ASX 2026-09-23, a 6-sh breakeven stop
+        # filled against an 11-sh position and the old code closed all 11,
+        # leaving 5 sh live with no stop and a blind tracker). When shares
+        # remain, shrink the record to the remainder and fall through so the
+        # missing-stop branch below re-places protection.
         if stop_st == "filled":
-            P.close_position(sym, "stop-loss", pos["stop_price"])
-            actions.append(f"{sym} [{pos.get('signal')}]: stop-loss filled")
-            continue
+            if has_pos:
+                remain = abs(broker_pos[sym])
+                P.update_position(sym, qty=remain, stop_order_id=None)
+                actions.append(f"{sym} [{pos.get('signal')}]: stop filled but "
+                               f"broker still holds {remain} sh — record "
+                               f"shrunk, re-placing stop")
+            else:
+                P.close_position(sym, "stop-loss", pos["stop_price"])
+                actions.append(f"{sym} [{pos.get('signal')}]: stop-loss filled")
+                continue
 
         # position gone but stop still working (manual close?) -> cancel stop
         if not has_pos:
@@ -246,14 +259,29 @@ def reconcile():
             entry_px = pos["entry_price"]
             if qty >= 2:
                 sell_qty = int(qty // 2)
-                T.place_order(acct, sym, "sell", sell_qty, "market",
-                              duration="day",
-                              tag=f"{CFG['tag_prefix']}-t1-scale", prod=PROD)
                 remain = qty - sell_qty
+                # Move the stop FIRST: the broker rejects the scale-down sell
+                # while the old full-qty stop is still open ("more shares than
+                # your long position" — hit on ASX 2026-09-22). Cancel/replace
+                # the stop, then sell into the freed-up order budget.
                 ok, msg = _move_stop(acct, pos, round(entry_px, 2), remain, "t1-breakeven")
+                sell_note = ""
+                if ok:
+                    r = T.place_order(acct, sym, "sell", sell_qty, "market",
+                                      duration="day",
+                                      tag=f"{CFG['tag_prefix']}-t1-scale", prod=PROD)
+                    sell_id = (r.get("order") or {}).get("id")
+                    try:
+                        sell_st = (T.get_order(acct, sell_id, prod=PROD)
+                                   .get("order", {}).get("status")) if sell_id else "unknown"
+                    except Exception:
+                        sell_st = "unknown"
+                    if sell_st in ("rejected", "expired", "canceled"):
+                        sell_note = (f" WARNING: t1-scale sell {sell_id} {sell_st} — "
+                                     f"tracker/broker drift, reconcile manually")
                 P.update_position(sym, scaled=True)
                 actions.append(f"{sym} [{pos.get('signal')}]: T1 hit @ {px}, "
-                               f"sold {sell_qty}, riding {remain} | {msg}")
+                               f"sold {sell_qty}, riding {remain} | {msg}{sell_note}")
             else:
                 ok, msg = _move_stop(acct, pos, round(entry_px, 2), qty, "t1-breakeven")
                 P.update_position(sym, scaled=True)

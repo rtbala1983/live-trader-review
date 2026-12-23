@@ -3,7 +3,7 @@
   "entry_timeout_s": 60,
   "env": "sandbox",
   "max_positions": 5,
-  "position_notional": 500,
+  "position_notional": 5000,
   "tag_prefix": "livetrader",
   "atr_stop_mult": 1.5,
   "atr_n": 14,

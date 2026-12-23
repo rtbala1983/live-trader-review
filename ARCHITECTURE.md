@@ -56,7 +56,7 @@ bought). Built iteratively; every iteration is validated before the next begins.
 - `minute_screener.py` — signal engine. Pure functions on 1-min bars; `replay_day()` for
   validation, `scan_live()` for the 1-min production loop.
 - `watchlist_builder.py` — daily v1 screen -> watchlist.json handoff (built by 6am cron).
-- `config.json` — env=sandbox, max_positions=5, position_notional=$500, adaptive exits: atr_stop_mult=1.5, t1_r_mult=1.6, t2_r_mult=3.0, min_r_pct=0.005.
+- `config.json` — env=sandbox, max_positions=5, position_notional=$5,000 (raised from $500 per Rtb 2026-12-14), adaptive exits: atr_stop_mult=1.5, t1_r_mult=1.6, t2_r_mult=3.0, min_r_pct=0.005.
 - `positions.py` — JSON position state; no-dupes, no same-day re-entry.
 - `executor.py` — Tradier paper executor: emulated brackets + `reconcile()` watchdog.
 - `run_loop.py` — one loop pass: scan -> bracket entries -> watchdog. Dry-run default,
